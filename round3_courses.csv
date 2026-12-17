@@ -1,0 +1,992 @@
+Applicant ID,Area,Course,Institution,Term,Grade
+267663789,Math & statistics,MATHEMATICAL ANALYSIS I,Sapienza (B.S.),01/2022,25/30
+267663789,Math & statistics,"GEOMETRY (linear algebra, per course description)",Sapienza (B.S.),01/2022,30 with honors/30
+267663789,Math & statistics,PROBABILITY CALCULUS AND STATISTICS,Sapienza (B.S.),06/2022,30 with honors/30
+267663789,Math & statistics,MATHEMATICAL ANALYSIS II,Sapienza (B.S.),01/2023,30 with honors/30
+267663789,Math & statistics,OPERATIONS RESEARCH,Sapienza (B.S.),01/2023,30 with honors/30
+267663789,Math & statistics,LOGIC AND PROBABILISTIC METHODS IN COMPUTER SCIENCE,Sapienza (B.S.),06/2024,30/30
+267663789,"Programming, CS & ML",FONDAMENTI DI INFORMATICA I,Sapienza (B.S.),01/2022,30/30
+267663789,"Programming, CS & ML",PROGRAMMING TECHNIQUES,Sapienza (B.S.),07/2022,30 with honors/30
+267663789,"Programming, CS & ML",SOFTWARE DESIGN,Sapienza (B.S.),02/2023,30 with honors/30
+267663789,"Programming, CS & ML",COMPUTING SYSTEMS,Sapienza (B.S.),06/2023,30 with honors/30
+267663789,"Programming, CS & ML",PRINCIPLES OF INFORMATICS II,Sapienza (B.S.),07/2023,30 with honors/30
+267663789,"Programming, CS & ML",COMPUTING SYSTEMS II,Sapienza (B.S.),01/2024,30 with honors/30
+267663789,"Programming, CS & ML",DATABASES,Sapienza (B.S.),01/2024,27/30
+267663789,"Programming, CS & ML",FOUNDATIONS OF ARTIFICIAL INTELLIGENCE,Sapienza (B.S.),07/2024,29/30
+267663789,"Programming, CS & ML",OPERATIVE SYSTEMS,Sapienza (B.S.),07/2024,30 with honors/30
+267663789,"Programming, CS & ML",ARTIFICIAL INTELLIGENCE,Sapienza (M.S.),01/2025,23/30
+267663789,"Programming, CS & ML",MACHINE LEARNING,Sapienza (M.S.),01/2025,30 with honors/30
+267663789,"Programming, CS & ML",BIG DATA COMPUTING,Sapienza (M.S.),02/2025,30 with honors/30
+267663789,"Programming, CS & ML",DEEP LEARNING,Sapienza (M.S.),06/2025,30 with honors/30
+267663789,"Programming, CS & ML",MULTILINGUAL NATURAL LANGUAGE PROCESSING,Sapienza (M.S.),07/2025,30 with honors/30
+267663789,"Programming, CS & ML",COMPUTER VISION,Sapienza (M.S.),07/2025,30 with honors/30
+267663789,"Programming, CS & ML",NEURAL NETWORKS,Sapienza (M.S.),09/2025,30/30
+267663789,"Programming, CS & ML",REINFORCEMENT LEARNING,Sapienza (M.S.),02/2026,30 with honors/30
+267663789,"Programming, CS & ML","ELECTIVE IN ARTIFICIAL INTELLIGENCE (I and II, 12 credits)",Sapienza (M.S.),06/2026,30 with honors/30
+590897340,Math & statistics,LINEAR ALGEBRA (MAT/02),Sapienza (B.S.),01/2021,23/30
+590897340,Math & statistics,CALCULUS (MAT/05),Sapienza (B.S.),09/2021,27/30
+590897340,Math & statistics,PROBABILITY (MAT/06),Sapienza (B.S.),01/2022,26/30
+590897340,Math & statistics,CALCULUS 2 (MAT/05),Sapienza (B.S.),01/2022,27/30
+590897340,Math & statistics,STATISTICS (SECS-S/01),Sapienza (B.S.),06/2022,30 with honors/30
+590897340,"Programming, CS & ML",PROGRAMMING LAB (INF/01),Sapienza (B.S.),01/2021,30 with honors/30
+590897340,"Programming, CS & ML",PROGRAMMING (INF/01),Sapienza (B.S.),06/2021,30/30
+590897340,"Programming, CS & ML",ALGORITHMS (INF/01),Sapienza (B.S.),07/2021,28/30
+590897340,"Programming, CS & ML",DATA MANAGEMENT AND ANALYSIS (INF/01),Sapienza (B.S.),06/2022,30 with honors/30
+590897340,"Programming, CS & ML",AI LAB: COMPUTER VISION AND NLP (INF/01),Sapienza (B.S.),06/2022,30 with honors/30
+590897340,"Programming, CS & ML",ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING (INF/01),Sapienza (B.S.),07/2022,27/30
+590897340,"Programming, CS & ML",FOUNDATIONS OF COMPUTER SCIENCE (INF/01),Sapienza (B.S.),01/2023,30 with honors/30
+590897340,"Programming, CS & ML",DEEP LEARNING (INF/01),Sapienza (B.S.),01/2023,26/30
+590897340,"Programming, CS & ML",REINFORCEMENT LEARNING (ING-INF/05),Sapienza (M.S.),10/2024,30 with honors/30
+590897340,"Programming, CS & ML",DEEP LEARNING AND APPLIED ARTIFICIAL INTELLIGENCE (INF/01),Sapienza (M.S.),10/2024,30 with honors/30
+590897340,"Programming, CS & ML",COMPUTER VISION (INF/01),Sapienza (M.S.),10/2024,29/30
+590897340,"Programming, CS & ML",NATURAL LANGUAGE PROCESSING (INF/01),Sapienza (M.S.),10/2024,30/30
+590897340,"Programming, CS & ML",FOUNDATIONS OF DATA SCIENCE (INF/01),Sapienza (M.S.),10/2024,30 with honors/30
+590897340,"Programming, CS & ML",BIG DATA COMPUTING (INF/01),Sapienza (M.S.),01/2025,30 with honors/30
+590897340,"Programming, CS & ML",DISTRIBUTED SYSTEMS (INF/01),Sapienza (M.S.),01/2025,28/30
+590897340,"Programming, CS & ML",ADVANCED MACHINE LEARNING (INF/01),Sapienza (M.S.),02/2025,30 with honors/30
+590897340,"Programming, CS & ML",CLOUD COMPUTING (INF/01),Sapienza (M.S.),06/2025,30 with honors/30
+590897340,"Programming, CS & ML",CONCURRENT SYSTEMS (INF/01),Sapienza (M.S.),07/2025,30/30
+590897340,"Programming, CS & ML",FORMAL METHODS FOR AI-BASED SYSTEMS ENGINEERING (INF/01),Sapienza (M.S.),09/2025,29/30
+590897340,"Programming, CS & ML",Machine Learning with Graphs (CS 7332),Northeastern,Fall 2026,In progress
+590897340,"Programming, CS & ML",ST: Deep Learning & Edge Comp (EECE 7398),Northeastern,Fall 2026,In progress
+590897340,"Programming, CS & ML",Advanced Machine Learning (EECE 7397),Northeastern,Spring 2027,In progress
+182937895,Math & statistics,Mathematics-I (1101),Univ. of the Punjab,Sem 1 (2009),B
+182937895,Math & statistics,Mathematics-II (1102),Univ. of the Punjab,Sem 1,B+
+182937895,Math & statistics,Discrete Mathematics (1103),Univ. of the Punjab,Sem 1,A-
+182937895,Math & statistics,Mathematics-I (1201),Univ. of the Punjab,Sem 2,A
+182937895,Math & statistics,Mathematics-II (1202),Univ. of the Punjab,Sem 2,B-
+182937895,Math & statistics,Mathematics-I (2101),Univ. of the Punjab,Sem 3,C+
+182937895,Math & statistics,Mathematics-II (2102),Univ. of the Punjab,Sem 3,A
+182937895,Math & statistics,Mathematics-I (2201),Univ. of the Punjab,Sem 4,C+
+182937895,Math & statistics,Mathematics-II (2202),Univ. of the Punjab,Sem 4,B
+182937895,Math & statistics,Elementary Number Theory (2203),Univ. of the Punjab,Sem 4,B+
+182937895,Math & statistics,Real Analysis-I (3101),Univ. of the Punjab,Sem 5,B-
+182937895,Math & statistics,Group Theory-I (3102),Univ. of the Punjab,Sem 5,B
+182937895,Math & statistics,Complex Analysis-I (3103),Univ. of the Punjab,Sem 5,B-
+182937895,Math & statistics,Vector and Tensor Analysis (3104),Univ. of the Punjab,Sem 5,B
+182937895,Math & statistics,Topology (3105),Univ. of the Punjab,Sem 5,C
+182937895,Math & statistics,Differential Geometry (3106),Univ. of the Punjab,Sem 5,C
+182937895,Math & statistics,Real Analysis-II (3201),Univ. of the Punjab,Sem 6,B-
+182937895,Math & statistics,Rings and Vector Spaces (3202),Univ. of the Punjab,Sem 6,B+
+182937895,Math & statistics,Complex Analysis-II (3203),Univ. of the Punjab,Sem 6,B-
+182937895,Math & statistics,Functional Analysis-I (3205),Univ. of the Punjab,Sem 6,C-
+182937895,Math & statistics,Ordinary Differential Equations (3206),Univ. of the Punjab,Sem 6,B+
+182937895,Math & statistics,Set Theory (4101),Univ. of the Punjab,Sem 7,B-
+182937895,Math & statistics,Partial Differential Equations (4102),Univ. of the Punjab,Sem 7,B
+182937895,Math & statistics,Numerical Analysis-I (4103),Univ. of the Punjab,Sem 7,C-
+182937895,Math & statistics,Group Theory-II (4106),Univ. of the Punjab,Sem 7,A
+182937895,Math & statistics,Measure Theory and Lebesgue Integration (4201),Univ. of the Punjab,Sem 8 (2013),A
+182937895,Math & statistics,Numerical Analysis-II (4203),Univ. of the Punjab,Sem 8,C-
+182937895,Math & statistics,Group Theory-III (4206),Univ. of the Punjab,Sem 8,B+
+182937895,Math & statistics,Statistics and Data Analysis (ECON 230),LUMS,Fall 2020-21,C+
+182937895,Math & statistics,Mathematical Applications in Economics (ECON 262),LUMS,Fall 2020-21,A-
+182937895,Math & statistics,Econometrics (ECON 330),LUMS,Spring 2020-21,B+
+182937895,Math & statistics,Econometrics and Research Methodology I (ECON 531),LUMS,Fall 2021-22,A
+182937895,Math & statistics,Topics in Mathematical Method for Economists (ECON 536),LUMS,Fall 2021-22,A
+182937895,Math & statistics,Econometrics and Research Methodology II (ECON 532),LUMS,Spring 2021-22,B
+182937895,Math & statistics,ACCELERATED STAT FOR PUB POL I (PPOL 5200),Georgetown,Fall 2025,A-
+182937895,Math & statistics,Accelerated Stat for PubPol II (PPOL 5201),Georgetown,Spring 2026,A
+182937895,"Programming, CS & ML",Computer Applications (2103),Univ. of the Punjab,Sem 3,B+
+182937895,"Programming, CS & ML",Data Science I: Foundations (PPOL 5203),Georgetown,Fall 2025,A-
+182937895,"Programming, CS & ML",Data Science II: App Stat Lng (PPOL 5204),Georgetown,Spring 2026,A
+182937895,"Programming, CS & ML",Data Ethics (PPOL 5207),Georgetown,Spring 2026,A
+182937895,"Programming, CS & ML",Communication for Data Science (PPOL 5208),Georgetown,Spring 2026,B+
+182937895,"Programming, CS & ML",Data Visualization for Data Sc (PPOL 5202),Georgetown,Fall 2026,in progress
+182937895,"Programming, CS & ML",Data Science III: Adv Mod Tec (PPOL 5205),Georgetown,Fall 2026,in progress
+182937895,"Programming, CS & ML",GIS & Geospatial Data Analysis (PPOL 6805),Georgetown,Fall 2026,in progress
+182937895,Network science,Graph theory (1203),Univ. of the Punjab,Sem 2 (2010),A
+066534997,Math & statistics,18.01 Calculus,MIT,Fall 2023,S
+066534997,Math & statistics,18.022 Calculus,MIT,Fall 2023,P
+066534997,Math & statistics,ES.1803 Differential Equations,MIT,Fall 2023,P
+066534997,Math & statistics,18.100A Real Analysis,MIT,Spring 2024,A
+066534997,Math & statistics,18.700 Linear Algebra,MIT,Fall 2024,A
+066534997,Math & statistics,18.901 Introduction to Topology,MIT,Fall 2024,A
+066534997,Math & statistics,18.703 Modern Algebra,MIT,Spring 2025,B
+066534997,Math & statistics,18.994 Seminar in Geometry,MIT,Spring 2025,A
+066534997,Math & statistics,6.3700 Introduction to Probability,MIT,Fall 2025,A
+066534997,Math & statistics,18.212 Algebraic Combinatorics,MIT,Spring 2026,A
+066534997,"Programming, CS & ML",6.100A Intro to CS Prog in Python,MIT,Fall 2023,P
+066534997,"Programming, CS & ML",8.16 Data Science in Physics,MIT,Spring 2026,A
+254711402,Math & statistics,MATH 120 Calculus 2,Carleton College,Fall 2021,B
+254711402,Math & statistics,MATH 210 Calculus 3,Carleton College,Spring 2022,A
+254711402,Math & statistics,MATH 232 Linear Algebra,Carleton College,Spring 2022,A
+254711402,Math & statistics,MATH 236 Mathematical Structures,Carleton College,Fall 2022,B
+254711402,Math & statistics,MATH 241 Ordinary Differentl Equations,Carleton College,Winter 2023,A
+254711402,Math & statistics,MATH 341 Partial Differential Equations,Carleton College,Spring 2023,A
+254711402,Math & statistics,MATH 342 Abstract Algebra I,Carleton College,Spring 2023,A
+254711402,Math & statistics,Intro to Topology (OCP 219 Budapest Mathematics-Eotvos U),Carleton off-campus program,Fall 2023,A
+254711402,Math & statistics,Intro to Mathematical Analysis (OCP 219 Budapest Mathematics-Eotvos U),Carleton off-campus program,Fall 2023,B
+254711402,Math & statistics,MATH 240 Probability,Carleton College,Fall 2024,A
+254711402,Math & statistics,STAT 250 Intro to Statistical Inference,Carleton College,Winter 2025,A
+254711402,Math & statistics,MATH 400 Integrative Exercise,Carleton College,Winter & Spring 2025,s
+254711402,"Programming, CS & ML",CS 201 Data Structures,Carleton College,Fall 2021,B+
+254711402,"Programming, CS & ML",MATH 271 Computational Mathematics,Carleton College,Winter 2024,A
+254711402,"Programming, CS & ML",PHYS 234 Cmptr Simulatn/Complex Phys Sy,Carleton College,Spring 2024,A
+112850050,Math & statistics,"AP Calculus AB Subscore Grade (MATH 1110H, transfer credit)",Cornell University,2023 (test credit),4.0
+112850050,Math & statistics,INTRO STATISTICS FOR BIOLOGY (STSCI 2150),Cornell University,Fall 2022,B+
+112850050,Math & statistics,LINEAR ALGEBRA FOR ENGINEERS (MATH 2940),Cornell University,Spring 2023,C-
+112850050,Math & statistics,LINEAR MODELS WITH MATRICES (BTRY 4030),Cornell University,Fall 2023,A-
+112850050,Math & statistics,STATISTICS AND PROBABILITY (ECON 3130),Cornell University,Fall 2023,B-
+112850050,Math & statistics,MULTIVARIABLE CALCULUS ENGRS (MATH 1920),Cornell University,Fall 2023,C
+112850050,Math & statistics,BIOLOGICAL STATISTICS II (BTRY 3020),Cornell University,Spring 2024,B+
+112850050,Math & statistics,STATISTICAL COMPUTING (STSCI 4520),Cornell University,Spring 2024,B-
+112850050,Math & statistics,THEORY OF STATISTICS (BTRY 4090),Cornell University,Fall 2024,A
+112850050,Math & statistics,CATEGORICAL DATA (BTRY 4110),Cornell University,Fall 2024,C+
+112850050,Math & statistics,MULTIVARIATE ANALYSIS (STSCI 5111),Cornell University (M.Eng.),Spring 2025,A-
+112850050,Math & statistics,MODEL-BASED ESTIMATION (MAE 6760),Cornell University (M.Eng.),Spring 2025,B
+112850050,"Programming, CS & ML",INTRO COMPUTING USING PYTHON (CS 1110),Cornell University,Spring 2022,C
+112850050,"Programming, CS & ML",CONSEQUENCES IN COMPUTING (INFO 1260),Cornell University,Spring 2022,A+
+112850050,"Programming, CS & ML",INTRO DESIGN & PROG FOR WEB (INFO 1300),Cornell University,Fall 2022,B+
+112850050,"Programming, CS & ML",OBJ-ORIENTED PROG & DATA STRUC (CS 2110),Cornell University,Spring 2023,C
+112850050,"Programming, CS & ML",INTERMED DESIGN&PROG FOR WEB (INFO 2300),Cornell University,Spring 2023,A-
+112850050,"Programming, CS & ML",INTRO TO MACHINE LEARNING (CS 4780),Cornell University,Spring 2024,B-
+112850050,"Programming, CS & ML",INTEGRATED ETHICS IN DATA SCI (STSCI 3600),Cornell University,Spring 2024,A
+112850050,"Programming, CS & ML",DATA SCIENCE IN RISK MODELING (STSCI 4610),Cornell University,Spring 2024,C+
+112850050,"Programming, CS & ML",INTRO TO DATABASE SYSTEMS (CS 5320),Cornell University,Fall 2024,B+
+112850050,"Programming, CS & ML",AI FOR MATERIALS (CHEME 6820),Cornell University (M.Eng.),Spring 2025,A
+333275282,Math & statistics,Linear Algebra (MATH 0200),Middlebury,Fall 2023,A
+333275282,Math & statistics,Multivariable Calculus (MATH 0223),Middlebury,Spring 2024,A
+333275282,Math & statistics,Probability (MATH 0310),Middlebury,Fall 2024,A
+333275282,Math & statistics,Real Analysis (MATH 0323),Middlebury,Fall 2024,B+
+333275282,Math & statistics,Abstract Algebra I (MATH 0302),Middlebury,Spring 2025,A
+333275282,Math & statistics,Statistical Inference (STAT 0311),Middlebury,Spring 2025,A
+333275282,Math & statistics,Combinatorics (MATH 0345),Middlebury,Fall 2025,A
+333275282,Math & statistics,Bayesian Statistics (STAT 0412),Middlebury,Fall 2025,A
+333275282,Math & statistics,Complex Analysis (MATH 0325),Middlebury,Spring 2026,A
+333275282,Math & statistics,Stochastic Processes (MATH 0410),Middlebury,Spring 2026,A
+333275282,Math & statistics,Topics in Analysis Seminar (MATH 0723),Middlebury,Fall 2026,IN PROGRESS
+333275282,Math & statistics,Spatial Statistics (STAT 0419),Middlebury,Fall 2026,IN PROGRESS
+333275282,"Programming, CS & ML",PROGRAMMING ABSTRACTIONS (CS 106B),Stanford,2020-2021 Summer,A
+333275282,"Programming, CS & ML",Math Foundations of Computing (CSCI 0200),Middlebury,Fall 2023,A
+333275282,"Programming, CS & ML",Computer Architecture (CSCI 0202),Middlebury,Spring 2024,A-
+333275282,"Programming, CS & ML",Theory of Computation (CSCI 0301),Middlebury,Spring 2024,A
+333275282,"Programming, CS & ML",Algorithms and Complexity (CSCI 0302),Middlebury,Fall 2024,A
+333275282,"Programming, CS & ML",Deep Learning (CSCI 1051),Middlebury,Winter 2025,A
+333275282,"Programming, CS & ML",Senior Thesis (CSCI 0702),Middlebury,Fall 2025,A
+333275282,"Programming, CS & ML",Senior Thesis (CSCI 0702),Middlebury,Winter 2026,A
+333275282,"Programming, CS & ML",Advanced Study (CSCI 0500),Middlebury,Spring 2026,A
+333275282,"Programming, CS & ML",Quantum Computing (CSCI 0333),Middlebury,Fall 2026,IN PROGRESS
+333275282,Network science,Network Science (CSCI 0442),Middlebury,Spring 2025,A
+683390417,Math & statistics,MATH 220-1 Single-Variable Diff Calculus,Northwestern,Test credit,T
+683390417,Math & statistics,MATH 220-2 Single-Variable Integ Calculus,Northwestern,Test credit,T
+683390417,Math & statistics,MATH 285-1 Accel Math MMSS: First Year,Northwestern,Fall 2023,A
+683390417,Math & statistics,MATH 285-2 Accel Math MMSS: First Year,Northwestern,Winter 2024,A
+683390417,Math & statistics,MATH 285-3 Accel Math MMSS: First Year,Northwestern,Spring 2024,A
+683390417,Math & statistics,MATH 385-0 Probability & Stats for MMSS,Northwestern,Fall 2024,A-
+683390417,Math & statistics,MMSS 300-0 Foundations of Mathematical So,Northwestern,Fall 2024,A-
+683390417,Math & statistics,MATH 386-1 Econometrics for MMSS,Northwestern,Winter 2025,A
+683390417,Math & statistics,MATH 386-2 Econometrics for MMSS,Northwestern,Spring 2025,A
+683390417,Math & statistics,PHYSICS 311-1 Math Tools Phys Sciences,Northwestern,Fall 2024,A
+683390417,Math & statistics,PHYSICS 311-2 Math Tools Phys Sciences,Northwestern,Winter 2025,A
+683390417,Math & statistics,OXSC MANA 350 Mathematics: Analysis I,Oxford (St Catherine's),Fall 2025,A
+683390417,"Programming, CS & ML",STAT 201-0 Intro to Programming for DS,Northwestern,Spring 2024,A
+023095046,Math & statistics,Multivariable Calculus (MATH 151),Williams College,Fall 2021–2022,A-
+023095046,Math & statistics,Intro to Statistical Modeling (STAT 202),Williams College,Spring 2021–2022,A
+023095046,Math & statistics,Linear Algebra (MATH 250),Williams College,Fall 2022–2023,A
+023095046,Math & statistics,Discrete Math (MATH 200),Williams College,Spring 2022–2023,A
+023095046,Math & statistics,Applied Real Analysis (MATH 351),Williams College,Spring 2023–2024,A
+023095046,Math & statistics,Probability (MATH 341),Williams College,Fall 2024–2025,A-
+023095046,"Programming, CS & ML",Data Strctures & Advanced Prog (CSCI 136),Williams College,Spring 2021–2022,A
+023095046,"Programming, CS & ML",Principles of Programming Lang (CSCI 334),Williams College,Spring 2022–2023,A-
+023095046,"Programming, CS & ML",Natural Language Processing (CSCI 375),Williams College,Spring 2022–2023,A
+023095046,"Programming, CS & ML",Computer Organization (CSCI 237),Williams College,Fall 2023–2024,A-
+023095046,"Programming, CS & ML",Operating Systems (CSCI 432),Williams College,Fall 2023–2024,A
+023095046,"Programming, CS & ML",Algorithm Design & Analysis (CSCI 256),Williams College,Spring 2023–2024,A-
+023095046,"Programming, CS & ML",Causal Inference (CSCI 379),Williams College,Spring 2023–2024,A
+023095046,"Programming, CS & ML","Ind Reading: Computer Science, ""CS for Environmental Policy"" (CSCI 497)",Williams College,Fall 2024–2025,P
+023095046,"Programming, CS & ML",Machine Learning (CSCI 374),Williams College,Spring 2024–2025,A
+481898547,Math & statistics,Business Statistics,Dongguk University,2nd Sem 2021,B+
+481898547,Math & statistics,Probability and Statistics,Dongguk University,Winter Sem 2023,B+
+481898547,Math & statistics,Engineering Applications of Linear Algebra,Dongguk University,Winter Sem 2023,B0
+481898547,Math & statistics,Calculus1,Dongguk University,1st Sem 2024,B0
+481898547,Math & statistics,Calculus2,Dongguk University,2nd Sem 2024,B+
+481898547,Math & statistics,Regression Analysis (STAT 350-0),Northwestern University,Fall 2025,B+
+481898547,Math & statistics,Stat Theory/Methods-1 (STAT 420-1),Northwestern University,Fall 2025,B
+481898547,Math & statistics,Advanced Regression (STAT 353-0),Northwestern University,Winter 2026,B
+481898547,Math & statistics,Stat Theory/Methods-2 (STAT 420-2),Northwestern University,Winter 2026,B-
+481898547,Math & statistics,Stat Theory/Methods-3 (STAT 420-3),Northwestern University,Spring 2026,A-
+481898547,Math & statistics,Decision Models/Presc Analytic (OPNS 450-0),Northwestern University,Winter 2026,A
+481898547,Math & statistics,Gen Linear Model (STAT 456-0),Northwestern University,Fall 2026,in progress
+481898547,"Programming, CS & ML",Introduction to Python (COGS XSDC 18),UC San Diego Extension,Spring 2023,A-
+481898547,"Programming, CS & ML",Introduction to Data Science (COGS XSDC 9),UC San Diego Extension,Spring 2023,B
+481898547,"Programming, CS & ML",Computational Thinking,Dongguk University,2nd Sem 2021,B+
+481898547,"Programming, CS & ML",Principles of Management Information System,Dongguk University,2nd Sem 2021,B0
+481898547,"Programming, CS & ML",Data Mining,Dongguk University,2nd Sem 2023,B+
+481898547,"Programming, CS & ML",Data Engineering,Dongguk University,2nd Sem 2023,B+
+481898547,"Programming, CS & ML",Data Visualization,Dongguk University,2nd Sem 2023,B+
+481898547,"Programming, CS & ML",Management Science,Dongguk University,2nd Sem 2023,B+
+481898547,"Programming, CS & ML",Computer System,Dongguk University,2nd Sem 2023,B+
+481898547,"Programming, CS & ML",Database,Dongguk University,2nd Sem 2023,B+
+481898547,"Programming, CS & ML",Natural Language Processing,Dongguk University,1st Sem 2024,B+
+481898547,"Programming, CS & ML",Introduction to Artificial Intelligence,Dongguk University,1st Sem 2024,B+
+481898547,"Programming, CS & ML",Machine Learning & Data Science,Dongguk University,1st Sem 2024,A0
+481898547,"Programming, CS & ML",Data Science Capstone Design,Dongguk University,2nd Sem 2024,B+
+481898547,"Programming, CS & ML",Machine and Deep Learning,Dongguk University,2nd Sem 2024,A0
+481898547,"Programming, CS & ML",Intro to Machine Learning (STAT 415-0),Northwestern University,Spring 2026,B
+481898547,"Programming, CS & ML",Math of Machine Learning (STAT 435-0),Northwestern University,Spring 2026,A
+481898547,"Programming, CS & ML",Information Management (STAT 305-0),Northwestern University,Fall 2026,in progress
+481898547,Network science,Special Topics in CS: Graduate Social Network Analys (COMP_SCI 496-0),Northwestern University,Fall 2025,A
+709700792,Math & statistics,Discrete Mathematics,HSE,2023/24 mod. 2,7 (B+)
+709700792,Math & statistics,Calculus,HSE,2023/24 mod. 2,8 (A)
+709700792,Math & statistics,Linear Algebra and Geometry,HSE,2023/24 mod. 4,9 (A+)
+709700792,Math & statistics,Calculus,HSE,2023/24 mod. 4,9 (A+)
+709700792,Math & statistics,Calculus-2,HSE,2024/25 mod. 2,10 (A++)
+709700792,Math & statistics,Probability Theory and Mathematical Statistics,HSE,2024/25 mod. 2,8 (A)
+709700792,Math & statistics,Calculus II**,CUHK-Shenzhen,2024/25 mod. 4,7 (B+)
+709700792,Math & statistics,Probability and statistics II**,CUHK-Shenzhen,2024/25 mod. 4,7 (B+)
+709700792,Math & statistics,Additional Chapters of Probability Theory and Statistics,HSE,2025/26 mod. 2,8 (A)
+709700792,Math & statistics,Stochastic Processes and Time Series,HSE,2025/26 mod. 4,8 (A)
+709700792,"Programming, CS & ML",Python Programming,HSE,2023/24 mod. 1,9 (A+)
+709700792,"Programming, CS & ML",Algorithms and Data Structures,HSE,2023/24 mod. 2,7 (B+)
+709700792,"Programming, CS & ML",C++ Programming,HSE,2023/24 mod. 3,8 (A)
+709700792,"Programming, CS & ML",Algorithms and Data Structures,HSE,2023/24 mod. 4,8 (A)
+709700792,"Programming, CS & ML",Algorithms and Data Structures 2,HSE,2024/25 mod. 1,8 (A)
+709700792,"Programming, CS & ML",Computer Architecture and Operating Systems,HSE,2024/25 mod. 4,8 (A)
+709700792,"Programming, CS & ML",Introduction to Data Science**,CUHK-Shenzhen,2024/25 mod. 4,7 (B+)
+709700792,"Programming, CS & ML",Independent Programming Test. Advanced Level,HSE,2024/25 mod. 4,6 (B-)
+709700792,"Programming, CS & ML",Machine Learning 1,HSE,2025/26 mod. 2,10 (A++)
+709700792,"Programming, CS & ML",Introduction to Deep Learning,HSE,2025/26 mod. 3,10 (A++)
+709700792,"Programming, CS & ML",Machine Learning 2,HSE,2025/26 mod. 4,10 (A++)
+709700792,"Programming, CS & ML",Advanced Deep Learning Methods,HSE,2025/26 mod. 4,9 (A+)
+709700792,"Programming, CS & ML","Data Science, AI and Generative Models Independent Test. Advanced Level",HSE,2025/26 mod. 4,10 (A++)
+492685775,Math & statistics,Introduction to Statistics and Research Design (ES 2012),College of the Atlantic,WI-21,A
+492685775,Math & statistics,Biostatistics (ES 4048),College of the Atlantic,SP-21,A-
+492685775,Math & statistics,Introduction to Chaos and Fractals (ES 1026),College of the Atlantic,WI-22,A
+492685775,Math & statistics,Independent Study: Crash Course in Differential Equations & Dynamical Systems (IN 6010),College of the Atlantic,FA-22,A
+492685775,Math & statistics,Descriptive statistics,Université de Nantes,2018/19 S2,16.25/20
+492685775,"Programming, CS & ML",Independent Study: Digital Camera Engineering (IN 6010),College of the Atlantic,SP-20,A
+492685775,"Programming, CS & ML",Geographic Information Systems I: Foundations & Applications (HS 2020),College of the Atlantic,FA-20,A
+492685775,"Programming, CS & ML",AI: Futures Studies and Philosophy of Technology (HS 3097),College of the Atlantic,FA-20,A
+492685775,"Programming, CS & ML","Sensors, Controllers and Robots (ES 1074)",College of the Atlantic,SP-21,A
+492685775,"Programming, CS & ML",Applied Data Science (ES 2045),College of the Atlantic,FA-21,A
+492685775,"Programming, CS & ML",Independent Study: Image & Audio Generation and Editing using Python/C# (IN 6010),College of the Atlantic,FA-21,A
+492685775,"Programming, CS & ML",Applied Data Science II (ES 4062),College of the Atlantic,WI-22,A
+492685775,"Programming, CS & ML","Language, Power, and Computation: Algorithmic Text Analysis (HS 3112)",College of the Atlantic,WI-23,A
+492685775,"Programming, CS & ML",Independent Study: Applied Machine Learning on Large Datasets (IN 6010),College of the Atlantic,WI-23,A
+172620343,Math & statistics,BASIC PROBABILITY (52220),Hebrew University,2019/20 B,98
+172620343,Math & statistics,CALCULUS FOR STATISTICIANS A (52112),Hebrew University,2019/20 A,88
+172620343,Math & statistics,CALCULUS FOR STATISTICIANS B (52113),Hebrew University,2019/20 B,94
+172620343,Math & statistics,PRINCIPLES AND APPLICATIONS IN STAT ANALYSIS (52221),Hebrew University,2020/1 A,96
+172620343,Math & statistics,Linear Algebra for Statistics (52322),Hebrew University,2020/1 A,98
+172620343,Math & statistics,Probability for Statistics students (52324),Hebrew University,2020/1 B,83
+172620343,Math & statistics,REGRESSION AND STATISTICAL MODELS (52571),Hebrew University,2020/1 B,91
+172620343,Math & statistics,Statistical Inference and Its Applications (52325),Hebrew University,2021/2 A,66
+172620343,Math & statistics,STATISTICS LAB (52568),Hebrew University,2021/2 A,100
+172620343,Math & statistics,Topics in Estimation From Sample From Surveys (52750),Hebrew University,2021/2 B,88
+172620343,Math & statistics,"Simulations in Statistics (52001), extra studies",Hebrew University,B (year not printed),00
+172620343,Math & statistics,MODELING UNDER UNCERTAINTY (ORIE 5530),Cornell,Fall 2025,A-
+172620343,"Programming, CS & ML",INTRODUCTION TO COMPUTER SCIENCE (67101),Hebrew University,2019/20 A,91
+172620343,"Programming, CS & ML",PROGRAMMING WORKSHOP IN C & C++ (67320),Hebrew University,2019/20 S,88
+172620343,"Programming, CS & ML",INTRODUCTION TO OBJECT ORIENTED (67125),Hebrew University,2020/1 A,89
+172620343,"Programming, CS & ML",DATA MINING (47717),Hebrew University,2020/1 B,95
+172620343,"Programming, CS & ML",Data structures and algorithms (52411),Hebrew University,2020/1 A,93
+172620343,"Programming, CS & ML",Data Analysis with R (52414),Hebrew University,2020/1 B,98
+172620343,"Programming, CS & ML",Databases (67506),Hebrew University,2021/2 B,92
+172620343,"Programming, CS & ML",Big Data Mining. (52002),Hebrew University,2021/2 B,99
+172620343,"Programming, CS & ML",Statistical learning and data analysis (52525),Hebrew University,2021/2 B,94
+172620343,"Programming, CS & ML",MACHINE LEARNING ENGINEERING (CS 5781),Cornell,Fall 2025,A
+172620343,"Programming, CS & ML","DESIGN. & BUILD. AI SOLUTIONS (NBAY 6170, 1.50 credits)",Cornell,Fall 2025,B+
+172620343,"Programming, CS & ML",APPLIED DATA & DECISIONMAKING (INFO 5370),Cornell,Fall 2025,A
+172620343,"Programming, CS & ML",MACHINE LEARNING FOR HEALTH (INFO 5375),Cornell,Spring 2026,A-
+172620343,"Programming, CS & ML",FAIRNESS IN MACHINE LEARNING (INFO 5390),Cornell,Spring 2026,A
+172620343,"Programming, CS & ML",RL WITH OR APPLICATIONS (ORIE 5570),Cornell,Spring 2026,A+
+172620343,"Programming, CS & ML",INDEPENDENT RESEARCH (INFO 7900),Cornell,Spring 2026,A+
+172620343,Network science,"NETWORKS,CROWDS AND MARKETS (47711)",Hebrew University,2019/20 B,96
+868321800,Math & statistics,Calc Func One/Sev Variable (MATH008),Dartmouth College,23F,A
+868321800,Math & statistics,Calc of Vector-Valued Fctns (MATH013),Dartmouth College,24W,A
+868321800,Math & statistics,Linear Algebra (MATH024),Dartmouth College,24S,A-
+868321800,Math & statistics,Algebra (MATH071),Dartmouth College,24F,A- (citation)
+868321800,Math & statistics,Differential Geometry I (MATH042),Dartmouth College,25W,A
+868321800,Math & statistics,Abstract Algebra (MATH081),Dartmouth College,25W,A (citation)
+868321800,Math & statistics,Reading Course (MATH087),Dartmouth College,25X,A
+868321800,Math & statistics,Real Analysis (MATH063),Dartmouth College,26W,A-
+868321800,Math & statistics,Differential Topology (MATH104),Dartmouth College,26W,A
+868321800,Math & statistics,Topics in Probability Theor (MATH100),Dartmouth College,26S,B
+868321800,Math & statistics,Logic: Honors (MATH069),Dartmouth College,27W,in progress
+868321800,Math & statistics,Topics in Applied Math (MATH106),Dartmouth College,27W,in progress
+868321800,"Programming, CS & ML",Critical Analysis in GIS (GEOG055),Dartmouth College,26S,A
+868321800,"Programming, CS & ML",Geographical Info Systems (GEOG09.01),Dartmouth College,26S,A
+480108547,Math & statistics,Multivariable Calculus (MATH 151),Williams College,Fall 2015,A
+480108547,Math & statistics,Linear Algebra (MATH 250),Williams College,Spring 2016,A
+480108547,Math & statistics,Abstract Algebra (MATH 355),Williams College,Fall 2016,A-
+480108547,Math & statistics,Statistics & Data Analysis (STAT 201),Williams College,Fall 2016,A
+480108547,Math & statistics,The little Questions (MATH 331),Williams College,Spring 2017,A
+480108547,Math & statistics,Regression and Forecasting (STAT 346),Williams College,Spring 2017,A-
+480108547,Math & statistics,Probability (MATH 341),Williams College,Fall 2017,A
+480108547,Math & statistics,Applied Real Analysis (MATH 351),Williams College,Fall 2017,A
+480108547,Math & statistics,Differential Equations (MATH 309),Williams College,Spring 2018,A
+480108547,Math & statistics,Mathematical Modeling (MATH 433),Williams College,Fall 2018,A
+480108547,Math & statistics,"Math, Statistics and R Programming Bootcamp (APSTA-GE 2006)",NYU,Fall 2025,P
+480108547,Math & statistics,Practicum in Applied Statistics: Applied Probability (APSTA-GE 2351),NYU,Fall 2025,A
+480108547,Math & statistics,Generalized Linear Models and Extensions (APSTA-GE 2044),NYU,Spring 2026,A
+480108547,Math & statistics,Frequentist Inference (APSTA-GE 2122),NYU,Spring 2026,A
+480108547,Math & statistics,Bayesian Inference (APSTA-GE 2123),NYU,Spring 2026,A
+480108547,Math & statistics,Causal Inference (APSTA-GE 2012),NYU,Fall 2026,***
+480108547,Math & statistics,Multi-Level Modeling: Nested Data/Longitudinal Data (APSTA-GE 2042),NYU,Fall 2026,***
+480108547,Math & statistics,Statistical Practice and Proficiency (APSTA-GE 2401),NYU,Fall 2026,***
+480108547,Math & statistics,Evaluating Policies and Predictions (APSTA-GE 2135),NYU,Spring 2027,***
+480108547,"Programming, CS & ML",Intro to Computer Science (CSCI 134),Williams College,Spring 2016,A-
+480108547,"Programming, CS & ML",Statistical Computing (STAT 359),Williams College,Spring 2018,A-
+480108547,"Programming, CS & ML",Messy Data and Machine Learning (APSTA-GE 2047),NYU,Fall 2025,A
+480108547,"Programming, CS & ML",Data Science for Social Impact (APSTA-GE 2331),NYU,Fall 2025,A
+480108547,"Programming, CS & ML",Practicum in Applied Statistics: Statistical Computing (APSTA-GE 2352),NYU,Fall 2025,A
+480108547,"Programming, CS & ML",Supervised and Unsupervised Machine Learning (APSTA-GE 2011),NYU,January 2026,A
+480108547,"Programming, CS & ML",Databases and Data Science Practicum (APSTA-GE 2017),NYU,Spring 2026,A
+480108547,"Programming, CS & ML",Urban Spatial Analytics (CUSP-GX 8033),NYU,Spring 2026,A
+519814789,Math & statistics,Intermediate Calculus (MATH 121),Amherst College,Fall 2018,A
+519814789,Math & statistics,Multivariable Calculus (MATH 211),Amherst College,Spring 2019,A-
+519814789,Math & statistics,Intermediate Statistics (STAT 230),Amherst College,Spring 2019,A
+519814789,Math & statistics,Mathematical Reasoning (MATH 220),Amherst College,Fall 2019,A
+519814789,Math & statistics,Probability (STAT 360),Amherst College,Fall 2019,B
+519814789,Math & statistics,Linear Algebra W Applicat (MATH 272),Amherst College,Spring 2020,A
+519814789,Math & statistics,"Groups, Rings and Fields (MATH 350)",Amherst College,Fall 2020,A
+519814789,Math & statistics,Multivariate Data Analys (STAT 240),Amherst College,Fall 2020,A
+519814789,Math & statistics,Intro to Analysis (MATH 355),Amherst College,Spring 2021,A
+519814789,Math & statistics,Theoretical Statistics (MATH 370),Amherst College,Spring 2021,P
+519814789,Math & statistics,Functns Complex Variable (MATH 345),Amherst College,Fall 2021,P
+519814789,Math & statistics,Advanced Data Analysis (STAT 495),Amherst College,Fall 2021,B+
+519814789,Math & statistics,Mathematical Modeling (MATH 140),Amherst College,Spring 2022,A
+519814789,"Programming, CS & ML",Intro Computer Science I (COSC 111),Amherst College,Spring 2019,B+
+519814789,"Programming, CS & ML",Intro Comp Science II (COSC 112),Amherst College,Spring 2020,A
+519814789,"Programming, CS & ML",Data Science (STAT 231),Amherst College,Spring 2020,A
+519814789,"Programming, CS & ML",Data Structures (COSC 211),Amherst College,Spring 2021,A-
+589394020,Math & statistics,Calculus I (MATH 111),Emory,Fall 2020,A
+589394020,Math & statistics,Adv.Calculus for Data Sciences (MATH 210),Emory,Spring 2021,B+
+589394020,Math & statistics,Intro.to Scientific Methods (QTM 110),Emory,Spring 2021,A
+589394020,Math & statistics,Probab.& Stat. for Economists (ECON 220),Emory,Fall 2021,A
+589394020,Math & statistics,Linear Algebra (MATH 221),Emory,Fall 2021,B+
+589394020,Math & statistics,Calculus II (MATH 112),Emory,Fall 2022,A
+589394020,Math & statistics,Numerical Analysis (MATH 315),Emory,Fall 2022,A
+589394020,Math & statistics,Mathematical Statistics I (MATH 361),Emory,Fall 2022,A
+589394020,Math & statistics,Foundations of Mathematics (MATH 250),Emory,Spring 2023,B+
+589394020,Math & statistics,Mathematical Statistics II (MATH 362),Emory,Spring 2023,A
+589394020,Math & statistics,Differential Equations (MATH 212),Emory,Fall 2023,A
+589394020,Math & statistics,Numerical Analysis I (MATH 515),Emory,Fall 2023,A-
+589394020,Math & statistics,Linear Optimization (MATH 346),Emory,Spring 2024,A-
+589394020,Math & statistics,Non-Linear Optimization (MATH 347),Emory,Spring 2024,A-
+589394020,Math & statistics,"Honors (MATH 495BW, honors thesis)",Emory,Spring 2024,A
+589394020,Math & statistics,Real Analysis I (MATH 411),Emory,Fall 2024,S
+589394020,Math & statistics,INTRODUCTION TO STOCHASTIC PROCESSES I (STATS 217),Stanford,2025-2026 Summer,CR
+589394020,"Programming, CS & ML",Intro to Computer Science I (CS 170),Emory,Fall 2020,A-
+589394020,"Programming, CS & ML",Intro.to Stat.Computing I (QTM 150),Emory,Fall 2020,A
+589394020,"Programming, CS & ML",Intro.to Stat.Computing II (QTM 151),Emory,Spring 2021,A
+589394020,"Programming, CS & ML",Data and Decision Analytics (ISOM 350),Emory,Spring 2021,A
+589394020,"Programming, CS & ML","Special Topics: QTM (Elem.of Data Sci:Python, SQL,R; QTM 385)",Emory,Summer 2022,A
+589394020,"Programming, CS & ML",Special Topics: QTM (Data Sci. Startups &Enterprise; QTM 385),Emory,Spring 2023,A
+589394020,"Programming, CS & ML",Econ.Computer Prog.& Data Mgmt (ECON 725),Emory,Fall 2023,A
+589394020,"Programming, CS & ML",Foundations of Comp.Science (CS 224),Emory,Spring 2024,A
+589394020,"Programming, CS & ML",Data Sciences for Economics (ECON 520),Emory,Spring 2024,A
+589394020,"Programming, CS & ML",Big Data Econometrics (ECON 524),Emory,Fall 2024,A
+589394020,Network science,"SOCIAL AND ECONOMIC NETWORKS (ECON 291, PhD-level)",Stanford,2025-2026 Spring,A
+015356814,Math & statistics,MATH 101 Calculus I,Sabanci (BSc),Fall 2021-2022 (NA in Spring 2020-2021),C+
+015356814,Math & statistics,MATH 102 Calculus II,Sabanci (BSc),Summer 2021-2022 (W in Spring 2021-2022),A
+015356814,Math & statistics,MATH 201 Linear Algebra,Sabanci (BSc),Fall 2022-2023,A-
+015356814,Math & statistics,MATH 203 Introduction to Probability,Sabanci (BSc),Fall 2022-2023,B
+015356814,Math & statistics,MATH 204 Discrete Mathematics,Sabanci (BSc),Spring 2022-2023,B+
+015356814,Math & statistics,MATH 306 Statistical Modelling,Sabanci (BSc),Spring 2022-2023,C
+015356814,Math & statistics,MATH 317 Elementary Number Theory,Sabanci (BSc),Spring 2023-2024,C-
+015356814,Math & statistics,ENS 505 Methods of Statist. Inference,Sabanci (MS),Spring 2025-2026,B+
+015356814,"Programming, CS & ML",IF 100 Comput.Approac.to Prob.Solving,Sabanci (BSc),"Spring 2022-2023 (earlier NA, C-)",A
+015356814,"Programming, CS & ML",CS 201 Introduction to Computing,Sabanci (BSc),Fall 2022-2023,A
+015356814,"Programming, CS & ML",CS 204 Advanced Programming,Sabanci (BSc),Spring 2022-2023,B+
+015356814,"Programming, CS & ML",CS 210 Introduction to Data Science,Sabanci (BSc),Spring 2022-2023,A-
+015356814,"Programming, CS & ML",CS 300 Data Structures,Sabanci (BSc),Fall 2023-2024,B+
+015356814,"Programming, CS & ML",CS 306 Database Systems,Sabanci (BSc),Fall 2023-2024,B
+015356814,"Programming, CS & ML",CS 301 Algorithms,Sabanci (BSc),Spring 2023-2024,B-
+015356814,"Programming, CS & ML",CS 307 Operating Systems,Sabanci (BSc),Spring 2023-2024,F
+015356814,"Programming, CS & ML",CS 412 Machine Learning,Sabanci (BSc),Spring 2023-2024,A
+015356814,"Programming, CS & ML",CS 404 Artificial Intelligence,Sabanci (BSc),Fall 2024-2025,B+
+015356814,"Programming, CS & ML",CS 411 Cryptography,Sabanci (BSc),Fall 2024-2025,C-
+015356814,"Programming, CS & ML",CS 445 Natural Language Processing,Sabanci (BSc),Fall 2024-2025,A
+015356814,"Programming, CS & ML",CS 449 Human Computer Interaction,Sabanci (BSc),Fall 2024-2025,B
+015356814,"Programming, CS & ML",CS 308 Software Engineering,Sabanci (BSc),Spring 2024-2025,B+
+015356814,"Programming, CS & ML",ENS 491 Graduation Project (Design),Sabanci (BSc),Fall 2024-2025,A
+015356814,"Programming, CS & ML",ENS 492 Graduation Project(Implement.),Sabanci (BSc),Spring 2024-2025,A
+015356814,"Programming, CS & ML",CS 512 Machine Learning,Sabanci (MS),Fall 2025-2026,A
+015356814,"Programming, CS & ML",IE 525 OperationsResearch&DataMining,Sabanci (MS),Fall 2025-2026,A
+015356814,"Programming, CS & ML",DS 591 Directed Research,Sabanci (MS),Spring 2025-2026,A
+015356814,"Programming, CS & ML",CS 540 Data & AI Ethics,Sabanci (MS),Fall 2026-2027,Registered (in progress)
+015356814,Network science,CS 514 Network Science,Sabanci (MS),Spring 2025-2026,A
+691003952,Math & statistics,QR: Calculus I (MATH 021),Univ. of Vermont,Fall 2019,A-
+691003952,Math & statistics,QR: Calculus II (MATH 022),Univ. of Vermont,Spring 2020,A
+691003952,Math & statistics,QR: Calculus III (MATH 121),Univ. of Vermont,Fall 2020,A+
+691003952,Math & statistics,QR: Applied Linear Algebra (MATH 122),Univ. of Vermont,Fall 2020,B
+691003952,Math & statistics,QR: Discrete Structures (CS 064),Univ. of Vermont,Fall 2020,A-
+691003952,Math & statistics,QR:Basic Statistical Methods 1 (STAT 141),Univ. of Vermont,Fall 2020,A-
+691003952,Math & statistics,QR: Basic Combinatorial Theory (MATH 173),Univ. of Vermont,Spring 2021,B+
+691003952,Math & statistics,QR: Applied Probability (STAT 151),Univ. of Vermont,Spring 2021,A
+691003952,Math & statistics,QR:Stat Computing&Data Anlysis (STAT 201),Univ. of Vermont,Spring 2021,A
+691003952,Math & statistics,QR:Adv Engineering Mathematics (MATH 271),Univ. of Vermont,Summer 2021,A
+691003952,Math & statistics,QR: Statistical Methods II (STAT 221),Univ. of Vermont,Fall 2021,A+
+691003952,Math & statistics,QR:Stats for Qualty&Productvty (STAT 224),Univ. of Vermont,Fall 2021,A
+691003952,Math & statistics,QR:Appld Multivariate Analysis (STAT 223),Univ. of Vermont,Spring 2022,A+
+691003952,Math & statistics,Bayesian Statistics (STAT 6300),Univ. of Vermont (grad),Fall 2023,A+
+691003952,"Programming, CS & ML",QR:Cptr Prog I: Python (Green) (CS 021),Univ. of Vermont,Fall 2019,C
+691003952,"Programming, CS & ML",QR: Intermediate Programming (CS 110),Univ. of Vermont,Spring 2020,A-
+691003952,"Programming, CS & ML",QR: Intro to Data Science (STAT 087),Univ. of Vermont,Spring 2020,A-
+691003952,"Programming, CS & ML",QR: Data Struc & Algorithms (CS 124),Univ. of Vermont,Spring 2021,A-
+691003952,"Programming, CS & ML",QR:Adv Programming: C++ (CS 120),Univ. of Vermont,Fall 2021,A+
+691003952,"Programming, CS & ML",QR:Basics of Data Science (CS 187),Univ. of Vermont,Fall 2021,A+
+691003952,"Programming, CS & ML",QR: Database Systems (CS 204),Univ. of Vermont,Spring 2022,A+
+691003952,"Programming, CS & ML",QR:Algorithm Design & Analysis (CS 224),Univ. of Vermont,Spring 2022,A
+691003952,"Programming, CS & ML",QR: Data Science I (STAT 287),Univ. of Vermont,Fall 2022,A+
+691003952,"Programming, CS & ML",Bioinformatics&Data Anlysis (MMG 231),Univ. of Vermont,Fall 2022,A+
+691003952,"Programming, CS & ML",QR: Machine Learning (CS 254),Univ. of Vermont (both records),Spring 2023,A+
+691003952,"Programming, CS & ML",QR: Advanced Bioinformatics (MMG 232),Univ. of Vermont (grad),Spring 2023,A+
+691003952,"Programming, CS & ML",Data Science II (STAT 6870),Univ. of Vermont (grad),Spring 2024,A
+691003952,Network science,Statistical Network Analysis (CSYS 6990),Univ. of Vermont (grad),Spring 2024,A
+315665879,Math & statistics,MATH 16110 Honors Calculus I (IBL),U Chicago,Autumn 2022,A
+315665879,Math & statistics,MATH 16210 Honors Calculus II (IBL),U Chicago,Winter 2023,A
+315665879,Math & statistics,MATH 16310 Honors Calculus III (IBL),U Chicago,Spring 2023,A
+315665879,Math & statistics,MATH 20250 Abstract Linear Algebra,U Chicago,Autumn 2023,A-
+315665879,Math & statistics,MATH 20700 Honors Analysis in Rn I,U Chicago,Autumn 2023,A
+315665879,Math & statistics,MATH 20800 Honors Analysis in Rn II,U Chicago,Winter 2024,A
+315665879,Math & statistics,MATH 20900 Honors Analysis in Rn III,U Chicago,Spring 2024,A-
+315665879,Math & statistics,MATH 27410 Honors Combinatorics,U Chicago,Spring 2024,A-
+315665879,Math & statistics,MATH 25700 Honors Basic Algebra I,U Chicago,Autumn 2024,A
+315665879,Math & statistics,MATH 27000 Basic Complex Variables,U Chicago,Autumn 2024,A
+315665879,Math & statistics,MATH 25800 Honors Basic Algebra II,U Chicago,Winter 2025,A-
+315665879,Math & statistics,MATH 26200 Point-Set Topology,U Chicago,Winter 2025,A
+315665879,Math & statistics,MATH 24400 Introduction to Algebraic Geometry,U Chicago,Spring 2025,P
+315665879,Math & statistics,MATH 25900 Honors Basic Algebra III,U Chicago,Spring 2025,B-
+315665879,Math & statistics,MATH 26300 Introduction to Algebraic Topology,U Chicago,Spring 2025,A
+315665879,Math & statistics,"MATH 23500 Markov Chains, Martingales, and Brownian Motion",U Chicago,Spring 2026,A-
+315665879,Math & statistics,LINEAR ALGEBRA (MATH 3E),Peralta (Laney College),2022 Spring,A
+315665879,Math & statistics,MATH-290 Analytc Geometry&calculus III,Contra Costa College,Fall 2021,A
+315665879,Math & statistics,STAT 2 INTRO TO STAT,UC Berkeley,2021 Summer,A
+315665879,"Programming, CS & ML",CMSC 14100 Introduction to Computer Science I,U Chicago,Autumn 2023,A
+315665879,"Programming, CS & ML",CMSC 14200 Introduction to Computer Science II,U Chicago,Winter 2024,A
+315665879,"Programming, CS & ML",LING 28620 Computational Linguistics,U Chicago,Winter 2024,A
+315665879,"Programming, CS & ML",CMSC 14300 Systems Programming I,U Chicago,Spring 2024,A-
+315665879,"Programming, CS & ML",TTIC 31020 Introduction to Machine Learning,U Chicago,Winter 2025,A
+315665879,"Programming, CS & ML",MATH 35607 Introduction to Machine Learning,U Chicago,Autumn 2025,A
+315665879,"Programming, CS & ML",CMSC 23710 Scientific Visualization,U Chicago,Winter 2026,A
+315665879,"Programming, CS & ML",LING 22800 Advanced Computational Linguistics,U Chicago,Spring 2026,A
+970611048,Math & statistics,Linear Algebra,Shanghai Normal,2017 Fall,B
+970611048,Math & statistics,Advanced Mathematics,Shanghai Normal,2017 Fall,A
+970611048,Math & statistics,Advanced Mathematics,Shanghai Normal,2018 Spring,C+
+970611048,Math & statistics,Probability Theory and Mathematical Statistics,Shanghai Normal,2018 Spring,A
+970611048,Math & statistics,Methods of Mathematical Physics,Shanghai Normal,2018 Fall,A
+970611048,Math & statistics,Group Theory,ECNU,2021 Autumn,A
+970611048,Math & statistics,Time Series Analysis,ECNU,2022 Spring,B
+970611048,"Programming, CS & ML",Fundamentals of Computer Culture,Shanghai Normal,2018 Spring,B
+970611048,"Programming, CS & ML",Technology of Computer Application,Shanghai Normal,2018 Fall,D+
+970611048,"Programming, CS & ML",Computational Physics,ECNU,2021 Autumn,A-
+970611048,"Programming, CS & ML",Advanced Signal Processing,Fudan,2024 Autumn,B
+970611048,"Programming, CS & ML",Artificial Intelligence,Fudan,2024 Autumn,B+
+970611048,"Programming, CS & ML",Big Data and Internet Public Opinion Research,Fudan,2024 Autumn,A-
+970611048,Network science,Chaotic dynamics and complex networks,ECNU,2022 Spring,A
+970611048,Network science,Complex network system theory and applications,Fudan,2024 Autumn,A
+065115837,Math & statistics,ANALYTIC GEOMETRY & CALCULUS I (MATH 16500),IU Indianapolis,Fall 2023,A
+065115837,Math & statistics,MULTIDIMENSIONAL MATHEMATICS (MATH 17100),IU Indianapolis,Fall 2023,A
+065115837,Math & statistics,ANALYTIC GEOMETRY&CALCULUS II (MATH 16600),IU Indianapolis,Spring 2024,A
+065115837,Math & statistics,MULTIVARIATE CALCULUS (MATH-I 261),IU Indianapolis,Fall 2024,A-
+065115837,Math & statistics,LOGIC & FOUNDATIONS/ALGEBRA (MATH-I 300),IU Indianapolis,Fall 2024,B
+065115837,Math & statistics,ELEM LINEAR ALGEBRA (MATH-I 351),IU Indianapolis,Spring 2025,A
+065115837,Math & statistics,ORDINARY DIFFERENTIAL EQUATNS (MATH-I 366),IU Indianapolis,Spring 2025,A-
+065115837,Math & statistics,FOUNDATIONS OF ANALYSIS I (MATH-I 444),IU Indianapolis,Fall 2025,C+
+065115837,Math & statistics,INTRODUCTION TO STATISTICS (STAT-I 350),IU Indianapolis,Fall 2025,A+
+065115837,Math & statistics,LINEAR ALGEBRA II FOR DATA SCI (MATH-I 354),IU Indianapolis,Spring 2026,A+
+065115837,Math & statistics,INTRO TO APPLIED MATH/MODELING (MATH-I 426),IU Indianapolis,Spring 2026,A
+065115837,Math & statistics,INTRODUCTION TO BIOMATHEMATICS (MATH-I 555),IU Indianapolis,Spring 2026,A
+065115837,Math & statistics,NUMERICAL METHODS (MATH-I 414),IU Indianapolis,Fall 2026,NR
+065115837,Math & statistics,DISCRETE MODELING (MATH-I 423),IU Indianapolis,Fall 2026,NR
+065115837,Math & statistics,PROBABILITY (STAT-I 416),IU Indianapolis,Fall 2026,NR
+065115837,Math & statistics,STATISTICAL THEORY (STAT-I 417),IU Indianapolis,Spring 2027,NR
+065115837,"Programming, CS & ML",DATA ORG AND REPRESENTATION (LIS-S 202),IU Indianapolis,Fall 2024,A-
+065115837,"Programming, CS & ML",INTRO COMPUTERS & PROGRAMMING (CSCI-C 200),IU Indianapolis,Spring 2025,A
+065115837,"Programming, CS & ML",INFORMATION REPRESENTATION (INFO-I 308),IU Indianapolis,Spring 2025,A
+065115837,"Programming, CS & ML",INTRO TO ARTIFICIAL INTEL (AII-I 100),IU Indianapolis,Fall 2025,A+
+065115837,"Programming, CS & ML",VISUALIZING INFO (NEWM-N 328),IU Indianapolis,Fall 2025,W
+065115837,"Programming, CS & ML",INTRO STATISTICAL LEARNING (INFO-I 415),IU Indianapolis,Spring 2026,A+
+065115837,"Programming, CS & ML",CLOUD COMPUTING FOR DATA SCI (DSCI-D 416),IU Indianapolis,Fall 2026,NR
+065115837,"Programming, CS & ML",DEEP LEARNING NEURAL NETWORKS (DSCI-D 418),IU Indianapolis,Fall 2026,NR
+065115837,"Programming, CS & ML",COLLABORATIVE HUMAN-AI SYSTEMS (AII-I 300),IU Indianapolis,Spring 2027,NR
+065115837,"Programming, CS & ML",WEB MINING (DSCI-D 428),IU Indianapolis,Spring 2027,NR
+065115837,"Programming, CS & ML",DATA FLUENCY (INFO-I 223),IU Indianapolis,Spring 2027,NR
+377679642,Math & statistics,"Calculus I (MATH 1151; transferred as MATH 1341 Calculus 1 for Sci/Engr, T)",Columbus State CC,2023 Spring,A
+377679642,Math & statistics,Linear Algebra (MAT291),Bunker Hill CC,Fall 2025,A
+377679642,Math & statistics,Calculus II (MAT282),Bunker Hill CC,Summer 2026,A
+377679642,Math & statistics,Discrete Structures (CS 1800),Northeastern,Fall 2023,A
+377679642,Math & statistics,Seminar for CS 1800 (CS 1802),Northeastern,Fall 2023,A
+377679642,Math & statistics,Mathematics of Data Models (CS 2810),Northeastern,Spring 2024,A
+377679642,Math & statistics,Intro to Math Reasoning (MATH 1365),Northeastern,Spring 2024,B+
+377679642,Math & statistics,Statistics and Software (MATH 2280; AP Statistics credit; at Columbus State the same AP exam is listed as STAT 2450 Intro to Stats Analysis),Northeastern (transfer),—,T
+377679642,"Programming, CS & ML",Computer Fundamentals (CSCI 1001),Columbus State CC,2022 Autumn,A
+377679642,"Programming, CS & ML",Fundamentals of Computer Sci 1 (CS 2500),Northeastern,Fall 2023,B+
+377679642,"Programming, CS & ML",Fundamentals of Computer Sci 2 (CS 2510),Northeastern,Spring 2024,B+
+377679642,"Programming, CS & ML",Object-Oriented Design (CS 3500),Northeastern,Fall 2024,B+
+377679642,"Programming, CS & ML",Programming in C++ (CS 3520),Northeastern,Fall 2024,A
+377679642,"Programming, CS & ML",Foundations of Cybersecurity (CY 2550),Northeastern,Fall 2024,A
+377679642,"Programming, CS & ML",Algorithms & Data (CS 3000),Northeastern,Spring 2025,C+
+377679642,"Programming, CS & ML",Introduction to Databases (CS 3200),Northeastern,Spring 2025,A-
+377679642,"Programming, CS & ML",Computer Systems (CS 3650),Northeastern,Spring 2025,W
+377679642,"Programming, CS & ML",Machine Learning/Data Mining 1 (DS 4400),Northeastern,Spring 2025,A-
+377679642,"Programming, CS & ML",Principles of AI (CS 4100),Northeastern,Spring 2026,B-
+377679642,"Programming, CS & ML",Research (CS 2992),Northeastern,Spring 2026,S
+377679642,"Programming, CS & ML",Research Practicum (CS 4545),Northeastern,Spring 2026,A
+377679642,"Programming, CS & ML",Machine Learning/Data Mining 2 (DS 4420),Northeastern,Spring 2026,A
+377679642,"Programming, CS & ML",Jr/Sr Honors Project 2 (CS 4971),Northeastern,Fall 2026,IN PROGRESS
+377679642,"Programming, CS & ML","Computer Systems (CS 3650, retake)",Northeastern,Spring 2027,IN PROGRESS
+377679642,"Programming, CS & ML",Theory of Computation (CS 3800),Northeastern,Spring 2027,IN PROGRESS
+377679642,"Programming, CS & ML",Fundamentals of Software Engin (CS 4530),Northeastern,Spring 2027,IN PROGRESS
+636166210,Math & statistics,DIFF&INTGL CALCULUS (MATH 31A),UCLA,Fall 2021,B
+636166210,Math & statistics,INTEGRTN&INF SERIES (MATH 31B),UCLA,Winter 2022,A
+636166210,Math & statistics,CALC OF SEVRL VAR (MATH 32A),UCLA,Winter 2022,A-
+636166210,Math & statistics,CALC OF SEVRL VAR (MATH 32B),UCLA,Spring 2022,A-
+636166210,Math & statistics,LINEAR ALGBRA&APPLS (MATH 33A),UCLA,Spring 2022,A
+636166210,Math & statistics,INTRO-STAT REASON (STATS 10),UCLA,Spring 2022,A+
+636166210,Math & statistics,LINEAR ALGEBRA (MATH 115A),UCLA,Summer 2022,A
+636166210,Math & statistics,DIFFERNTL EQUATIONS (MATH 33B),UCLA,Summer 2022,C
+636166210,Math & statistics,DISCRETE STRUCTURES (MATH 61),UCLA,Fall 2022,A-
+636166210,Math & statistics,INT DATA ANALY REGR (STATS 101A),UCLA,Winter 2023,A+
+636166210,Math & statistics,ANALYSIS (MATH 131A),UCLA,Spring 2023,B+
+636166210,Math & statistics,INTRO-PROBABILITY (MATH 170E),UCLA,Spring 2023,A
+636166210,Math & statistics,DSGN&ANLY-EXPERIMNT (STATS 101B),UCLA,Summer 2023,A
+636166210,Math & statistics,MATHEMTCL MODELING (MATH 142),UCLA,Fall 2023,A-
+636166210,Math & statistics,APPLD NUMRICL MTHDS (MATH 151A),UCLA,Fall 2023,B
+636166210,Math & statistics,INT REGR DATA MINNG (STATS 101C),UCLA,Fall 2023,A+
+636166210,Math & statistics,INTRO TO STATISTICS (MATH 170S),UCLA,Winter 2024,A+
+636166210,Math & statistics,CMPLX ANLY-APLICTNS (MATH 132),UCLA,Spring 2024,B
+636166210,Math & statistics,OPTIMIZATION (MATH 164),UCLA,Spring 2024,A+
+636166210,Math & statistics,LINEAR MODELS (STATS 100C),UCLA,Spring 2024,A-
+636166210,Math & statistics,MONTE CARLO METHODS (STATS 102C),UCLA,Fall 2024,A
+636166210,Math & statistics,"STATS CONSULTING (STATS 141XP; multiple-term, begun as 140XP in Fall 2024)",UCLA,Winter 2025,A
+636166210,Math & statistics,APPLD NUMRICL MTHDS (MATH 151B),UCLA,Winter 2025,A-
+636166210,Math & statistics,INTRO CMPTTN&OPTZTN (STATS 102B),UCLA,Spring 2025,A
+636166210,Math & statistics,Inference and Representation (DS-GA 1005),NYU,Fall 2026,*** (in progress)
+636166210,"Programming, CS & ML",INTRO TO COM SCI 1 (COM SCI 31),UCLA,Spring 2022,A
+636166210,"Programming, CS & ML",PROGRAMMING WITH R (STATS 20),UCLA,Fall 2022,A
+636166210,"Programming, CS & ML",PYTHON-APPLICATNS I (COMPTNG 16A),UCLA,Winter 2023,A+
+636166210,"Programming, CS & ML",ALGORITHMS (MATH 182),UCLA,Spring 2023,B+
+636166210,"Programming, CS & ML",INTRO-COMP STATS-R (STATS 102A),UCLA,Winter 2024,A
+636166210,"Programming, CS & ML",INTRO-PATTERN RECOG (STATS C161),UCLA,Fall 2024,A
+636166210,"Programming, CS & ML",INTRO TEXT MINING (STATS 133),UCLA,Winter 2025,A+
+636166210,"Programming, CS & ML",INTRO TO DATABASES (STATS 167),UCLA,Spring 2025,A
+636166210,"Programming, CS & ML",Introduction to Data Science (DS-GA 1001),NYU,Fall 2025,A
+636166210,"Programming, CS & ML",Database Systems (DS-GA 2433),NYU,Fall 2025,A-
+636166210,"Programming, CS & ML",Special Topics in Data Science: Learning from Small Data (DS-GA 3001-003),NYU,Fall 2025,A
+636166210,"Programming, CS & ML",Machine Learning (DS-GA 1003),NYU,Spring 2026,A-
+636166210,"Programming, CS & ML",Big Data (DS-GA 1004),NYU,Spring 2026,A
+636166210,"Programming, CS & ML",Special Topics in Data Science: Reinforcement Learning (DS-GA 3001-001),NYU,Spring 2026,A-
+636166210,"Programming, CS & ML",Capstone Project and Presentation (DS-GA 1006),NYU,Fall 2026,*** (in progress)
+636166210,"Programming, CS & ML",Independent Study in Data Science (DS-GA 1010),NYU,Fall 2026,*** (in progress)
+071200201,Math & statistics,Calculus C (01014103),Shanghai University,2020/21 Autumn,84 (3.3)
+071200201,Math & statistics,Statistics for Social Science A (02095025),Shanghai University,2021/22 Winter,100 (4.0)
+071200201,Math & statistics,SPSS: Psychological Statistics and Application (02756042),Shanghai University,2023/24 Winter,92 (4.0)
+071200201,Math & statistics,Categorical Data Analysis in Sociology (02096118),Shanghai University,2023/24 Winter,89 (3.7)
+071200201,Math & statistics,Linear Algebra B (01013010),Shanghai University,2024/25 Autumn,78 (3.0)
+071200201,Math & statistics,Statistical Methods/Sociology (SOC 202),SUNY Stony Brook,Spring 2023,A
+071200201,Math & statistics,Prob&Dist Thry (BIOSTAT 601),University of Michigan,Fall 2025,A
+071200201,Math & statistics,Thry App Lin Reg (BIOSTAT 650),University of Michigan,Fall 2025,A
+071200201,Math & statistics,Biost Inferenc (BIOSTAT 602),University of Michigan,Winter 2026,A-
+071200201,Math & statistics,Sampling Theory (BIOSTAT 617),University of Michigan,Winter 2026,B
+071200201,Math & statistics,Thry App Gen Lin Mod (BIOSTAT 651),University of Michigan,Winter 2026,A-
+071200201,Math & statistics,Applic Stat Modeling (SURVMETH 687),University of Michigan,Fall 2026,in progress
+071200201,Math & statistics,Fund of Inference (SURVMETH 740),University of Michigan,Fall 2026,in progress
+071200201,"Programming, CS & ML",Programming Design (Python Language) (00864120),Shanghai University,2020/21 Winter,78 (3.0)
+071200201,"Programming, CS & ML",Data Analysis Software (02096167),Shanghai University,2021/22 Winter,90 (4.0)
+071200201,"Programming, CS & ML",Computational Social Science (02096168),Shanghai University,2023/24 Winter,91 (4.0)
+071200201,"Programming, CS & ML",Fund Data Collect I (SURVMETH 621),University of Michigan,Fall 2025,A
+071200201,"Programming, CS & ML",Fund Data Collect II (SURVMETH 622),University of Michigan,Winter 2026,A
+071200201,"Programming, CS & ML",Comp & Data Display (SURVMETH 727),University of Michigan,Fall 2026,in progress
+071200201,"Programming, CS & ML",Tot Surv Err Qual I (SURVMETH 720),University of Michigan,Fall 2026,in progress
+462754690,Math & statistics,Precalculus I (MATH& 141),Bellevue College,Winter 2018,A
+462754690,Math & statistics,Precalculus Ii (MATH& 142),Bellevue College,Spring 2018,A
+462754690,Math & statistics,Calculus Iii (MATH& 153),Bellevue College,Spring 2019,A
+462754690,Math & statistics,Calculus Iv (MATH& 254),Bellevue College,Fall 2019,A
+462754690,Math & statistics,Differential Equations (MATH 238),Bellevue College,Spring 2020,A
+462754690,Math & statistics,Linear Algbra&Appls (MATH 33A),UCLA,Fall 2020,A
+462754690,Math & statistics,Linear Algebra (MATH 115A),UCLA,Spring 2021,A
+462754690,Math & statistics,Intro-Stat Reason (STATS 10),UCLA,Spring 2021,A+
+462754690,Math & statistics,Programming with R (STATS 20),UCLA,Fall 2022,A+
+462754690,Math & statistics,Intro-Probability (MATH 170E),UCLA,Winter 2023,A-
+462754690,"Programming, CS & ML",Intr to Programming (COMPTNG 10A),UCLA,Fall 2022,A+
+462754690,"Programming, CS & ML",Intrmdt Programming (COMPTNG 10B),UCLA,Winter 2023,A+
+462754690,"Programming, CS & ML",Advnced Programming (COMPTNG 10C),UCLA,Spring 2023,A
+462754690,"Programming, CS & ML",Data Structures (CPSC-5005),Seattle University,Fall 2023,A
+462754690,"Programming, CS & ML",Database Systems (CPSC-5021),Seattle University,Fall 2023,A
+462754690,"Programming, CS & ML",Object-Oriented Concepts (CPSC-5011),Seattle University,Winter 2024,A
+462754690,"Programming, CS & ML",Comp Systems Principles I (CPSC-5041),Seattle University,Winter 2024,A
+462754690,"Programming, CS & ML",Algorithms (CPSC-5031),Seattle University,Spring 2024,A
+462754690,"Programming, CS & ML",Comp Systems Principles II (CPSC-5042),Seattle University,Spring 2024,A
+462754690,"Programming, CS & ML",Fund of Software Engineering (CPSC-5110),Seattle University,Fall 2024,A-
+462754690,"Programming, CS & ML",SW Architecture and Design (CPSC-5200),Seattle University,Winter 2025,A
+462754690,"Programming, CS & ML",Ethics & Prof Iss in Computing (CPSC-5800),Seattle University,Winter 2025,A
+462754690,"Programming, CS & ML",Software Testing and Debugging (CPSC-5210),Seattle University,Spring 2025,A
+462754690,"Programming, CS & ML",Artificial Intelligence (CPSC-5610),Seattle University,Spring 2025,A
+462754690,"Programming, CS & ML",Distributed Systems (CPSC-5520),Seattle University,Fall 2025,A
+462754690,"Programming, CS & ML",Parallel Computing (CPSC-5600),Seattle University,Winter 2026,A
+462754690,"Programming, CS & ML",Graduate Research Project (CPSC-5990),Seattle University,"Winter 2026 (3 cr), Spring 2026 (5 cr)",A
+462754690,Network science,Social Networks (SOCIOL 111),UCLA,Fall 2022,A+
+636896922,Math & statistics,ANALYTC GEOMETRY & CALCULUS 1 (MATH 0220),Pittsburgh,test credit,T
+636896922,Math & statistics,ANALYTC GEOMETRY & CALCULUS 2 (MATH 0230),Pittsburgh,Fall 2021,A-
+636896922,Math & statistics,ANALYTC GEOMETRY & CALCULUS 3 (MATH 0240),Pittsburgh,Spring 2022,B-
+636896922,Math & statistics,DISCRETE STRUCTURES FOR CS (CS 0441),Pittsburgh,Fall 2022,A
+636896922,Math & statistics,INTRODUCTION TO PROBABILITY (STAT 1151),Pittsburgh,Fall 2022,A+
+636896922,Math & statistics,INTRO TO MATRICES & LINEAR ALG (MATH 0280),Pittsburgh,Spring 2023,A
+636896922,Math & statistics,INTRO TO MATHEMATCL STATISTICS (STAT 1152),Pittsburgh,Spring 2024,B
+636896922,Math & statistics,AN INTRODUCTION OPTIMIZATION (MATH 1101),Pittsburgh,Fall 2024,A+
+636896922,Math & statistics,"DIRECTED STUDY (MATH 1902, undergraduate research)",Pittsburgh,Fall 2024,A
+636896922,Math & statistics,"DIRECTED STUDY (MATH 1902, undergraduate research)",Pittsburgh,Spring 2025,A+
+636896922,"Programming, CS & ML",INTRO TO ENGINEERING COMPUTING (ENGR 0012),Pittsburgh,Spring 2022,A+
+636896922,"Programming, CS & ML",BIG IDEAS IN COMPUTING & INFO (CMPINF 0010),Pittsburgh,Fall 2022,A+
+636896922,"Programming, CS & ML",INTERMEDIATE PROGRAMMING (CMPINF 0401),Pittsburgh,Fall 2022,A+
+636896922,"Programming, CS & ML",ALGORITHMS & DATA STRUCTURES 1 (CS 0445),Pittsburgh,Spring 2023,A
+636896922,"Programming, CS & ML",COMPUTR ORGZTN & ASSMBLY LANG (CS 0447),Pittsburgh,Spring 2023,A-
+636896922,"Programming, CS & ML",INTRO TO SYSTEMS SOFTWARE (CS 0449),Pittsburgh,Fall 2023,A+
+636896922,"Programming, CS & ML",ALGORITHMS DATA STRUCTURES 2 (CS 1501),Pittsburgh,Fall 2023,A+
+636896922,"Programming, CS & ML",FORMAL METHODS IN COMPUTER SCI (CS 1502),Pittsburgh,Spring 2024,A
+636896922,"Programming, CS & ML",INTRODUCTION TO DATA SCIENCE (CS 1656),Pittsburgh,Spring 2024,A
+636896922,"Programming, CS & ML","SPEC TOPICS IN COMPUTR SCIENCE (CS 1699, Functional Programming)",Pittsburgh,Spring 2024,A
+636896922,"Programming, CS & ML",INTRO TO COMPUTER VISION (CS 1674),Pittsburgh,Fall 2024,A-
+636896922,"Programming, CS & ML",DATA SCIENCE FOUNDATIONS (STAT 1060),Pittsburgh,Fall 2024,A
+636896922,"Programming, CS & ML",PRINCIPLES OF DATA SCIENCE (STAT 1261),Pittsburgh,Fall 2024,A
+636896922,"Programming, CS & ML",INTRO TO MACHINE LEARNING (CS 1675),Pittsburgh,Spring 2025,A+
+636896922,"Programming, CS & ML","SPEC TOPICS IN COMPUTR SCIENCE (CS 1699, Frederick Honors College)",Pittsburgh,Spring 2025,A
+636896922,"Programming, CS & ML",DIRECTED RESEARCH: CAPSTONE (CS 1950),Pittsburgh,Spring 2025,A-
+636896922,"Programming, CS & ML",STRUCTURE PROGRAMMING LANGS (CS 2021),Pittsburgh,Spring 2025,A
+018389514,Math & statistics,CALCULUS II (MTH202),Ripon College,2023–2024 Fall,A
+018389514,Math & statistics,MATHEMATICAL MODELING (MTH246),Ripon College,2023–2024 Fall,A
+018389514,Math & statistics,DATA ANALYSIS (MTH220),Ripon College,2023–2024 Spring,A
+018389514,Math & statistics,LINEAR ALGEBRA (MTH224),Ripon College,2023–2024 Spring,A
+018389514,Math & statistics,"DIRECTED RESEARCH (MTH197, AP propagation)",Ripon College,2023–2024 Spring,A
+018389514,Math & statistics,DIFFERENTIAL EQUATIONS (MTH343),Ripon College,2024–2025 Fall,A
+018389514,Math & statistics,"DIRECTED RESEARCH (MTH297, AP propagation)",Ripon College,2024–2025 Fall,A
+018389514,Math & statistics,MULT VARIABLE CALCULUS (MTH206),Ripon College,2025–2026 Fall,A
+018389514,Math & statistics,ALGEBRAIC STRUCTURES (MTH422),Ripon College,2025–2026 Fall,A
+018389514,Math & statistics,"DIRECTED RESEARCH (MTH397, AP propagation)",Ripon College,2025–2026 Fall,A-
+018389514,Math & statistics,INTRO TO PROOF: DISCRETE MATH (MTH248),Ripon College,2025–2026 Spring,A
+018389514,Math & statistics,"DIRECTED RESEARCH (MTH397, AP propagation)",Ripon College,2025–2026 Spring,A-
+018389514,Math & statistics,TIME SERIES ANALYSIS (MTH409),Ripon College,2026–2027 Spring (as printed),AU
+018389514,"Programming, CS & ML","INDEPENDENT STUDY (CSC298, ""Python Object-Oriented"")",Ripon College,2025–2026 Fall,S
+018389514,"Programming, CS & ML",DATA STRUCTURES (CSC336),Ripon College,2025–2026 Fall,A
+018389514,"Programming, CS & ML",DATA VISUALIZATION W/ANALYSIS (CSC338),Ripon College,2025–2026 Spring,A
+825127159,Math & statistics,Calculus I (A),Nanjing Normal University,2020–21 Fall,83
+825127159,Math & statistics,Calculus I (B),Nanjing Normal University,2020–21 Spring,81
+825127159,Math & statistics,Discrete Mathematics,Nanjing Normal University,2020–21 Spring,86
+825127159,Math & statistics,Mathematical Modelling,Nanjing Normal University,2021–22 Fall,97
+825127159,Math & statistics,Linear Algebra,Nanjing Normal University,2021–22 Fall,82
+825127159,Math & statistics,Probability Theory and Mathematical Statistics,Nanjing Normal University,2021–22 Spring,84
+825127159,"Programming, CS & ML",Introduction and Seminar in Computer Science,Nanjing Normal University,2020–21 Fall,90
+825127159,"Programming, CS & ML",Fundamental C Programming,Nanjing Normal University,2020–21 Fall,82
+825127159,"Programming, CS & ML",Cpp Programming,Nanjing Normal University,2020–21 Spring,91
+825127159,"Programming, CS & ML",Data Structure,Nanjing Normal University,2021–22 Fall,93
+825127159,"Programming, CS & ML",Algorithm Design & Analysis,Nanjing Normal University,2021–22 Spring,90
+825127159,"Programming, CS & ML",Java Programming,Nanjing Normal University,2021–22 Spring,95
+825127159,"Programming, CS & ML",Introduction to Artificial Intelligence,Nanjing Normal University,2021–22 Spring,99
+825127159,"Programming, CS & ML",Fundamental Computer Systems,Nanjing Normal University,2021–22 Spring,83
+825127159,"Programming, CS & ML",Image Processing,Nanjing Normal University,2022–23 Fall,85
+825127159,"Programming, CS & ML",Network Programming and Applications,Nanjing Normal University,2022–23 Fall,87
+825127159,"Programming, CS & ML",Database Principles and Applications,Nanjing Normal University,2022–23 Fall,90
+825127159,"Programming, CS & ML",Computer Composition and Structure,Nanjing Normal University,2022–23 Fall,88
+825127159,"Programming, CS & ML",Operating System Principles,Nanjing Normal University,2022–23 Fall,84
+825127159,"Programming, CS & ML",Software Engineering,Nanjing Normal University,2022–23 Fall,94
+825127159,"Programming, CS & ML",Compilers Principles,Nanjing Normal University,2022–23 Spring,90
+825127159,"Programming, CS & ML",Deep Learning and Pattern Recognition,Nanjing Normal University,2022–23 Spring,97
+825127159,"Programming, CS & ML",Computer Network,Nanjing Normal University,2022–23 Spring,83
+825127159,"Programming, CS & ML",Integrated Practice of Image Processing,Nanjing Normal University,2023–24 Fall,89
+825127159,"Programming, CS & ML",Thesis,Nanjing Normal University,2023–24 Spring,A
+825127159,"Programming, CS & ML",Fndtns Artificial Intelligence (CS 5100),Northeastern University,Fall 2024,A
+825127159,"Programming, CS & ML",Algorithms (CS 5800),Northeastern University,Fall 2024,A
+825127159,"Programming, CS & ML",Machine Learning (CS 6140),Northeastern University,Spring 2025,A
+825127159,"Programming, CS & ML",ST: LLM-Based Dialogue Agents (EECE 7398),Northeastern University,Spring 2025,A
+825127159,"Programming, CS & ML",AppldProg&DataPrcssngforAI (CS 5130),Northeastern University,Fall 2025,A
+825127159,"Programming, CS & ML",Deep Learning (CS 7150),Northeastern University,Fall 2025,B+
+825127159,"Programming, CS & ML",SpTp:Actnbl Interpret Methods (CS 7180),Northeastern University,Spring 2026,A
+825127159,"Programming, CS & ML",AI Capstone (CS 6170),Northeastern University,Fall 2026,IN PROGRESS
+910023260,Math & statistics,Advanced Mathematics(1)(Engineer Specialty),NEAU,202012,89
+910023260,Math & statistics,Advanced Mathematics(2)(Engineer Specialty),NEAU,202106,96
+910023260,Math & statistics,Understanding and Discovery of University Mathematics Problem Solving (2) (optional),NEAU,202106,D
+910023260,Math & statistics,Linear Algebra,NEAU,202112,90
+910023260,Math & statistics,Discrete Mathematics,NEAU,202112,93
+910023260,Math & statistics,Probability Theory and Statistics(Engineer Specialty),NEAU,202206,85
+910023260,"Programming, CS & ML",Basis of Programming (1),NEAU,202112,96
+910023260,"Programming, CS & ML",Introduction to Computer Science,NEAU,202112,A
+910023260,"Programming, CS & ML",Data Structure and Algorithm,NEAU,202112,90
+910023260,"Programming, CS & ML",Course Design of Data Structure and Algorithm,NEAU,202112,A
+910023260,"Programming, CS & ML",Principle and Application of Database,NEAU,202112,87
+910023260,"Programming, CS & ML",Digital Logic Circuit,NEAU,202112,95
+910023260,"Programming, CS & ML",Object- Oriented Programming Design,NEAU,202206,90
+910023260,"Programming, CS & ML",Assembly Language Programming,NEAU,202206,90
+910023260,"Programming, CS & ML",Theory of Computer Composition,NEAU,202206,90
+910023260,"Programming, CS & ML",Java Language Programming,NEAU,202212,A
+910023260,"Programming, CS & ML",Analysis and Design of Algorithm,NEAU,202212,A
+910023260,"Programming, CS & ML",Operating System Principle,NEAU,202212,96
+910023260,"Programming, CS & ML",Software Engineering,NEAU,202212,92
+910023260,"Programming, CS & ML",Principle and Design of Embedded System,NEAU,202212,98
+910023260,"Programming, CS & ML",Computer Network,NEAU,202301,90
+910023260,"Programming, CS & ML",Big Data Analysis and Application,NEAU,202306,99
+910023260,"Programming, CS & ML",Compile Principle,NEAU,202309,not legible (seal)
+910023260,"Programming, CS & ML",Artificial Intelligence,SCUT,2024-07-17,89
+910023260,"Programming, CS & ML",Advanced Software Architecture,SCUT,2024-07-17,96
+910023260,"Programming, CS & ML",Advanced Database System,SCUT,2024-07-17,86
+910023260,"Programming, CS & ML",Software Testing and Quality Control,SCUT,2024-07-17,86
+910023260,"Programming, CS & ML",Advanced Computer networks,SCUT,2024-12-25,81
+910023260,"Programming, CS & ML",Mahine Learning Algorithms I,SCUT,2025-01-06,82
+910023260,"Programming, CS & ML",Digital Image Analysis,SCUT,2025-01-10,92
+910023260,"Programming, CS & ML",Intelligent Information Fusion,SCUT,2025-07-10,77
+426196285,Math & statistics,Calculus Algebra/Trigonomtry A (MATH 123),George Mason University,Fall 2023,A+
+426196285,Math & statistics,Calculus Algebra/Trigonomtry B (MATH 124),George Mason University,Spring 2024,A
+426196285,Math & statistics,Analytic Geom and Calc II (MATH 114),George Mason University,Fall 2024,B
+426196285,Math & statistics,Discrete Mathematics I (MATH 125),George Mason University,Fall 2024,A
+426196285,Math & statistics,Analytic Geom/Calculus III (MATH 213),George Mason University,Spring 2025,B
+426196285,Math & statistics,Prob/Stat-Engr/Scient I (STAT 344),George Mason University,Spring 2025,A
+426196285,Math & statistics,Linear Algebra (MATH 203),George Mason University,Fall 2025,"D (excluded, repeated)"
+426196285,Math & statistics,Linear Algebra (MATH 203),George Mason University,Spring 2026,A (repeat)
+426196285,Math & statistics,Numerical Analysis I (MATH 446),George Mason University,Fall 2026,IN PROGRESS
+426196285,"Programming, CS & ML",Essentials of Computer Science (CS 110),George Mason University,Fall 2023,A+
+426196285,"Programming, CS & ML",Intro Computer Programming (CS 112),George Mason University,Spring 2024,A
+426196285,"Programming, CS & ML",Object-Oriented Programming (CS 211),George Mason University,Fall 2024,A
+426196285,"Programming, CS & ML",Intro Computatnl/Data Sciences (CDS 101),George Mason University,Spring 2025,A
+426196285,"Programming, CS & ML",Data Structures (CS 310),George Mason University,Spring 2025,"F (excluded, repeated)"
+426196285,"Programming, CS & ML",Intro to Low-level Programming (CS 262),George Mason University,Fall 2025,C
+426196285,"Programming, CS & ML",Data Structures (CS 310),George Mason University,Fall 2025,A- (repeat)
+426196285,"Programming, CS & ML",Formal Methods and Models (CS 330),George Mason University,Fall 2025,A-
+426196285,"Programming, CS & ML",Intro Comp/Data Sciences Lab (CDS 102),George Mason University,Spring 2026,A+
+426196285,"Programming, CS & ML",Software Engineering (CS 321),George Mason University,Spring 2026,A+
+426196285,"Programming, CS & ML",Computer Systems and Programm (CS 367),George Mason University,Spring 2026,A
+426196285,"Programming, CS & ML",Database Concepts (CS 450),George Mason University,Fall 2026,IN PROGRESS
+426196285,"Programming, CS & ML",Operating Systems (CS 471),George Mason University,Fall 2026,IN PROGRESS
+426196285,"Programming, CS & ML",Analysis of Algorithms (CS 483),George Mason University,Fall 2026,IN PROGRESS
+426196285,"Programming, CS & ML",Ethics and Law in Computing (CS 405),George Mason University,Fall 2026,IN PROGRESS
+124004480,Math & statistics,MATH 53 MULTIVAR CALCULUS,UC Berkeley,Fall 2013,C+
+124004480,Math & statistics,COMPSCI 70 DISCRETE MATH&PROB,UC Berkeley,Spring 2014,B+
+124004480,Math & statistics,MATH 54 LIN ALG & DIFF EQNS,UC Berkeley,Spring 2014,A-
+124004480,Math & statistics,MATH 110 LINEAR ALGEBRA,UC Berkeley,Spring 2015,A-
+124004480,Math & statistics,MATH 104 INTRO TO ANALYSIS,UC Berkeley,Summer 2015,B+
+124004480,Math & statistics,MATH 113 ABSTRACT ALGEBRA,UC Berkeley,Summer 2015,B
+124004480,Math & statistics,MATH 185 COMPLEX ANALYSIS,UC Berkeley,Summer 2016,A
+124004480,Math & statistics,MATH 125A MATH LOGIC,UC Berkeley,Fall 2016,B
+124004480,Math & statistics,MATH 143 ELEM ALG GEOM,UC Berkeley,Fall 2016,B+
+124004480,Math & statistics,MATH 202A TOPOLOGY & ANALYSIS,UC Berkeley,Fall 2016,B
+124004480,Math & statistics,EECS 227AT OPTIMIZATION MODELS,UC Berkeley,Fall 2017,P
+124004480,Math & statistics,MATH 128A NUMERICAL ANALYSIS,UC Berkeley,Fall 2017,B-
+124004480,Math & statistics,MATH 191 EXPER MATH,UC Berkeley,Fall 2017,A
+124004480,Math & statistics,MATH 215A ALGEBRAIC TOPOLOGY,UC Berkeley,Fall 2017,A
+124004480,"Programming, CS & ML",COMPSCI 61A STR INTERP CMP PRGS,UC Berkeley,Fall 2013,B
+124004480,"Programming, CS & ML",COMPSCI 61B DATA STRUCTURES,UC Berkeley,Spring 2014,B-
+124004480,"Programming, CS & ML",COMPSCI 61C MACHINE STRUCTURES,UC Berkeley,Fall 2014,B
+124004480,"Programming, CS & ML",COMPSCI 170 INTRO CS THEORY,UC Berkeley,Spring 2015,B
+124004480,"Programming, CS & ML",COMPSCI 189 INTRO MACHINE LEARN,UC Berkeley,Spring 2017,B
+124004480,"Programming, CS & ML",COMPSCI C191 QUANT INF SCI TECHN,UC Berkeley,Spring 2017,A-
+124004480,"Programming, CS & ML",IMT 573 DATA SCI 1: THEORY,Univ. of Washington,Autumn 2025,4.0
+124004480,"Programming, CS & ML",IMT 547 SOC MEDIA ANLYS,Univ. of Washington,Winter 2026,3.9
+124004480,"Programming, CS & ML",IMT 600 INDEPENDENT STUDY,Univ. of Washington,Summer 2026,CR
+494418011,Math & statistics,Analytic Geometry (SMA0800),"USP (AE, São Carlos School of Engineering)",2019/1,9.2
+494418011,Math & statistics,Calculus I (original course; with Calculus II and III credited as SMA0801 Calculus I and SMA0802 Calculus II),USP (AE),2019/1,6.8
+494418011,Math & statistics,Calculus II (original course),USP (AE),2019/2,7.6
+494418011,Math & statistics,Calculus III (original course),USP (AE),2020/1,8.2
+494418011,Math & statistics,Calculus IV (original course; credited as SMA0803 Calculus III),USP (AE),2020/2,7.6
+494418011,Math & statistics,Linear Algebra and Differential Equations (SME0341),USP (AE),2019/2,8.6
+494418011,Math & statistics,Computational and Numerical Methods I (credited with II as SME0892 Numerical methods for Statistics),USP (AE),2020/1,9.3
+494418011,Math & statistics,Computational and Numerical Methods II,USP (AE),2020/2,8.0
+494418011,Math & statistics,"Statistics I (credited as SMA0805 ""Mathematics in Basic School: a Critical View"")",USP (AE),2020/2,6.4
+494418011,Math & statistics,Linear Algebra Applied to Statistics (SMA0804),USP ICMC,2023/2,7.3
+494418011,Math & statistics,Probability I (SME0830),USP ICMC,2024/1,8.3
+494418011,Math & statistics,Probability II (SME0801),USP ICMC,2024/1,9.0
+494418011,Math & statistics,Statistical Inference (SME0818),USP ICMC,2024/1,7.1
+494418011,Math & statistics,Stochastic Processes (SME0805),USP ICMC,2024/2,9.3
+494418011,Math & statistics,Bayesian Inference (SME0809),USP ICMC,2024/2,9.7
+494418011,Math & statistics,Regression Models and Supervised Learning I (SME0820),USP ICMC,2024/2,8.6
+494418011,Math & statistics,Computational Statistics (SME0806),USP ICMC,2025/1,8.2
+494418011,Math & statistics,Sampling Techniques (SME0807),USP ICMC,2025/1,5.0
+494418011,Math & statistics,Design of Experiments I (SME0816),USP ICMC,2025/1,8.7
+494418011,Math & statistics,Survival and Reliability Analysis (SME0821),USP ICMC,2025/1,8.5
+494418011,Math & statistics,Time Series Analysis and Dynamical Learning (SME0808),USP ICMC,2025/2,9.8
+494418011,Math & statistics,Nonparametric Methods (SME0810),USP ICMC,2025/2,6.9
+494418011,Math & statistics,Multivariate Analysis and Unsupervised Learning (SME0822),USP ICMC,2025/2,6.9
+494418011,Math & statistics,Regression Models and Supervised Learning II (SME0823),USP ICMC,2025/2,9.5
+494418011,"Programming, CS & ML",Introduction to Computer Science I (SSC0800),"USP (AE, Introduction to Programming for Engineering)",2019/1,6.8
+494418011,"Programming, CS & ML",Introduction to Computer Science: Laboratory Practice I (SSC0801),USP ICMC,2023/2,7.1
+494418011,"Programming, CS & ML",Databases (SCC0240),USP ICMC,2024/1,7.7
+494418011,"Programming, CS & ML",Visualization and Data Exploitation (SME0803),USP ICMC,2024/1,8.3
+494418011,"Programming, CS & ML",Data Structures (SME0827),USP ICMC,2024/1,8.0
+494418011,"Programming, CS & ML",Artificial Intelligence (SCC0230),USP ICMC,2024/2,7.2
+494418011,"Programming, CS & ML",Databases Laboratory (SCC0241),USP ICMC,2024/2,9.0
+494418011,"Programming, CS & ML",Introduction to Data Science (SME0828),USP ICMC,2024/2,9.0
+494418011,"Programming, CS & ML",Machine Learning (SME0829),USP ICMC,2025/1,9.7
+494418011,"Programming, CS & ML",Statistical Data Mining (SME0878),USP ICMC,2026/1,8.5
+494418011,Network science,Complex Networks (SME0130),USP ICMC,2025/1,9.3
+494418011,Network science,Undergraduate Project in Statistics I (SME0880) (thesis on functional brain networks),USP ICMC,2025/2,10.0
+501100844,Math & statistics,Intro Probability & Statistics (MAT 150),LCCC,Fall 2021,C+
+501100844,Math & statistics,College Algebra (MAT 160),LCCC,Fall 2021,C+
+501100844,Math & statistics,College Trigonometry (MAT 165),LCCC,Summer 2022,B
+501100844,Math & statistics,Calculus & Analytic Geometry I (MAT 191),LCCC,Fall 2022,D
+501100844,Math & statistics,Calculus I (MATH 165),UND,Spring 2023,A
+501100844,Math & statistics,Calculus II (MATH 166),UND,Fall 2023,A
+501100844,Math & statistics,Discrete Mathematics (MAT 203),LCCC,Spring 2025,B
+501100844,Math & statistics,CALCULUS III (MATH 283),Kutztown,Fall 2025,B+
+501100844,Math & statistics,LINEAR ALGEBRA I (MATH 260),Kutztown,Spring 2026,B+
+501100844,Math & statistics,Differential Equations (MATH 340),Kutztown,Fall 2026,IN PROGRESS
+501100844,Math & statistics,Probability and Statistics I (MATH 301),Kutztown,Spring 2027,IN PROGRESS
+501100844,Math & statistics,Abstract Algebra I (MATH 311),Kutztown,Spring 2027,IN PROGRESS
+501100844,"Programming, CS & ML",Intro Comp Sci-Struc Prog C++ (CIS 155),LCCC,Spring 2022,B+
+501100844,"Programming, CS & ML",Intro to Comp & Applications (CIS 105),LCCC,Fall 2022,A
+501100844,"Programming, CS & ML",Computation Think & Prog Logic (CIS 112),LCCC,Fall 2022,A
+501100844,"Programming, CS & ML",Data Structures (CIS 165),LCCC,Fall 2022,A
+501100844,"Programming, CS & ML",Client-Side Scripting I (CIS 141),LCCC,Spring 2023,A
+501100844,"Programming, CS & ML",The Database Environment (CIS 255),LCCC,Fall 2023,A
+501100844,"Programming, CS & ML",Obj Oriented Prog Visual Basic (CIS 280),LCCC,Fall 2023,A-
+501100844,"Programming, CS & ML",Systems Analysis & Design (CIS 145),LCCC,Spring 2024,A
+501100844,"Programming, CS & ML",Unix Server-Side Scripting (CIS 207),LCCC,Spring 2024,A
+501100844,"Programming, CS & ML",Application Dev for Mobile Dev (CIS 222),LCCC,Spring 2024,W
+501100844,"Programming, CS & ML",Computer Organization & Arch (CIS 225),LCCC,Spring 2025,B+
+501100844,"Programming, CS & ML",Operating Systems (CIS 250),LCCC,Spring 2025,A
+548374681,Math & statistics,Applied Mathematics,Uppsala,2018,Pass with distinction
+548374681,Math & statistics,Partial Differential Equations,Uppsala,2018,Pass with distinction
+548374681,Math & statistics,Dynamical Systems,Uppsala,2019,Pass with credit
+548374681,Math & statistics,Probability Theory,Uppsala,2019,Pass with distinction
+548374681,Math & statistics,Bayesian Statistics,Uppsala,2019,Pass with distinction
+548374681,Math & statistics,Functional Analysis,Uppsala,2020,Pass with distinction
+548374681,Math & statistics,Riemannian Geometry,Uppsala,2019,Pass with distinction
+548374681,Math & statistics,Financial Derivatives,Uppsala,2019,Pass with distinction
+548374681,Math & statistics,Degree Project E in Mathematics (thesis),Uppsala,2021,Pass
+548374681,Math & statistics,Linear Algebra (Àlgebra Lineal),Barcelona,2010–11,"6,6 Aprovat"
+548374681,Math & statistics,Matrices and Vectors,Barcelona,2011–12,"6,5 Aprovat"
+548374681,Math & statistics,Data Analysis and Introduction to Probability,Barcelona,2016–17,"9,4 Matrícula d'Honor"
+548374681,Math & statistics,Mathematical Analysis,Barcelona,2011–12,"5,6 Aprovat"
+548374681,Math & statistics,Integration in Multivariable Calculus,Barcelona,2011–12,"6,8 Aprovat"
+548374681,Math & statistics,Complex Analysis,Barcelona,2011–12,"6,3 Aprovat"
+548374681,Math & statistics,Algebraic Structure,Barcelona,2011–12,"7,5 Notable"
+548374681,Math & statistics,Graphs (Grafs),Barcelona,2012–13,"8,4 Notable"
+548374681,Math & statistics,Topology,Barcelona,2012–13,"6,8 Aprovat"
+548374681,Math & statistics,Statistics (Estadística),Barcelona,2012–13,"5,2 Aprovat"
+548374681,Math & statistics,Numerical Methods I,Barcelona,2013–14,"5,5 Aprovat"
+548374681,Math & statistics,Numerical Methods II,Barcelona,2016–17,"7,0 Notable"
+548374681,Math & statistics,Probability (Probabilitats),Barcelona,2015–16,"5,6 Aprovat"
+548374681,Math & statistics,Differential Equations,Barcelona,2015–16,"6,8 Aprovat"
+548374681,Math & statistics,Statistical Methods,Barcelona,2015–16,"7,5 Notable"
+548374681,Math & statistics,Dynamical Systems (Sistemes Dinàmics),Barcelona,2015–16,"7,2 Notable"
+548374681,Math & statistics,Mathematical Models and Dynamical Systems,Barcelona,2016–17,"5,0 Aprovat"
+548374681,Math & statistics,Modelling (Modelització),Barcelona,2016–17,"7,6 Notable"
+548374681,Math & statistics,Real and Functional Analysis,Barcelona,2016–17,"6,6 Aprovat"
+548374681,Math & statistics,Final Project (Mathematics degree),Barcelona,2016–17,"7,5 Notable"
+548374681,Math & statistics,Language and Mathematical Reasoning,Barcelona,2010–11,"8,3 Notable"
+548374681,Math & statistics,Calculus of a Single Variable (Physics transcript),Barcelona,2010–11,"6,4 Aprovat"
+548374681,Math & statistics,Multivariable Calculus (Physics transcript),Barcelona,2010–11,"6,0 Aprovat"
+548374681,Math & statistics,Differential Equations and Vector Calculus (Physics transcript),Barcelona,2011–12,"5,6 Aprovat"
+548374681,Math & statistics,"Linear Algebra and Geometry (Physics transcript, recognized)",Barcelona,2015–16,"6,6 Aprovat"
+548374681,Math & statistics,"Introduction to Differential Calculus (recognized, RC-2)",Barcelona,2016–17,"6,4 Aprovat"
+548374681,Math & statistics,"Introduction to Integral Calculus (recognized, RC-6)",Barcelona,2016–17,"6,0 Aprovat"
+548374681,Math & statistics,"Differentiation in Multivariable Calculus (recognized, RC-13)",Barcelona,2016–17,"5,6 Aprovat"
+548374681,Math & statistics,"Arithmetic (recognized, RC-4)",Barcelona,2016–17,"7,0 Notable"
+548374681,Math & statistics,Algebraic Equations,Barcelona,2013–14,"5,0 Aprovat"
+548374681,Math & statistics,Linear Geometry,Barcelona,2012–13,"6,6 Aprovat"
+548374681,Math & statistics,Differential Geometry of Curves and Surfaces,Barcelona,2013–14,"5,3 Aprovat"
+548374681,Math & statistics,Projective Geometry,Barcelona,2015–16,"9,0 Excel·lent"
+548374681,Math & statistics,Topology and Global Differential Geometry of Surfaces,Barcelona,2015–16,"8,3 Notable"
+548374681,"Programming, CS & ML",High Performance Programming,Uppsala,2019,Pass with distinction
+548374681,"Programming, CS & ML",Subject Areas in Computer Software (Elements de Programació),Barcelona,2010–11,"5,6 Aprovat"
+548374681,"Programming, CS & ML",Scientific Programming,Barcelona,2016–17,"7,8 Notable"
+548374681,"Programming, CS & ML",Computer Science (Informàtica),Barcelona,2015–16,"5,8 Aprovat"
+548374681,"Programming, CS & ML",Computational Physics,Barcelona,2015–16,"6,7 Aprovat"
+548374681,"Programming, CS & ML",Introduction to Computational Social Science (DNDS6014),CEU,Fall 2026,In progress
+548374681,"Programming, CS & ML",Ethics of Big Data (DNDS5008),CEU,Fall 2026,In progress
+548374681,"Programming, CS & ML",Text Analysis and NLP for Public Policy (DOPP5688),CEU,Spring 2027,In progress
+548374681,Network science,Modelling Complex Systems (cooperation-on-graphs project),Uppsala,2019,Pass with distinction
+548374681,Network science,Network Science (DNDS5015),CEU,Fall 2026,In progress
+548374681,Network science,"Social Networks: Trust, Power and Communities (DNDS6012)",CEU,Fall 2026,In progress
+548374681,Network science,Social Network Analysis with Statistical Network Models (DNDS6023),CEU,Winter 2027,In progress
+548374681,Network science,Agent Based Models (DNDS6008),CEU,Winter 2027,In progress
+548374681,Network science,Applied Data and Network Science for the SDGs (DNDS6032),CEU,Winter 2027,In progress
+609953709,Math & statistics,COLLEGE ALGEBRA (MATH 1148),Columbus State,Autumn 2017,A
+609953709,Math & statistics,TRIGONOMETRY (MATH 1149),Columbus State,Spring 2018,A
+609953709,Math & statistics,CALCULUS I (MATH 1151),Columbus State,Autumn 2018,A
+609953709,Math & statistics,CALCULUS II (MATH 1152),Columbus State,Spring 2019,A
+609953709,Math & statistics,CALCULUS III (MATH 2153),Columbus State,Summer 2019,A
+609953709,Math & statistics,Fndns 1: Discr Str (CSE 2321),Ohio State,Spring 2020,B
+609953709,Math & statistics,Diff Equations (MATH 2255),Ohio State,Summer 2020,A-
+609953709,Math & statistics,Intro Stat Eng (STAT 3470),Ohio State,Summer 2020,C+
+609953709,Math & statistics,Fdn Higher Math (MATH 3345),Ohio State,Autumn 2020,A
+609953709,Math & statistics,Linear Algebra (MATH 2568),Ohio State,Spring 2021,B
+609953709,Math & statistics,Complex Analysis (MATH 4552),Ohio State,Summer 2021,A-
+609953709,Math & statistics,Intro Analysis 1 (MATH 4547),Ohio State,Autumn 2021,B
+609953709,Math & statistics,Intro Analysis 2 (MATH 4548),Ohio State,Spring 2022,W
+609953709,Math & statistics,Intro Computational Statistics (INSH 5301),Northeastern,Spring 2027,in progress
+609953709,"Programming, CS & ML",COMPUTER CONCEPTS & APPS (CSCI 1101),Columbus State,Autumn 2017,A
+609953709,"Programming, CS & ML",NETWORKING CONCEPTS (CSCI 1152),Columbus State,Autumn 2017,B
+609953709,"Programming, CS & ML",INTRO PROGRAMMING LOGIC (CSCI 1103),Columbus State,Autumn 2018,A
+609953709,"Programming, CS & ML",JAVA PROGRAMMING I (CSCI 2467),Columbus State,Spring 2019,B
+609953709,"Programming, CS & ML",SW 1: Components (CSE 2221),Ohio State,Autumn 2019 / Autumn 2020,C+ / B+
+609953709,"Programming, CS & ML",SW 2: Dev & Dsgn (CSE 2231),Ohio State,Spring 2020,PA
+609953709,"Programming, CS & ML",Fndns 2: DS & Alg (CSE 2331),Ohio State,Spring 2021,B
+609953709,"Programming, CS & ML",Sys 1: Comput Org (CSE 2421),Ohio State,Spring 2021,B-
+609953709,"Programming, CS & ML",Sys 2: Oper Sys (CSE 2431),Ohio State,Summer 2021,B-
+609953709,"Programming, CS & ML",Intr Database Sys (CSE 3241),Ohio State,Summer 2021,B-
+609953709,"Programming, CS & ML",Computer Netwrking (CSE 3461),Ohio State,Autumn 2021,A-
+609953709,"Programming, CS & ML",Intr Artif Intell (CSE 3521),Ohio State,Autumn 2021,C
+609953709,"Programming, CS & ML",Automata Form Lang (CSE 3321),Ohio State,Spring 2022,C+
+609953709,"Programming, CS & ML",Ntwrk Prgrmng (CSE 5462),Ohio State,Spring 2022,A
+609953709,"Programming, CS & ML",Proj: Interact Sys (CSE 3902),Ohio State,Autumn 2022,A
+609953709,"Programming, CS & ML",Prin Prgrmng Langs (CSE 3341),Ohio State,Spring 2023,C+
+609953709,"Programming, CS & ML",Cpstn: CS Research (CSE 5916),Ohio State,Spring 2023,A-
+609953709,"Programming, CS & ML",Analyzing Complex Digital Data (INSH 6406),Northeastern,Fall 2026,in progress
+609953709,Network science,Fund of Complex Networks (CNET 5050),Northeastern,Fall 2025,A
+609953709,Network science,Analyzing Complex Network Data (CNET 5051),Northeastern,Fall 2025,B
+609953709,Network science,Adv Tools Complx Network Analy (CNET 5052),Northeastern,Spring 2026,B+
+609953709,Network science,Complexity in Social Systems (CNET 5314),Northeastern,Spring 2026,B-
+609953709,Network science,Visualizing Complex Networks (CNET 5901),Northeastern,Fall 2026,in progress
+609953709,Network science,Communicating Network Data (CNET 5902),Northeastern,Fall 2026,in progress
+609953709,Network science,Complex Ntwk Anly Resear Rotat (CNET 6107),Northeastern,Fall 2026,in progress
+753076592,Math & statistics,Economic Mathematics,CUC,Autumn 2020,76
+753076592,Math & statistics,Economic Mathematics,CUC,Spring 2021,72
+753076592,Math & statistics,Common Logics,CUC,Autumn 2021,87
+753076592,Math & statistics,Statistics Theory,CUC,Autumn 2021,96
+753076592,Math & statistics,Probability and Statistics A,CUC,Autumn 2022,85
+753076592,Math & statistics,Probability and Statistics B,CUC,Autumn 2022,95
+753076592,Math & statistics,Applied Statistics in Social and Behavioral Research,CUC,Autumn 2022,95
+753076592,Math & statistics,QUANT METH 3 EXPERIMENTAL (POLS GU 4724),Columbia,Fall 2024,R
+753076592,Math & statistics,QUANT METH 2 STAT THEO&CA (POLS GU 4722),Columbia,Spring 2025,A-
+753076592,Math & statistics,BAYESIAN STATS FOR THE SO (QMSS GR 5065),Columbia,Spring 2025,A+
+753076592,"Programming, CS & ML",Fundamentals of Computer Applications,CUC,Autumn 2020,95
+753076592,"Programming, CS & ML",Python Programming and Data Analysis,CUC,Spring 2021,88
+753076592,"Programming, CS & ML",Data Analysis and application,CUC,Spring 2022,89
+176526661,Math & statistics,Mathematics I,Lausanne (BSc),08/2016,4.00
+176526661,Math & statistics,Mathematics II,Lausanne (BSc),08/2016,2.50
+176526661,Math & statistics,Statistics I,Lausanne (BSc),08/2016,4.50
+176526661,Math & statistics,Statistics II,Lausanne (BSc),08/2016,3.50
+176526661,Math & statistics,Statistics and Econometrics I,Lausanne (BSc),01/2017,4.00
+176526661,Math & statistics,Statistics and Econometrics II,Lausanne (BSc),08/2018,4.00
+176526661,Math & statistics,Decision Analysis,Lausanne (BSc),08/2017,5.00
+176526661,Math & statistics,Econometrics (in English),Lausanne (MSc),01/2020,4.00
+176526661,Math & statistics,Applied Mathematics (in English),Lausanne (MSc),01/2020,5.50
+176526661,Math & statistics,Mathematics for Economics and Finance (in English),Lausanne (MSc),01/2021,4.50
+176526661,Math & statistics,Microeconometrics (->2021) (in English),Lausanne (MSc),08/2020,4.50
+176526661,"Programming, CS & ML",Programming elements,Lausanne (BSc),08/2016,5.50
+176526661,"Programming, CS & ML",Computer models,Lausanne (BSc),08/2016,4.50
+176526661,"Programming, CS & ML",Information Systems,Lausanne (BSc),01/2017,4.00
+176526661,"Programming, CS & ML",Business Intelligence and Analytics,Lausanne (BSc),08/2017,4.00
+402728179,Math & statistics,Mathematics for Computing (WIUT) (4COSC012C),Westminster (Tashkent),2021/22,91
+402728179,Math & statistics,Introduction to Statistics and Data Science (WIUT) (4ECON006C),Westminster (Tashkent),2021/22,96
+402728179,Math & statistics,Applied Statistics (DNDS5016),CEU,Fall 2024/25,A-
+402728179,"Programming, CS & ML",Fundamentals of Programming (WIUT),Westminster (Tashkent),2021/22,82
+402728179,"Programming, CS & ML",Computer Science Fundamentals (WIUT),Westminster (Tashkent),2021/22,88
+402728179,"Programming, CS & ML",Object Oriented Programming,Westminster (London exchange),2022/23,98
+402728179,"Programming, CS & ML",Database Systems,Westminster (London exchange),2022/23,97
+402728179,"Programming, CS & ML",Business Analytics,Westminster (London exchange),2022/23,88
+402728179,"Programming, CS & ML",Machine Learning and Data Analytics (WIUT),Westminster (Tashkent),2023/24,92
+402728179,"Programming, CS & ML",Ethics of Big Data (DNDS5008),CEU,Fall 2024/25,A
+402728179,"Programming, CS & ML",Introduction to Computational Social Science (DNDS6014),CEU,Fall 2024/25,A-
+402728179,"Programming, CS & ML",Scientific Python (DNDS6288),CEU,Fall 2024/25,A
+402728179,"Programming, CS & ML",Data Management and Databases (DNDS5020),CEU,Winter 2024/25,A
+402728179,"Programming, CS & ML",Data and Network Visualization (DNDS6002),CEU,Winter 2024/25,B+
+402728179,"Programming, CS & ML",Data Mining and Big Data Analytics (DNDS6005),CEU,Winter 2024/25,A-
+402728179,"Programming, CS & ML",Digital Data Collection Methods (DNDS6007),CEU,Winter 2024/25,A
+402728179,"Programming, CS & ML",Data Driven Reasoning in the Social Sciences (UWC5029),CEU,Winter 2024/25,A-
+402728179,"Programming, CS & ML",Text as Data (DNDS5024),CEU,Fall 2025/26,A
+402728179,"Programming, CS & ML",Machine Learning (Advanced) - (Master's Level) (DNDS5019),CEU,Winter 2025/26,B
+402728179,"Programming, CS & ML",Big Data for Public Policy (DOPP5384),CEU,Winter 2025/26,B+
+402728179,Network science,Conceptions of Social Dynamics (Non-Degree Credit) (DNDS5010),CEU,Pre-Session 2024/25,P
+402728179,Network science,Social Networks 1 (DNDS6012),CEU,Fall 2024/25,A
+402728179,Network science,Network Science (DNDS5015),CEU,Fall 2025/26,A-
+402728179,Network science,Machine Learning with Graphs (DNDS6037),CEU,Fall 2025/26,A-
+402728179,Network science,Social Network Analysis with Statistical Network Models (DNDS6023),CEU,Winter 2025/26,A
+402728179,Network science,"Thesis Project (ERGM network thesis, advisor Mark Wittek)",CEU,2025/26,A-
+832247338,Math & statistics,Calculus (LCE0103),USP-ESALQ,2023 First Semester,7.1
+832247338,Math & statistics,Applied Mathematics for Finances (LES0160),USP-ESALQ,2023 First Semester,5.3
+832247338,Math & statistics,Mathematics for Economists (LES0201),USP-ESALQ,2023 Second Semester,9.5
+832247338,Math & statistics,Applied Statistics I (LES0317),USP-ESALQ,2024 First Semester,7.0
+832247338,Math & statistics,Applied Statistics II (LES0407),USP-ESALQ,2024 Second Semester,7.0
+832247338,Math & statistics,Econometrics (LES0691),USP-ESALQ,2025 First Semester,8.1
+832247338,"Programming, CS & ML",Information Systems and Organizational Intelligence (LCE0105),USP-ESALQ,2023 Second Semester,8.6

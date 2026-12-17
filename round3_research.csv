@@ -1,0 +1,315 @@
+Applicant ID,Kind,Text,Venue,Status,Authors
+267663789,experience,"PhD student, Mentis Laboratory (Francesco Restuccia), Northeastern, Sept 2026–present · Research Assistant, machine unlearning, RSTLess Lab (Fabrizio Silvestri), Sapienza, Feb–Aug 2026 · Predoctoral Research Fellow, industrial anomaly detection with ViTs, ALCOR Lab (Irene Amerini), Sapienza, Jul 2025–Feb 2026 · External Research Collaborator, Deix (LLM chain for integer-programming formulations), Jul–Aug 2024",,,
+267663789,paper,PLACE: Patch-Level Agnostic Concept Extraction,NeurIPS 2026 (main proceedings),"accepted (writing sample, pp. 128–180)","G. Onorato, F. Silvestri, N. D. Bastian, F. Restuccia"
+267663789,paper,Caps-ViT: A Synthetic-Free Capsule Vision Transformer for Reconstruction Based Anomaly Detection and Localization,"Image and Vision Computing 176:106204, 2026",published,"G. Onorato, K. Tarantelli, A. Guida, C. Schiavella, I. Amerini"
+267663789,paper,Heterogeneous Sheaf Neural Networks,"NeurIPS 2026 NeurReps Workshop (Proceedings Track, PMLR)",accepted,"L. Braithwaite, A. Borgi, G. Onorato, K. Tarantelli, F. Restuccia, F. Silvestri, P. Liò"
+267663789,paper,A Metacognitive Framework for Test-Time Adaptation: Taxonomy and Research Challenges,AAAI Fall Symposium on Artificial Metacognition (METACOG 2026),published; Top 3 Paper Award,"D. Loi, G. Onorato, A. Coviello, S. Rifat, N. D. Bastian, F. Restuccia"
+267663789,paper,A Metacognitive Perspective on Anomaly Detection with Vision Foundation Models,METACOG 2026,published,"M. Galiazzo, G. Onorato, D. Loi, N. D. Bastian, F. Restuccia"
+267663789,paper,Topological Deep Learning Challenge 2026: Bridging the Gap,"TAG-DS 2026, PMLR 334","published (listed in the NETS statement only, not on the CV)","G. Bernárdez, [...], D. Loi, G. Onorato, [...], N. Miolane"
+267663789,paper,OmniSheaf: Unifying Sheaf Hypergraph Networks via Efficient Universal Approximators,ICLR 2027,submitted,"G. Onorato, N. D. Bastian, F. Restuccia"
+267663789,paper,The Credal Information Bottleneck,ICLR 2027,submitted,"D. Loi, G. Onorato, N. Bonacorsi, F. Meneghello, F. Restuccia"
+267663789,paper,RareCount: Interpretable Out-of-Distribution Detection in Sparse Concept Space,CVPR 2027,submitted,"A. Coviello, G. Onorato, N. D. Bastian, F. Restuccia"
+267663789,paper,Implicit Sheaf Operators for Effective and Efficient Cellular Sheaf Learning,AAAI 2027 (Round 2),under review,"G. Onorato, D. Loi, C. Apostol, N. D. Bastian, F. Restuccia"
+267663789,paper,Bayesian Optimization for Hyperparameters Tuning in Neural Networks,"arXiv:2410.21886, 2024 (to be submitted to TMLR)",preprint (B.S. thesis),"G. Onorato, G. Liuzzi"
+590897340,experience,"Graduate Research Assistant, MENTIS Lab, Northeastern, advised by Prof",,,
+590897340,experience,"Francesco Restuccia (Sep 2026–present); Research Assistant, AutoBench, DIAG Sapienza with eZecute (Jul–Oct 2025); M.S",,,
+590897340,experience,"Honors Program Researcher, OmnAI Lab, Sapienza (Prof",,,
+590897340,experience,"Masi, Jan–Oct 2025); Research Assistant, Link University (Dec 2024–May 2025, from the form/older CV); B.S",,,
+590897340,experience,"Honors Program Researcher, video super-resolution, Prof",,,
+590897340,experience,Danilo Avola (Mar 2022–Jul 2023),,,
+590897340,paper,The Credal Information Bottleneck,ICLR 2027,under review (preprint),"D. Loi, G. Onorato, N. Bonacorsi, F. Meneghello, F. Restuccia"
+590897340,paper,Implicit Inversion turns CLIP into a Decoder,ICLR 2026 (poster),published,"A. D'Orazio, M.R. Briglia, D. Crisostomi, D. Loi, E. Rodolà, I. Masi"
+590897340,paper,A Metacognitive Framework for Test-Time Adaptation: Taxonomy and Research Challenges,"AAAI Symposium Series 10(1), METACOG-26, 2026",published (top 3 of 27),"D. Loi, G. Onorato, A. Coviello, S. Rifat, N.D. Bastian, F. Restuccia"
+590897340,paper,Implicit Sheaf Operators for Effective and Efficient Cellular Sheaf Learning,AAAI-27,under review (preprint),"G. Onorato, D. Loi, C. Apostol, N.D. Bastian, F. Restuccia"
+590897340,paper,Topological Deep Learning Challenge 2026: Bridging the Gap,"PMLR vol. 334 (TAG-DS 2026), 2026",published (challenge report),"G. Bernárdez, ..., D. Loi, G. Onorato, ..., N. Miolane"
+590897340,paper,Topological Deep Learning Challenge 2025: Expanding the Data Landscape,"PMLR vol. 321 (TAG-DS 2025), 2026",published (challenge report),"G. Bernárdez, ..., D. Loi, ..., N. Miolane"
+590897340,paper,AutoBench: Automating LLM Evaluation through Reciprocal Peer Assessment,"arXiv:2510.22593, 2025",preprint,"D. Loi, E.M. Muià, F. Siciliano, G. Trappolini, V. Crisà, P. Kruger, F. Silvestri"
+590897340,paper,Evading Overlapping Community Detection via Proxy Node Injection,"arXiv:2509.21211, 2025",preprint (M.S. thesis),"D. Loi, M. Silvestri, F. Silvestri, G. Tolomei"
+590897340,paper,A Metacognitive Perspective on Anomaly Detection with Vision Foundation Models,"AAAI Symposium Series 10(1), METACOG-26, 2026",published,"M. Galiazzo, G. Onorato, D. Loi, N.D. Bastian, F. Restuccia"
+182937895,experience,"RA to Prof. Thomas DeLeire, McCourt School, Georgetown, Aug 2025–present (SIPP, DiD on Medicaid unwinding; policy brief and working paper).",,,
+182937895,experience,"RA, Boston College, Sep–Dec 2024 (administrative data harmonization, replication pipeline; telecom fixed-effects project placed here on the application form, under LUMS on the CV).",,,
+182937895,experience,"RA, LUMS, three faculty projects, Feb 2023–Jul 2024 (political economy DiD/RD; parcel-level dataset from satellite imagery in R, hedonic upzoning in Lahore; industrial organization).",,,
+182937895,paper,"Political Hate Speech, Where and Why? Evidence from Elections in India","Working paper, 2024",in preparation (working paper),Applicant (sole author implied; not stated)
+182937895,paper,TennCare disenrollment replication and machine-learning extension,Georgetown course paper (Applied Statistical Learning),course paper,Applicant
+182937895,paper,"Medicaid unwinding policy brief and academic working paper (contributing analysis, with Thomas DeLeire)",—,in preparation,Not stated
+182937895,paper,From Data to Dignity: Rethinking Disability Policy in Pakistan,Policy Wire,published (policy article),Applicant
+182937895,paper,Burning Silence: How Climate Change Deepens Gender Inequality in Pakistan,Policy Wire,published (policy article),Applicant
+066534997,experience,"Dunkel Group, MIT Mathematics (applied math & political science), supervisors Jörn Dunkel, Karol Bacik, Joseph Berleant, 2025–present.",,,
+066534997,experience,"BraiNum, Politecnico di Milano, math modeling of epileptic seizures, 2025.",,,
+066534997,experience,"Lieberman Lab, MIT, computational and microbiology (C. acnes phage), 2024 (CV; form dates inconsistent).",,,
+066534997,experience,"Stern Lab, HHMI Janelia Research Campus, computational and molecular biology (bicycle proteins), 2023–2024.",,,
+066534997,experience,"Walter Reed Army Institute of Research, microbiology (A. baumannii phage), 2022.",,,
+066534997,paper,Phage-mediated lysis does not determine Cutibacterium acnes colonization on human skin,2025,"preprint (employment form: ""currently in peer review"")","A. Delphine Tripp, E. Qu, I. Balogun, J. Brodsky, et al."
+066534997,paper,An algebraic method for motif enumeration in political networks,"SIAM Mathematics of Data Science, Nov 16–20, 2026","accepted poster presentation (presented, per statement and Dunkel letter)","J. Brodsky, J. Berleant, K. Bacik, J. Dunkel, I. Kim"
+066534997,paper,First-author journal article on the motif-enumeration method and applications (title not given),—,in preparation,J. Brodsky et al. (presumed)
+066534997,paper,"The Double Bubble Conjecture (writing sample, pp. 36–41)","18.994 final paper, May 2025",course paper,Julia Westwater Brodsky
+254711402,experience,"Santa Fe Institute, Research Assistant for Prof. Chris Kempes and Dr. Jordan Kemp, 09/2026–ongoing (form: 08/2026–present, Paglia Postbaccalaureate Research Assistant).",,,
+254711402,experience,"University of Chicago, Research Assistant for Prof. Luís M. A. Bettencourt, 09/2025–ongoing (form: Research Technician, 09/2025–07/2026).",,,
+254711402,experience,"Carleton College, Research Assistant for Prof. Arjendu Pattanayak, 04/2023–07/2023 (quantum Duffing oscillator).",,,
+254711402,experience,"Carleton College, Research Assistant for Prof. Martha-Elizabeth Baylor, 10/2022–03/2023 (polymer lenses).",,,
+254711402,paper,Spatial Selection and the Multiscale Dynamics of Urban Change,"PNAS (arXiv:2511.06165), 2026",under review (preprint),"Kemp, J. T., Fürsich, L., Tannira, E., Bettencourt, L."
+254711402,paper,"Why wait? Optimal rules for intertemporal decisions across life history, economics and machine learning","Proc. R. Soc. B (arXiv:2611.32748), 2026",in preparation (preprint),"Tannira, E., Bettencourt, L."
+254711402,paper,The Geographic Distribution of Race-Income Consolidation and its Dynamics in Chicago and New York City between 2000 and 2019,"Writing sample, November 29, 2026 (pp. 37–62)","in preparation (manuscript, not on CV)",Elias Tannira (sole author)
+112850050,experience,"Graduate Research Assistant, Social Infrastructure, with T. Fraser, Cornell Systems Engineering (Jan–May 2025).",,,
+112850050,experience,"Graduate Research Assistant, AI Emissions Reporter, with T. Fraser (Aug–Dec 2024).",,,
+112850050,experience,"Undergraduate Summer Research Assistant with K. Rhee, Weill Cornell Medicine (summers 2022 and 2023).",,,
+112850050,experience,"Summer Research Intern with J. S. Tiffany, Cornell Cooperative Extension NYC (Jun–Aug 2022).",,,
+112850050,paper,"Urban Anchors: Measuring a Social Infrastructure Scorecard of Density, Diversity, and Dispersion in U.S. Cities","Procedia Computer Science 288, 170–179 (Complex Adaptive Systems Conference 2026)",published,"Fraser, T., Chen, S. Y., Yin, C., Zhang, X., & Aldrich, D. P."
+112850050,paper,"Urban Anchors, Climate Shocks: Measuring Social Infrastructure and Natural Hazard Impacts in U.S. Cities","CAS Conference, Tokyo, June 2026 (presented by T. Fraser)",conference presentation,"Fraser, T., Chen, S. Y., Yin, C., Zhang, X., & Aldrich, D. P."
+112850050,paper,Comparative Analysis of Building Power Demand,"NCUR, Long Beach, CA, April 2024",poster,"Chen, S. Y. (as listed on CV)"
+333275282,experience,"Research Assistant, Middlebury College CS Department, with Phil Chodrow, June 2025–present; Research Assistant, GraLNA REU at Old Dominion University, with Jing Deng, June–July 2026",,,
+333275282,paper,Growing Hypergraphs with Homophily,arXiv:2607.16046; under review at Physical Review E (per Chodrow letter),under review (preprint),"Violet Ross\*, Francis Cataldo\*, Phil Chodrow (\*equal first authors)"
+333275282,paper,Joint Optimization of Accuracy and Latency in Multi-LLM LEO Satellite Communications,"Proc. IEEE ICNC'27, Honolulu, Feb 15–18, 2027 (acceptance rate 27%, per form)",accepted (to appear),"Francis Cataldo, Yuannan Liu, Jing Deng"
+333275282,paper,Community Detection in Labeled Growing Hypergraphs,"Middlebury CS Senior Thesis, Winter 2026",thesis,Francis Cataldo
+333275282,paper,Graphons: Limits of Dense Graph Sequences,Middlebury Mathematics Thesis / seminar paper,in preparation,Francis Cataldo
+683390417,experience,"Santa Fe Institute, ""Mechanisms of rule evolution"", PIs James Holehouse and Aanjaneya Kumar, Jun–Aug 2026.",,,
+683390417,experience,"Northwestern Center for Network Dynamics, PI Adilson Motter, Jan 2025 – present.",,,
+683390417,experience,"University of Houston, neutrino oscillations (NOvA, DUNE), PI Lisa Koerner, Jun–Aug 2024.",,,
+683390417,paper,Emergence of cooperation in spatial games with conditional payoff guarantees,"PNAS (target), Dec 2026","in preparation (""Being submitted to PNAS"")","N.A. Hampton, A. Ghavasieh, A.E. Motter (CV); writing sample lists Hampton and Motter only"
+683390417,paper,Rugby rule evolution compared with other regulatory systems (no title given),—,in preparation (letters only),"Applicant (first author), J. Holehouse, A. Kumar (per letters)"
+683390417,paper,Branching-process model of rule evolution (no title given),—,in preparation (letters only),"Holehouse, Kumar, applicant (per letters)"
+023095046,experience,"Predoctoral RA to Michael Greenstone and Ludovica Gazze, UChicago Energy & Environment Lab, Jul 2025 – present (undergraduate RA Jun – Dec 2024): Clean Air Act ML, RCT belief-elicitation instrument, Colorado methane, lab infrastructure, EDE evaluation.",,,
+023095046,experience,"Undergraduate RA to Katie Keith, Keith Research Lab, Williams College, Jun 2023 – May 2024: text-as-data causal inference.",,,
+023095046,paper,Independencies in Causal Graphs with Text Variables: Embeddings vs. Frequencies,"New Directions in Analyzing Text as Data (TADA) 2023, poster",presented (poster; no paper in the file),"A. Li, K. Keith"
+023095046,paper,Expanding Diversity in Economics career-outcomes evaluation (title not given),prepared for 2026 AEA Papers and Proceedings submission,submitted/in preparation (unclear),Lab project; applicant's authorship role not stated
+023095046,paper,"Unsettling the Crown: Nationalism, Diplomacy and the Koh-i-Noor Diamond","Unpublished research paper, 2024, 28 pp.",unpublished (history),A. Li (solo)
+023095046,paper,Drought and Support for Violence in Kenya,"Course project (Causal Inference), 2024",unpublished,A. Li
+481898547,experience,"Graduate Research Intern, MAGICS Lab, Northwestern (Han Liu), Sep 2025–present: SPINE agentic robot-repair harness, 12 fault scenarios.",,,
+481898547,experience,"Research Collaborator, NSF–Simons SkAI Institute, Northwestern, Oct 2025–present: StarEmbed benchmark, TSFM pretraining, Star-Bench for AI agents.",,,
+481898547,experience,"Research Assistant, Intelligence and Optimization in Networks Lab, Dongguk (Hyeryung Jang), Dec 2023–Aug 2024: hybrid RNN–FinBERT stock-return prediction.",,,
+481898547,experience,"Course project Sci2Pol-Agent (IEMS 447, Dashun Wang), Mar–Jun 2026: multi-role agent workflows for science-to-policy writing.",,,
+481898547,paper,StarEmbed: Benchmarking Time Series Foundation Models on Astronomical Observations of Variable Stars,"ICML 2026 (main conference poster); oral and Outstanding Paper Award, AI4Physics Workshop at ICML 2026; arXiv:2510.06200",published,"Li*, Chen*, Rehemtulla*, Shah, Kim, Wu, Lin, Miller, Liu (applicant 5th of 9)"
+481898547,paper,SPINE: Bridging the Cyber-Physical Gap with Agentic AI,"arXiv:2607.13049, 2026",under review (preprint),"Ham*, Kim*, Lee*, Kim, Zhang, Wang, Liu (applicant co-first author)"
+709700792,experience,"Research Assistant, MAC Lab, University of Hong Kong (Prof. Jian-Qiao Zhu), Jul 2026–present: multi-agent LLM simulations of moral dilemmas.",,,
+709700792,experience,"Undergraduate Researcher, Institute of Control Sciences, Russian Academy of Sciences (D.A. Gubanov), Aug 2025–present: moral-judgment shifts on r/AmItheAsshole.",,,
+709700792,experience,"Undergraduate Researcher, Faculty of Social Sciences, HSE, Sep 2024–Jul 2026: migrant discourse in regional Telegram channels.",,,
+709700792,experience,"Undergraduate Researcher, Laboratory of Social Studies of AI Use, HSE, Jun 2024–Jun 2025: ABM of censorship on Telegram.",,,
+709700792,experience,"Short research internships at HSE (Psychology of Social Inequality lab; Political Science field expedition), 2024.",,,
+709700792,experience,"Project Lead, 4-person team, emotion-driven factuality bias in role-playing LLMs, 2025–present.",,,
+709700792,paper,Digital Tool Use Practices among Social Assistance Professionals Working with Children with Disabilities,The Journal of Social Policy Studies,accepted,"Buianova, Galimnurova, Knyazev, Marchenkova, Panin, Khodorych"
+709700792,paper,"Trust, but Verify: An Agent-Based Model of How Grading Shapes Students' Reliance on Generative AI",JASSS,under review,"Buianova, Galimnurova, Beliavskaia"
+709700792,paper,Regional Discourse on Labor Migrants in Russian Telegram: A Computational Approach to Sentiment Polarization and Spatial Dynamics,"IC2S2, July 2026 (online poster)",published (poster),Buianova
+709700792,paper,Discourse on Labor Migrants in Open Russian-Language Telegram Channels: An Analysis of Regional Factors,"Sorokin Readings – 2026 proceedings, MAX Press",published (abstract),Buianova
+709700792,paper,Practices of Digital Tool Use in Social Support for Children with Special Educational Needs: Experiences of NGO Employees,"Lomonosov-2026 forum proceedings, MAX Press",published (abstract),Buianova et al. (6 authors)
+709700792,paper,Where Judgment Turns: Shifts in the Grounds of Collective Moral Judgment Online,Writing sample (pp. 41–53),in preparation,Buianova
+492685775,experience,"Research Fellow, Wolfram Institute, with Pedro Márquez-Zacarías (Jun 2026 – present; open-ended evolution, evolved digital organisms, spatial ecological dynamics); research assistant and collaborator with Gray Cox, College of the Atlantic (book, dialogical AI, IRB-approved human/AI study); Research and Teaching Assistant, College of the Atlantic (Jan–May 2023)",,,
+492685775,paper,RemoteSensing Paclet: GIBS Satellite Imagery and AppEEARS Geographic Data Products,"Wolfram Summer School Research Reports 2023, Wolfram Media, 2025",published (technical report),"Dazeley-Gaist, P., and Bahrami, M., eds."
+492685775,paper,Mathematics as Human Ecology,"Human Ecology Essay Collection – 2023, College of the Atlantic, pp. 34–39",published (student essay collection),"Dazeley-Gaist, P."
+492685775,paper,Growing a Sympoietic Art Organism: An Experimental Framework for Tracking the Micro-Dynamics of Cultural Evolution,NetSci 2026,conference poster,"Dazeley-Gaist, P. (co-authors not listed)"
+492685775,paper,"Paper on dialogical reasoning (human and AI ""one text"" experiment)",—,in preparation (per Fall 2026 statement),with Gray Cox
+172620343,experience,"Graduate Researcher, Social Technologies Lab, Cornell Tech, advisor Mor Naaman (Nov 2025–present)",,,
+172620343,experience,"Visiting Research Fellow, Networks, Data, and Society Research Group, IT University of Copenhagen, advisor Jonas L",,,
+172620343,experience,"Juul, Danish Data Science Academy Fellowship (May–Aug 2026)",,,
+172620343,paper,Bluesky Account Activity Labeler: Using Open Behavior Signals to Inform Social Media Interactions,"Target CSCW, ICWSM or CHI (per Naaman)",in preparation,"Yochman, N., Karanikola, N., Shafer, J., Naaman, M. & Liel, Y."
+868321800,experience,"Vermont EPSCoR SOCKS Research Intern, Vermont Complex Systems Institute, under Pablo Bose, 2026 (05–08/2026 per form).",,,
+868321800,experience,"Stamps Scholar, Dartmouth Department of Geography, 2025–present (ethnography, interviews, IRS/Census migration mapping in R; senior thesis on The Villages, advised by Domosh).",,,
+868321800,experience,"Dartmouth Presidential Scholar / Research Assistant, under Mona Domosh, 2025–2026 (form: 09/2024–present), Bronzeville archival research.",,,
+868321800,experience,"Math directed reading projects and reading courses (elliptic curves, Clifford algebras and spinors, homological algebra, Galois cohomology), per Auel.",,,
+868321800,paper,"The Social Impact of Stories: A Topic-modeling Approach to Migration Discourse Analysis in Large Corpora (CV title: ""Migration Narratives and World Events: Echoes and Ripples on Social Media"")",2026,"under review (statement); ""Forthcoming"" (CV); ""recently submitted"" (Domosh); ""currently completing"" (Bose)","Frank Gallo, Pablo Bose"
+868321800,paper,The Defiant Geographies of Bronzeville's Policy,"Annals of the Association of American Geographers, 2025",published (applicant not listed as author),"Not stated in the file; applicant ""assisted in the publication"""
+868321800,paper,Senior honors thesis on external representation of The Villages in social and news media,"Dartmouth, expected 2027",thesis (in progress),Frank Gallo
+480108547,experience,"Clinical Research Coordinator, Mongan Institute, MGH (PI Stephen Bartels), Nov 2020–present per CV: two federally funded projects ($11.5M), QI learning collaboratives in 90 group homes, mixed-effects models in R.",,,
+480108547,experience,"Research Assistant, Harvard Kennedy School (PI Benjamin Schneer), Jul 2020–Apr 2022: R pipeline extracting data from 300,000+ pages of congressional expense documents.",,,
+480108547,experience,"Research Assistant, Harvard T.H. Chan School of Public Health (PI Stephen Resch), May–Sep 2018: literature reviews for a cost-effectiveness simulation model.",,,
+480108547,experience,"Research Assistant, MGH Radiation Oncology (PI David Craft), May 2016–Sep 2017: Python ML pipelines, random Boolean networks in MATLAB.",,,
+480108547,experience,NYU: subway-reliability final project (Shroff letter); RA on a grant-funded project with Kanopka beginning in the Spring (Kanopka letter).,,,
+480108547,paper,Tailored vs. General COVID-19 prevention for adults with mental disabilities residing in group homes: a randomized controlled effectiveness-implementation trial,"BMC Public Health, 2024",published,"Bartels S, Levison JH, Trieu HD, Wilson A, Krane D, et al."
+480108547,paper,Predictors of COVID-19 infection and hospitalization in group homes for individuals with intellectual and/or developmental disabilities,"Disability and Health Journal, 2024",published,"Levison JH, Fung V, ... Chau C, Krane D, et al. (26th author)"
+480108547,paper,COVID-19-Related Outcomes Among Group Home Residents with Serious Mental Illness in Massachusetts in the First Year of the Pandemic,"Adm Policy Ment Health, 2023 (online)",published,"Fung V, Levison JH, Wilson A, Cheng D, Chau C, Krane D, et al."
+480108547,paper,The house is a machine for everything: the role of the built environment in group homes during the COVID-19 pandemic,"Public Health, 2023",published,"Oreskovic NM, Donelan K, Bartels SJ, Chau C, Irwin K, Krane D, et al."
+480108547,paper,Group Home Staff Experiences with Work and Health in the COVID-19 Pandemic in Massachusetts,"JAMA Health Forum, 2023",published,"Donelan K, Wolfe J, Wilson A, Michael C, Chau C, Krane D, et al."
+480108547,paper,Best practices to reduce COVID-19 in group homes for individuals with serious mental illness and intellectual and developmental disabilities: Protocol for a hybrid type 1 effectiveness-implementation cluster randomized trial,"Contemp Clin Trials, 2022 (online) / 2023",published,"Levison JH, Krane D, Donelan K, et al."
+480108547,paper,Simulation-assisted machine learning,"Bioinformatics, 2019",published,"Deist TM, Patti A, Wang Z, Krane D, Sorenson T, Craft D"
+480108547,paper,The value of prior knowledge in machine learning of complex network systems,"Bioinformatics, 2017",published,"Ferranti D, Krane D, Craft D"
+480108547,paper,"Comparative Effectiveness and Implementation of Best Practices to Prevent COVID-19 in Staff and People with Serious Mental Illness and Developmental Disabilities in Congregate Living Settings: ""In This Together.""","PCORI research report, 2024",published (report),"Bartels S, Levison J, Weinmann H, Wilson A, Krane D, et al."
+480108547,paper,Estimating Access to Healthcare Facilities in Miami-Dade County,"Urban Spatial Analytics (CUSP-GX) midterm project, March 11, 2026",course report (writing sample),Krane D
+519814789,experience,"Research Programmer, Center on Social Dynamics and Policy, The Brookings Institution (supervisor Matt Kasman), June 2024–present; Academic Intern with Professor Amy Wagaman, Amherst College, June 2019–August 2021; Pathways Intern, Office of Compensation and Working Conditions, Bureau of Labor Statistics, June 2020–September 2021",,,
+519814789,paper,What makes them move? An agent-based model of childhood physical activity,"Childhood Obesity, 22(7), 424–435 (2026)",published,"Kasman, M., Hammond, R. A., Heerman, W. J., Pate, R. R., Reader, L., Sedlak, A. B., Innes-Gold, R., Sommer, E. C., & Barkin, S. L. (7th of 9)"
+519814789,paper,"Priority-Ordered Systematic Sampling (POSS): Balancing Accuracy, Entropy, and Bias for Synthetic Population Integerization","Working draft, November 2026 (writing sample, pp. 55–69)",in preparation,Robert Innes-Gold (sole author; may add co-authors)
+519814789,paper,Household Wealth Preservation: An Agent-Based Model for St. Louis,—,in preparation,with John Sabelhaus
+519814789,paper,Simulated Intervention Strategies to Increase Physical Activity in Young Children,—,in preparation,"with Hammond, Heerman, Kasman, Reader, Pate, Sedlak, Sommer, Barkin"
+519814789,paper,Assessing Hypothesized Drivers of Child MVPA using the ACTIVE Computational Model,—,in preparation,"with Reader, Kasman, Sedlak, Barkin, Heerman, Pate, Sommer, Hammond"
+589394020,experience,"Pre-Doctoral Research Fellow, Stanford Tax Lab, Stanford GSB, supervised by Rebecca Lester, 2025–present (four RA projects: Alabama business incentives, corporate tax policy and Africa, customized job training survey, internal capital markets in an FSRDC).",,,
+589394020,experience,"Undergraduate Honors Researcher, Emory Department of Mathematics, advised by Bree Ettinger, 2023–24.",,,
+589394020,paper,Constrained Randomization for Motif Detection in Attributed Hierarchical Networks: Evidence from Tax-Haven Routing in Multinational Ownership Networks,*Network Science*,under review (revise and resubmit per CV/statement); SSRN preprint,S. Masterson (sole author)
+589394020,paper,Modified Functional Principal Component Regression,"Emory University, 2024",thesis (undergraduate honors),S. Masterson (advisor: Bree Ettinger)
+589394020,paper,"Tax Haven Sandwiches in U.S. Multinational Ownership Networks: Evidence from Orbis, 2007–2022 (writing sample, pp. 49–60)","ECON 291 course paper, Stanford, Spring 2026",course research proposal (unpublished),S. Masterson
+015356814,experience,"Graduate Researcher, VRL Lab (Dr",,,
+015356814,experience,"Onur Varol), Sabanci University, Oct 2025 – present",,,
+015356814,experience,"Graduation Project, Kariyer.net Knowledge Base with iLab (supervisors Dr",,,
+015356814,experience,"Onur Varol and Ömür Bali), Oct 2024 – Jun 2025",,,
+015356814,paper,Who Belongs Together? Topical and Social Structure in Bluesky Starter Packs,arXiv:2609.31297 (2026); ICWSM 2027; NetSciX 2027,"preprint; revise-and-resubmit at ICWSM (CV/statement; Varol letter says ""under review""); poster at NetSciX 2027","S. Adleyba, O. Varol"
+691003952,experience,"Senior Bioinformatics Programmer (03/2026–present) and Bioinformatics Analyst (11/2024–03/2026), NYU Langone Health, Division of Environmental Pediatrics; mentors Leonardo Trasande and David Fenyö.",,,
+691003952,experience,"Graduate Research Assistant, Vermont Complex Systems Institute, University of Vermont, 09/2023–08/2024; mentors Seth Frietze and Alice Patania.",,,
+691003952,experience,"Undergraduate researcher, Frietze lab, University of Vermont, from 2022 (per Frietze letter).",,,
+691003952,paper,Intranasal HSV-1 infection drives region-specific interferon-dominant microglial remodeling,"PLOS Pathogens 22(10), 2026",published,"Frietze, Lunn (2nd), Oldham, et al. (10 authors)"
+691003952,paper,Evolving hierarchical neural cellular automata,"GECCO '24 (ACM), 2024",published,"Bielawski, Gaylinn, Lunn (3rd), Motia, Bongard"
+691003952,paper,A whole-blood four-gene panel distinguishes pediatric Crohn's disease from disorders of gut–brain interaction,"medRxiv; submitted to Journal of Crohn's and Colitis, Nov. 2026",preprint / submitted,"Lunn (1st), Margolis, …, Fenyö, Levine, Trasande"
+691003952,paper,Prenatal oxidative stress biomarkers and childhood kidney size across early childhood,Kidney International Reports,submitted,"Manuel, …, Lunn (4th), …, Trasande"
+691003952,paper,Phthalates and bisphenol metabolites in children newly diagnosed with Crohn's disease …,Inflammatory Bowel Diseases,submitted,"Xin, …, Lunn (4th), …, Trasande"
+691003952,paper,"Associations of urinary glyphosate with estimated glomerular filtration, albuminuria, and blood pressure in U.S. children and adolescents",Kidney360,submitted,"Manuel, …, Lunn (5th), …, Trasande"
+691003952,paper,Genome-wide DNA methylation profiling of cord blood by targeted methylome capture in CHES,target: Clinical Epigenetics,in preparation,"Lunn (1st), …, Fenyö, Trasande"
+691003952,paper,Cord blood transcriptome profiling by bulk RNA-seq in CHES,target: Nature Communications,in preparation,"Lunn (1st), …, Fenyö, Trasande"
+691003952,paper,Differential cord blood DNA methylation and gene expression associated with prenatal bisphenol and phthalate exposure,target: Environment International,in preparation,"Gaylord, Lunn (2nd), …"
+691003952,paper,Cord blood DNA methylomic and transcriptomic signatures of early childhood atopy in CHES,target: Clinical Epigenetics,in preparation,"Gaylord, Lunn (2nd), …"
+691003952,paper,Comparative maternal and umbilical cord blood exposomics in two New York City birth cohorts before and after the World Trade Center disaster,target: Environmental Health Perspectives,in preparation,"Lunn (1st), Kalia, …, Herbstman"
+691003952,paper,Cord blood exposomics and metabolomics … World Trade Center dust exposure: a pilot study,target: J. Exposure Science & Environmental Epidemiology,in preparation,"Mizuno, Kalia, Singh, Lunn (4th), …"
+691003952,paper,STAT 6990 Data Analysis (CDK12/CCNK protein interaction network),"course report, April 2024 (pp. 56–62)",writing sample,Lunn (sole)
+315665879,experience,"Research Assistant, Knowledge Lab (James Evans, with Jerry Luo), U Chicago, October 2024–present.",,,
+315665879,experience,"Math REU participant (homotopy theory, with PhD student Noah Wisdom), U Chicago, June–August 2025.",,,
+315665879,experience,"Research Assistant to John Goldsmith (Linguistics and CS), U Chicago, January 2024–February 2025.",,,
+315665879,experience,"Math REU participant (expository paper; algebraic geometry reading with Wei Yao), U Chicago, June–August 2024.",,,
+315665879,paper,"Bounded Confidence Models of Opinion Dynamics with Adaptive-compromise Bounds (writing-sample title; the CV lists it as ""Bounded Compromise Models of Opinion Dynamics with Adaptive-compromise Bounds"")","Manuscript dated December 1, 2026 (Zenodo link in CV); planned for Physical Review E, early 2027 (Evans letter)",in preparation,"Will Flowers, Jiajie Luo"
+315665879,paper,"Morphisms of Finite Cp-Tambara Fields are Free, Étale, Galois",UChicago Math REU 2025 paper,REU paper (unrefereed),William Flowers
+315665879,paper,Introducing Moduli Spaces: Two Examples,UChicago Math REU 2024 paper (expository),REU paper (unrefereed),William Flowers
+970611048,experience,"M.Sc. research, ECNU (2021–2024), with Shuguang Guan, Yong Zou and Zonghua Liu, on remote synchronization and topology reconstruction; PhD student, School of Information Science and Technology, Fudan (2024–present), independent sole-author papers",,,
+970611048,paper,Variational Physics-Informed Ansatz for Reconstructing Hidden Interaction Networks from Steady States,"Chaos 36, 103132 (2026)",published,K. Luo
+970611048,paper,Hidden higher-order vulnerabilities in simplicial complexes revealed by fixed-index spectral robustness,"Physical Review E 114, 034304 (2026)",published,K. Luo
+970611048,paper,Probability-current reorganization lowers the cost of finite-time Brownian erasure,"Physical Review E 114, L022108 (2026)",published,K. Luo
+970611048,paper,Controlling synchronization dynamics via physics-informed neural networks,"Physical Review E 113, 064212 (2026)",published,K. Luo
+970611048,paper,Effective-frequency shear organizes chaotic response under higher-order coupling,"Chaos 36, 073135 (2026)",published,K. Luo
+970611048,paper,Spectral-gradient iterative edge attack for synchronization suppression in complex networks,"Chaos 36, 023137 (2026)",published,K. Luo
+970611048,paper,Hierarchical synchronization and distortion scaling in social media networks: A fractal-like topology theory,"Chaos, Solitons & Fractals 202, 117581 (2026)",published,K. Luo
+970611048,paper,Effects of uncommon non-isochronicities on remote synchronization,"Chaos, Solitons & Fractals 181, 114705 (2024)",published,"K. Luo, Z. Cai, Z. Liu, S. Guan, Y. Zou"
+970611048,paper,Reconstruction of simplex structures based on phase synchronization dynamics,"Acta Physica Sinica 73, 120501 (2024)",published,"K. Luo, S. Guan, Y. Zou"
+065115837,experience,"UROP, Undergraduate Researcher, advisor Prof. H. Peng, IU Indianapolis, Aug 2026 – present (player rankings from 47M+ GPS observations).",,,
+065115837,experience,"CMSA Camp, Undergraduate Researcher, advisor Prof. R. Yurko, Carnegie Mellon University, Jun–Jul 2026 (Passing Threat Reduction, 502 MLS matches, AUC 0.783).",,,
+065115837,experience,"Undergraduate Research Assistant, advisor Prof. J. Arciero, IU Indianapolis, Jun 2025 – May 2026 (MATLAB retinal blood flow model).",,,
+065115837,paper,(R)-(-)-Ketamine: The promise of a novel treatment for psychiatric and neurological disorders,"International Journal of Molecular Sciences, 25(12), Article 6804, 2024",published,"Shafique, H., Demers, J. C., Biesiada, J., Golani, L. K., Cerne, R., Smith, J. L., Szostak, M., & Witkin, J. M."
+065115837,paper,Quantifying Passing Decision Quality Under Pressure,"CMSA Camp 2026 Research Showcase (poster + oral); CMU Sports Analytics Conference, Oct 2026 (oral)",presentation,Applicant and another CMSACamp student (per CV/letters)
+065115837,paper,Modeling Pericyte Regulation of Retinal Blood Flow in Glaucoma,"41st Rose-Hulman Undergraduate Mathematics Conference, Mar 2026 (oral); IU INSPIRE Showcase, Apr 2026 (poster)",presentation,Applicant (advisor J. Arciero)
+065115837,paper,Player ranking by performance and consistency from GPS data (UROP),"Planned: IU Research Symposium, Spring 2027, and a peer-reviewed journal",in preparation,Applicant (advisor H. Peng)
+377679642,experience,"Computational epidemiology, Prof. Deahan Yu, Northeastern, Jan 2026–present (honors thesis).",,,
+377679642,experience,"Computational text analysis & innovation studies, Profs. Stine Grodal & Mia Chang-Zunino, Northeastern, Jan 2025–Jul 2026.",,,
+377679642,experience,"Sports analytics, Prof. Eric Gerber, Northeastern, May 2025–present.",,,
+377679642,experience,"Biomedical image processing (MRI2FE), Dr. Turner Jennings, Northeastern, May–Sep 2025.",,,
+377679642,experience,"Alzheimer's disease prediction reproduction study (BERT-LSTM, ADNI), CS 4100 research pathway, Jan–Apr 2026.",,,
+377679642,paper,"Forecasting emergency department visits for influenza-like illness by neighborhood with a graph neural network: Contributions of spatial, environmental, and demographic information","American Journal of Epidemiology (""AI in Health"" call), 2026",submitted,"Biggs, M., & Yu, D."
+377679642,paper,"Predicting MLB draft selection, order, and bonus from public NCAA statistics","Targeting Journal of Sports Analytics, 2026; poster at CMSAC 2026",in preparation,"Biggs, M., & Gerber, E."
+377679642,paper,MRI2FE: Subject-specific finite element model generation from medical imaging data,"Targeting Journal of Open Source Software, 2026",in preparation,"Jennings, T., Shirude, A., Biggs, M., Müftü, S., & Amini, R."
+636166210,experience,"RUN Lab, NYU, Independent Study Researcher (advisor Takahiro Yabe), Sep 2026 – present.",,,
+636166210,experience,"Lu Lab, NYU, Research Assistant (advisor Mingzhen Lu), Apr 2026 – present.",,,
+636166210,experience,"UCLA Mobility Lab, Research Assistant (advisor Jiaqi Ma), Jun 2024 – Dec 2025; Jun 2026 – present.",,,
+636166210,experience,"NYU Data Science Capstone ""Verbena"" (state-space models, Kalman filtering), Fall 2026.",,,
+636166210,paper,PopTraj: Hierarchical Multi-Source Generation of Household-Coordinated Weekly Activity–Location Trajectories with Urban Populations Synthesis,"SSRN, 2026 (doi:10.2139/ssrn.7484085)",preprint,"H. Ma, Y. Liu, B. Yang, Y. Zhang, C. Stanford, E. Fox, X. Liao, J. Ma (applicant 4th of 8)"
+636166210,paper,Generative modeling of individual mobility during hurricane disruption and recovery (no title given),target: ACM SIGKDD (KDD),in preparation,With T. Yabe
+636166210,paper,Two papers on urban vitality / mobility (no titles given),Lu group,in preparation,Led by A. Zheng; applicant co-author
+071200201,experience,"Research Assistant, Aging & Biopsychosocial Innovations, Survey Research Center, University of Michigan (supervisor Kira S. Birditt), Sep 2025–present (full-time May–Aug 2026): multilevel models on EMA data, Fitbit preprocessing on HPC, codebooks.",,,
+071200201,experience,"Independent research project on egocentric name lists (UCNets), Jun–Oct 2026.",,,
+071200201,experience,"Graduate course project on r/vegan and r/AntiVegan (topic modeling, 20,593 threads), Fall 2026.",,,
+071200201,experience,"Undergraduate thesis, Shanghai University, Dec 2024–May 2025 (zero-inflated negative binomial models in R; supervisor Baoqing Pang per letter).",,,
+071200201,experience,"Research Assistant, COVID-19 child/adolescent anxiety meta-analysis, Jan–Apr 2023 (acknowledged in Chen et al., 2025).",,,
+071200201,paper,Daily Stressful Experiences Among Caregivers in the Nationally Representative Understanding America Study: Implications for Daily Emotional Well-Being,—,in preparation,"Birditt, K. S., Dong, Z., Wang, I., Turkelson, A., Conrad, F., Keusch, F., Gonzalez, R., Monin, J., & Angrisani, M."
+071200201,paper,"Daily Stress Exposure Among Caregivers: The Role of Dementia, Burden, and Relationship Quality","GSA 2026 Annual Scientific Meeting (poster), Nov 2026",presented (poster),"Dong, Z., Wang, I., Turkelson, A., Conrad, F., Keusch, F., Gonzalez, R., & Birditt, K."
+071200201,paper,How Accurate Are Shorter Name Lists? Evaluating Relationship Composition in Egocentric Networks,"MAPOR Annual Conference, Chicago, Nov 2026 (presentation)",presented (talk),"Dong, Z., & Nisbet, E. C."
+071200201,paper,Do Vegan and Anti-Vegan Communities Focus on the Same Questions? Evidence from Animal Ethics Discussions on Reddit,"Graduate course project, Fall 2026 (writing sample, pp. 78–88)",unpublished course paper,"Dong, Z."
+462754690,experience,"Master's Research Project ""Making Prejudice Explicit in Autonomous Agents"", Seattle University Computer Science Department, with Dr",,,
+462754690,experience,"Kremer-Herman, September 2025 – present (per CV); funded in part by the Technology Ethics Initiative Student-Scholar Program",,,
+462754690,experience,"Research Intern, Responsible 100, London, 06–07/2022 (application form; corporate responsibility research)",,,
+462754690,paper,Making Prejudice Explicit in Autonomous Agents,"Venue not named; Seattle University master's research project, 2026","under review (CV, Kremer-Herman letter); also serves as master's thesis","Sullivan, K., & Kremer-Herman, N."
+636896922,experience,"Research Assistant, Sociotechnical Systems Research Laboratory, Pittsburgh (Sept. 2024–present; Rahimian per letter); BPhil independent research, advisors Jacob Biehl and Jeffrey Wheeler (Sept. 2024–May 2025); Research Assistant, Advanced Data Management Technologies Laboratory (Aug. 2024–May 2025; recommender system with LLM front end); CMMRS pre-doctoral research school (July–Aug. 2025)",,,
+636896922,paper,Multi-State Bootstrap Percolation for Neuronal Networks,Presented NetSci 2026; target Nature Communications,in preparation (lead author),"O. Spencer, M. A. Rahimian, S. Streipert, J. Rubin"
+636896922,paper,Extended Persistent Homology Distinguishes Simple and Complex Contagions with High Accuracy,Presented NetSci 2025; target PNAS,in preparation,"V. Shamsaddinia, M. A. Rahimian, O. Spencer"
+636896922,paper,An Empirical Evaluation of Riemannian Trust-Region Optimization Against Established Max-Cut Algorithms,"University of Pittsburgh BPhil, 2025",thesis,"O. Spencer (advisors J. Biehl, J. Wheeler)"
+018389514,experience,"Undergraduate Researcher, Maria Pope, Jason MacLean, Monica Rosenberg, University of Chicago (NITMB), June 2026–current (REU, then senior theses).",,,
+018389514,experience,"Undergraduate Research Assistant, Memuna Khan, Ripon College, bluebird population dynamics, June 2026–current.",,,
+018389514,experience,"Undergraduate Research Assistant, Erin Munro Krull, Ripon College, AP propagation in branching axons, January 2025–May 2026 (CV; transcript shows directed research from Spring 2024).",,,
+018389514,experience,"SOAR summer research program, May–August 2024 and 2025.",,,
+018389514,paper,Higher order cortical interactions during active or passive attention and rest,Not stated; 2026,"""Under author review, September, 2026"" (in preparation)","Zittlow, Song, Rosenberg, MacLean, Pope"
+018389514,paper,Action Potential Propagation in Branching Axons,Not stated; 2026,"""Under author review, September, 2026"" (in preparation)","Munro Krull, Swanson, Zittlow"
+825127159,experience,"Research Intern, Health System Innovation Lab, Harvard (Atun; Brede, Southampton), Sep 2025–present.",,,
+825127159,experience,"Research project, Northeastern (Byron Wallace), Feb–May 2026: neighborhood names and LLM policy framing.",,,
+825127159,experience,"Research Assistant, Northeastern (Weiyan Shi), Mar–Sep 2025: GUI-agent robustness under perturbation.",,,
+825127159,experience,"Undergraduate research, Nanjing Normal University, 2023–2024: medical image segmentation; GEARs at North Carolina State University, summer 2023 (satellite image inpainting, poster; older CV).",,,
+825127159,paper,DFEN: Dual Feature Equalization Network for Medical Image Segmentation,"Knowledge-Based Systems, 2026",published (per CV),"Yin, J., Chen, Y., Li, C., Zheng, Z., Gu, Y., Zhou, J."
+825127159,paper,Swin-TransUper: Swin Transformer-Based UperNet for Medical Image Segmentation,"Multimedia Tools and Applications 83(42), 89817–89836, 2024",published,"Yin, J., Chen, Y., Li, C., Zheng, Z., Gu, Y., Zhou, J."
+825127159,paper,Global Oncology Knowledge Flow Networks: Quantifying Science-to-Policy Translation,Target: Research Policy,"in preparation (Atun: ""being submitted"")","Li, C., Du, A., Brede, M., Head, M.G., Atun, R."
+825127159,paper,"Global Landscape of Sepsis Research Funding, Publications, Clinical Trials, Patents, and International Collaboration Networks, 2000–2025",Target: The Lancet Infectious Diseases,in preparation,"Du, A., Zhang, B., Li, C., et al., Brede, M., Atun, R., Head, M.G."
+825127159,paper,Auditing the 'Carceral Logic': How Neighborhood Names Shape Policy Framing in Large Language Models,—,manuscript,"Li, C., Kothari, A., Wallace, B."
+825127159,paper,"Tracing Cancer Research into Policy: A Global Network Analysis of Oncology Papers Cited by Policymakers (writing sample, pp. 79–96)","Writing sample, November 2026",working paper,"Chengyu Li (adapted from co-authored working paper with Brede, Du, Head)"
+910023260,experience,"Lead Researcher, Vision-Guided Robotic Hand-Acupoint Localization, SCUT (Prof. Guihua Wen), 09/2024–04/2026.",,,
+910023260,experience,"Researcher, Directional Data Selection for LLM Reasoning (ProofArrow), SCUT, 01/2026–present.",,,
+910023260,experience,"Researcher, Latent Reasoning for Policy-Conditioned Guardrails (REC), SCUT, 02/2026–present.",,,
+910023260,experience,"Researcher, Executor-Aware Skill Transfer for LLM Agents (SkillTutor), SCUT, 03/2026–present.",,,
+910023260,experience,"Researcher, Multimodal Long-Document Summarization (MMLDSum), OPPO, 11/2025–04/2026.",,,
+910023260,paper,Traditional Chinese Medicine Hand Acupoint Recognition Based on YOLOv11-Pose with FDConv and Scale-Adaptive Loss,IEEE SMC 2026,accepted,"Xu, G., Wen, G. (first author)"
+910023260,paper,MMLDSum-LLM: Multimodal Long-Document Summarization with Visual-Alignment and Keyword-Aware,EMNLP 2026,accepted,not listed (anonymous submission in the writing sample)
+910023260,paper,ProofArrow: Directional Irreversibility for Reasoning Data Selection,AAAI 2027,under review,not listed
+910023260,paper,REC: Student-Owned Guided Correction for Latent Policy Guardrails,AAAI 2027,under review,not listed
+910023260,paper,Skills Are Executor-Relative: A Theory and Empirical Study of Procedural Knowledge Transfer,EACL 2027,under review,not listed
+910023260,paper,Local-DeltaAvg: Directional Structurality for Reasoning Data Selection,"IEEE TPAMI, Nov 2026",submitted,not listed
+910023260,paper,DPI-Mine: Directional Prerequisite Information for Hard-Negative Mining in Process Reward Modeling,"Knowledge-Based Systems, Nov 2026",submitted,not listed
+426196285,experience,"Community Informatics Lab, GMU (Dr. Myeong Lee; mentor Dr. Jieshu Wang), Dec 2024 – present: news deserts, AI-mediated local news, SAFETI workplace-safety project.",,,
+426196285,experience,"Commonwealth Cyber Initiative, GMU, CCI Scholar – Research Fellow, 2025 – present: iOS geolocation forensics, stay-point detection.",,,
+426196285,experience,"GMU Summer Team Impact Project, May – Nov 2025: coding social-media data on human–deer interactions and zoonotic risk.",,,
+426196285,experience,"Center for Social Complexity, GMU (Dr. Hamdi Kavak), Dec 2023 – May 2025: LLM-personalized risk communication; led an undergraduate team.",,,
+426196285,paper,Local news at a distance: Psychological distance and the formation of news deserts,"Information Research 31(iConf), 1630–1638 (iConference 2026)","published (first author; writing sample, pp. 51–59)","Gundogdu, T. B., Wang, J., Butler, B. S., & Lee, M."
+426196285,paper,Evolving risk communication: Analyzing risk response effectiveness of personalized narrative messages,"IEEE SIEDS 2025, pp. 92–97",published (first author),"Gundogdu, T. B., Ozkose, T. E., Ozeren, F., Gore, R., Lynch, C. J., Zamponi, V., O'Brien, J., Ezell, B., & Kavak, H."
+426196285,paper,News deserts as information problems: A case study of local news coverage in Alabama,"Proc. ASIS&T 62(1), 741–753, 2025",published,"Wang, J., Gundogdu, T. B., Ivic, R. K., Butler, B. S., & Lee, M."
+426196285,paper,Spatial dynamics of local news: Mapping city co-mentions in Alabama,"Proc. ASIS&T 62(1), 1708–1710, 2025",published (poster proceeding),"Wang, J., Gundogdu, T. B., Butler, B. S., & Lee, M."
+426196285,paper,AI-generated messaging for life events using structured prompts: A comparative study of GPT with human experts and machine learning,"IEEE Access 13, 147002–147033, 2025",published,"Lynch, C. J., ... Gundogdu, T. B. (11th of 14), ... Kavak, H., & Ezell, B."
+124004480,experience,"Research Assistant / independent study on Bluesky content moderation with Martin Saveski and Alexandros Efstratiou, UW Information School, about ten months to Nov 2026 (letters; not listed in the CV)",,,
+124004480,paper,Bluesky content moderation labels and engagement (no title given),—,in preparation,Applicant with Martin Saveski and Alexandros Efstratiou (per letters)
+124004480,paper,Toward a Moral Basis for Collective Intellectual Property Rights,"IMT 550 term paper, Sep 14, 2025 (writing sample, pp. 40–55)",course paper,Rob Giometti
+494418011,experience,"Undergraduate thesis, advisor Dr. Francisco Rodrigues, USP (2025), grade 10.00/10.00.",,,
+494418011,experience,"Undergraduate research on interface and algorithms for scheduling physiotherapy patients, advisor Dr. Maristela Oliveira, USP (2025).",,,
+494418011,experience,"Undergraduate research on the RUFUS serious-game authoring platform, advisor Dr. Kamila Rios, USP (2024 and 2025).",,,
+494418011,paper,Network-Based Classification of ADHD from Small-Sample Functional Connectomes: An Exploratory Study,"Writing sample, 2026 (adaptation of undergraduate thesis)",in preparation (stated as not yet submitted or peer-reviewed),Raul de Alencar Silva
+494418011,paper,Modeling of Functional Connectomes with Complex Networks in Reduced Sampling Scenarios for Predicting Attention Deficit Hyperactivity Disorder,"USP undergraduate thesis, 2025",thesis (grade 10.00/10.00),R. de A. Silva (advisor F. Rodrigues)
+494418011,paper,Serious Digital Games Used for Exercising Computational Thinking—An Iterative Evaluation with Teachers of Children on the Autism Spectrum,—,in preparation,"De Alencar Silva, R.; Da Hora Rodrigues, R. K.; Oliveira, M. P.; Malpartida, C. F. K."
+494418011,paper,Uspian School Survival Manual (Manual de sobrevivência escolar do uspiano),"Book, ISBN 978-65-01-50169-7",published (non-research),"De Alencar Silva, R."
+501100844,experience,"Student Researcher, Kutztown University, advisor Dr. Danielle Seier, January 2026–present (Seier letter: since Fall 2025); TURF fellowship.",,,
+501100844,experience,"Biophysics REU, University of Michigan, advisor Dr. Qiong Yang, June–August 2026.",,,
+501100844,experience,Kutztown Physics Poster Session project on Martian crater geometry (December 2025).,,,
+501100844,paper,"""Linking Type I Collagen Composition to Fibril Network Topology and Fiber-Scale Mechanical Stiffness in Breast Tissue Through Stochastic Modeling and Force-Equilibrium Simulations"" (working title)",Anticipated submission January 2027,in preparation,Not listed
+501100844,paper,Forthcoming manuscript from the Michigan REU project (no title),Not stated,in preparation,Applicant expected as coauthor
+548374681,experience,"Research Assistant, Elisa Omodei's group, CEU, from Jan 2027 (confirmed): misinformation and hate speech on TikTok; will lead a small RA team.",,,
+548374681,experience,"MSc thesis, CEU, advisor János Kertész, Sep 2026–present: belief dynamics.",,,
+548374681,experience,"MSc thesis, Uppsala, supervisor Stephan Wagner, 2021: random planar graphs.",,,
+548374681,experience,"Course project, Uppsala (David Sumpter), Jun 2019: evolution of cooperation on adaptive networks.",,,
+548374681,experience,"Learning Scientist (part time), Projecte Binding, 2012–2015: statistical models with psychologists.",,,
+548374681,paper,"A simple rule for the evolution of cooperation on graphs and social networks (writing sample, pp. 67–77)","Course project report, Uppsala, 14 June 2019",unpublished report,"D. Dineff, B. Sopena Gilboy"
+548374681,paper,Asymptotic Characteristics of Random Planar Graphs: with an introduction to analytic combinatorics,"MSc thesis, Uppsala, 2020/2021",thesis,B. Sopena Gilboy (supervisor S. Wagner)
+548374681,paper,Belief dynamics and the Networks of Beliefs model,"MSc thesis, CEU, expected June 2027",in preparation,B. Sopena Gilboy (advisor J. Kertész)
+609953709,experience,Undergraduate research assistant (2021–2023) and research team lead (June 2023 – September 2025) in Box-Steffensmeier's lab at Ohio State,,,
+609953709,experience,Graduate research assistant at Northeastern with Milo Trujillo (May 2026 – present) and with John Wibhey (June–August 2026),,,
+609953709,paper,From Speech to Networks: Modeling Discursive Alignment in the U.S. Congress,"Complex Networks & Their Applications XV (Complex Networks 2026), Springer",accepted,"Abi-Hassan, Box-Steffensmeier, Christenson, L'Hommedieu, Moses, Costanzo, Orians, Perhala, Srivastava, Mancino"
+609953709,paper,Legislative Landscapes: Unveiling Environmental Agendas through Congressional Speeches,submitted April 2026,under review,"Abi-Hassan, Box-Steffensmeier, Christenson, Kenney, Perhala, Watase"
+609953709,paper,Police Behavior Patterns Through Radio Analysis,arXiv 2611.10322 (2026); also IC2S2 2026 presentation,preprint,"Trujillo, Perhala, Zou, McKenzie, Lovato, Foucault Welles, Hasegawa Smith"
+609953709,paper,Relational Rhetoric in Congressional Speeches,"Undergraduate thesis, The Ohio State University, 2023 (writing sample, pp. 67–90)",thesis,Perhala
+609953709,paper,Motif Analysis in Etymology Networks (working title),"M.S. thesis, Northeastern University, expected 2027",in preparation,Perhala
+753076592,experience,"RA, Prof. Licheng Liu (UMich), Jul 2026–present (Liu letter: since April 2026).",,,
+753076592,experience,"RA, Prof. Ye Wang (UNC), Mar 2026–present.",,,
+753076592,experience,"RA, Prof. Junyan Jiang (Columbia), Jan 2025–Sep 2026.",,,
+753076592,experience,"RA, Prof. Zijie Shao (CUC), Feb–Apr 2023.",,,
+753076592,experience,"Research Assistant / Research Collaborator, Generative AI in Social Science Education, PI Xiang Gao (Zhejiang University), Dec 2025–Feb 2026.",,,
+753076592,paper,When Treatments Rewire Networks: Identification and Multiply Robust Estimation of Network-Mediated Effects,"Working paper, 2026","under review (CV); ""Unpublished manuscript"" in statement","Licheng Liu, Zheqiao Chen, Ruofan Ma"
+753076592,paper,"Outlasting the Outrage: Public Opinion, Enforcement, and Rulemaking in China","M.A. research paper; writing sample, version Nov 2026 (pp. 69–113)",in preparation (draft),Zheqiao Chen (sole)
+753076592,paper,Crowding Out Responsiveness: Central Environmental Inspections and Local Attention Allocation in China,Based on B.A. thesis,in preparation (working paper),Zheqiao Chen (sole)
+753076592,paper,Estimating Spillover Effects in Space,Work in progress,in preparation,"Ye Wang, Muhammet Özkaraca, Zheqiao Chen"
+753076592,paper,Data Extraction from Historical Digital Archives with RAG,PolMeth 2026 poster,accepted (poster),Zheqiao Chen (sole)
+753076592,paper,Sampling Corrections for Large-Scale Text Matching,PolMeth 2026 and ICSC 2026 posters,accepted (poster),Zheqiao Chen (sole)
+176526661,experience,"Predoctoral Research Fellow, Cornell (CIDER), with Christopher B. Barrett and Jenny C. Aker, Aug 2025–now (Senegal schistosomiasis and rice–fish trials, Niger conflict remote sensing, ML prediction).",,,
+176526661,experience,"Predoctoral Research Fellow, LoGRI, University of Toronto, with Wilson Prichard, Aug 2023–Aug 2025 (Kenema property tax reform and RCT, Lomé valuation pilot, Nairobi cadaster plan).",,,
+176526661,experience,"MSc thesis, Lausanne, supervisor Bettina Klaus (2022).",,,
+176526661,paper,"Climate, Mobility and Conflict: The Micro-Dynamics of Farmer–Herder Conflicts in the Sahel",Working paper,"under review (CV: ""currently under revision"")","Jenny C. Aker, Maarten Voors, Axel Schneider"
+176526661,paper,Efficiency of a Simplified Method of Property Tax Identification and Valuation,Policy brief,under review,"Camille Barras, Axel Schneider, N. Orgeira Pillai, A. Somat, Z. Baudoin, E. Trowbridge, R. Benabid Jegaden, Wilson Prichard"
+176526661,paper,Predicting Child Schistosomiasis Infection with Household Survey Data,Work in progress,in preparation,"Axel Schneider, Christopher B. Barrett, Faraz Usmani, Molly Doruska, Jason Rohr"
+176526661,paper,Social Networks and Spillovers in Tax Enforcement: Evidence from Digital Traces in Sierra Leone,"Research proposal (writing sample, pp. 57–73); presented at CIDER Tea, Cornell, Oct 2026",in preparation,Axel Schneider
+176526661,paper,"One man, 6.4954 votes: A theoretical analysis of the Double Majority","MSc thesis, Lausanne, 2022",thesis,Axel Schneider (supervisor Bettina Klaus)
+402728179,experience,"Research Assistant, CAREFARE project (Eva Fodor), CEU Department of Gender Studies, Jul 2026–present.",,,
+402728179,experience,"Research Intern, DesinFact project, Complexity Science Hub Vienna, Apr–Jun 2025.",,,
+402728179,experience,"Data and Field Research Associate, Interdisciplinary Central Asia Politics, History and Economics Research Group, Tashkent, Jul 2023–Sep 2024.",,,
+402728179,experience,"MSc thesis (supervisor Mark Wittek), CEU, 2025/26.",,,
+402728179,paper,Network Dynamics and Fringe Effect in the Aftermath of Terror Attacks: A Comparative Analysis of YouTube in Germany and France,"MSc thesis, CEU Department of Network and Data Science, May 2026 (pp. 45–149)",thesis,Shohruh Sadullaev (supervisor Mark Wittek)
+402728179,paper,WIAN: Reframing Migration Narratives in Vienna (policy brief),"CEU Policy Hackathon, commissioned by the City of Vienna MA 17, 2026",policy brief (CV),Co-authored (co-authors not named)
+832247338,experience,"Research Associate (predoc), Mossavar-Rahmani Center, Harvard Kennedy School, with W. Schlenker and P. Huybers, since 09/2026 (letters; not on CV).",,,
+832247338,experience,"Research Assistant, SOFA Research Group (FAO 2026 report), supervised by S. Miranda, 2024–present.",,,
+832247338,experience,"Research Assistant, Spatial Food Access Indicators Project (MDS & IICA), 2025–2026.",,,
+832247338,experience,"Undergraduate Researcher, CNPq PIBIC Fellowship, ESALQ-USP, 2024–2025 (IHDE).",,,
+832247338,experience,"Independent research, Dynamic Convergence Matching, 2025–present.",,,
+832247338,experience,"Research Member, INCT Combate à Fome, 2024–present.",,,
+832247338,paper,The Hierarchical Index of Distributional Divergence: Asymmetric Segregation in Multi-Scale Data,"Joint Statistical Meetings (JSM) 2026, Boston, contributed oral",accepted (presentation),"Campanaro, H."
+832247338,paper,"A Nonparametric Framework for Anomaly Detection and Aggregation Bias in Nested Distributions (IHDE) (writing sample title); the CV lists the IHDE paper as ""The Hierarchical Index of Distributional Divergence: A Permutation-Based Diagnostic for Structural Shifts in Nested Spatial Distributions""","Writing sample: ""in preparation for Biometrika Miscellanea""; CV: in preparation for JASA Applications and Case Studies; Miranda letter: submitted to Annals of Applied Statistics",in preparation / submitted (sources disagree),"Campanaro, H."
+832247338,paper,Asymmetric Resilience: A Temporal Graph Neural Network Reveals Divergent Community Stability Responses to Economic Uncertainty in the Global Trade Network,"EEML 2026 summer school submission (3 pp.); CV lists a related paper, ""Global Trade Network Modularity and Economic Policy Uncertainty: An ARDL and Louvain Community Detection Approach"", in preparation for Economics Letters",accepted (summer school) / in preparation,"Campanaro, H."
+832247338,paper,Dynamic Convergence Matching: Detecting Structural Breaks in Paired Trajectories via Measure-Theoretic Dyadic Expansions,—,in preparation (2-page research summary in writing sample),"Campanaro, H."

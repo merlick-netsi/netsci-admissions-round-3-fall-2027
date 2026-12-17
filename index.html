@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROUND 3 · NetSci PhD Faculty Review (Fall 2027)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8f9fa;
+            --bg-card: #ffffff;
+            --bg-hover: #f1f3f4;
+            --accent-primary: #C8102E;
+            --accent-secondary: #A4804A;
+            --accent-glow: rgba(200, 16, 46, 0.08);
+            --gold: #A4804A;
+            --gold-glow: rgba(164, 128, 74, 0.12);
+            --text-primary: #1a1a1a;
+            --text-secondary: #5f6368;
+            --text-muted: #9aa0a6;
+            --border-color: #e0e0e0;
+            --success: #34a853;
+            --warning: #A4804A;
+            --gradient-start: #C8102E;
+            --gradient-end: #A4804A;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem 3rem;
+        }
+
+        /* NetSI Logo */
+        .netsci-logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .netsci-logo img {
+            height: auto;
+            width: auto;
+            max-height: 50px;
+        }
+
+        .login-logo img {
+            height: auto;
+            width: auto;
+            max-height: 80px;
+        }
+
+        /* Password & Login Screen */
+        #password-screen,
+        #login-screen {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 2rem;
+            background: var(--bg-secondary);
+        }
+
+        .login-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 3rem;
+            width: 100%;
+            max-width: 440px;
+            text-align: center;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+        }
+
+        .login-logo {
+            margin-bottom: 2rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .login-logo img {
+            height: 60px;
+            width: auto;
+        }
+
+        .login-card h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .login-card .subtitle {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 2.5rem;
+            font-weight: 400;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-group select,
+        .form-group input {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            font-family: inherit;
+            transition: border-color 0.2s, box-shadow 0.2s;
+            appearance: none;
+            -webkit-appearance: none;
+        }
+
+        .form-group select {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23666666' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 12px center;
+            background-size: 18px;
+            padding-right: 40px;
+        }
+
+        .form-group select:focus,
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 3px var(--accent-glow);
+        }
+
+        .form-group select option {
+            background: var(--bg-card);
+            color: var(--text-primary);
+            padding: 10px;
+        }
+
+        .btn {
+            background: var(--accent-primary);
+            color: #ffffff;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .btn:hover {
+            background: var(--accent-secondary);
+            transform: translateY(-1px);
+            box-shadow: 0 8px 30px rgba(200, 16, 46, 0.25);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        /* Main App Screen */
+        #app-screen {
+            display: none;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 2rem;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .header-title {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            padding-left: 2rem;
+            border-left: 1px solid var(--border-color);
+        }
+
+        .header .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .header .reviewer-name {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .header .reviewer-name strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .btn-logout, .btn-pdf {
+            background: transparent;
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 0.6rem 1.2rem;
+            font-size: 0.85rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+            font-weight: 500;
+        }
+
+        .btn-logout:hover {
+            border-color: var(--accent-primary);
+            color: var(--accent-primary);
+            background: var(--accent-glow);
+        }
+
+        .btn-pdf:hover {
+            border-color: var(--accent-primary);
+            color: var(--accent-primary);
+            background: var(--accent-glow);
+        }
+
+        /* Info Notice */
+        .info-notice {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+            margin-bottom: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .notice-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        .notice-item a {
+            color: var(--accent-primary);
+            text-decoration: none;
+        }
+
+        .notice-item a:hover {
+            text-decoration: underline;
+        }
+
+        .notice-icon {
+            flex-shrink: 0;
+        }
+
+        /* Split View Layout */
+        .main-content {
+            display: flex;
+            gap: 1.5rem;
+            height: calc(100vh - 220px);
+            min-height: 400px;
+        }
+
+        .left-panel {
+            flex: 0 0 320px;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        .right-panel {
+            flex: 1;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            overflow-y: auto;
+            min-width: 0;
+        }
+
+        .panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 0.75rem;
+        }
+
+        .panel-title {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .panel-title::before {
+            content: '';
+            width: 3px;
+            height: 16px;
+            background: var(--accent-primary);
+            border-radius: 2px;
+        }
+
+        .candidate-count {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            background: var(--bg-secondary);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+        }
+
+        /* Candidates List */
+        .candidates-list {
+            flex: 1;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .candidate-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 0.6rem 0.75rem;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            flex-shrink: 0;
+        }
+
+        .candidate-card:hover {
+            border-color: var(--accent-primary);
+            background: var(--accent-glow);
+        }
+
+        .candidate-card.active {
+            border-color: var(--accent-primary);
+            background: var(--accent-glow);
+            box-shadow: 0 0 0 1px var(--accent-primary);
+        }
+
+        .candidate-card.active .candidate-name {
+            color: var(--accent-primary);
+        }
+
+
+
+
+
+        .candidate-name-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .candidate-name {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            transition: color 0.15s;
+        }
+
+        .slate-link {
+            font-size: 0.7rem;
+            color: var(--accent-primary);
+            text-decoration: none;
+            font-weight: 500;
+            white-space: nowrap;
+            opacity: 0.8;
+            transition: opacity 0.15s;
+        }
+
+        .slate-link:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        .candidate-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.25rem;
+            margin-top: 0.35rem;
+        }
+
+        .tag {
+            background: var(--bg-secondary);
+            color: var(--text-secondary);
+            padding: 0.15rem 0.4rem;
+            border-radius: 3px;
+            font-size: 0.65rem;
+            font-weight: 500;
+            border: 1px solid var(--border-color);
+        }
+
+        .tag.concentration {
+            background: var(--gold-glow);
+            color: var(--gold);
+            border-color: rgba(164, 128, 74, 0.4);
+        }
+
+        /* Detail Panel */
+        .detail-empty {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            color: var(--text-muted);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .detail-empty-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+        }
+
+        .detail-empty h3 {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            margin-bottom: 0.25rem;
+        }
+
+        .detail-empty p {
+            font-size: 0.85rem;
+        }
+
+
+
+        .detail-header {
+            padding: 1rem 1.25rem;
+            border-bottom: 1px solid var(--border-color);
+            background: linear-gradient(180deg, rgba(200, 16, 46, 0.03) 0%, transparent 100%);
+        }
+
+        .detail-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .detail-header h2 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.2rem;
+        }
+
+        .slate-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            background: var(--accent-primary);
+            color: white;
+            text-decoration: none;
+            padding: 0.4rem 0.75rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            white-space: nowrap;
+            transition: background 0.15s;
+        }
+
+        .slate-btn:hover {
+            background: var(--accent-secondary);
+        }
+
+
+
+        .detail-body {
+            padding: 1rem 1.25rem;
+        }
+
+        .info-section {
+            margin-bottom: 1.25rem;
+        }
+
+        .info-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-section h3 {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--accent-primary);
+            margin-bottom: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .info-section h3::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border-color);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.5rem;
+        }
+
+        @media (max-width: 600px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .info-item {
+            background: var(--bg-secondary);
+            border-radius: 6px;
+            padding: 0.6rem 0.75rem;
+            border: 1px solid var(--border-color);
+        }
+
+        .info-item.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .info-item label {
+            display: block;
+            color: var(--text-muted);
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.2rem;
+            font-weight: 600;
+        }
+
+        .info-item .value {
+            color: var(--text-primary);
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+
+        .info-item .value.highlight {
+            color: var(--accent-primary);
+            font-weight: 600;
+        }
+
+        .references-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+        }
+
+        .reference-card {
+            background: var(--bg-secondary);
+            border-radius: 6px;
+            padding: 0.5rem 0.75rem;
+            border: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .reference-card .ref-avatar {
+            width: 28px;
+            height: 28px;
+            background: var(--gold-glow);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 0.7rem;
+            flex-shrink: 0;
+        }
+
+        .reference-card .ref-info {
+            flex: 1;
+        }
+
+        .reference-card .ref-name {
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: var(--text-primary);
+            margin-bottom: 0;
+        }
+
+        .reference-card .ref-relationship {
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+        }
+
+        /* Comments Section */
+        .comments-section {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .comments-section h3 {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .comments-list {
+            margin: 0.75rem 0;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .comment-item {
+            background: var(--bg-secondary);
+            border-radius: 8px;
+            padding: 0.75rem;
+            margin-bottom: 0.5rem;
+            border: 1px solid var(--border-color);
+        }
+
+        .comment-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.35rem;
+        }
+
+        .comment-author {
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: var(--accent-primary);
+        }
+
+        .comment-time {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+        }
+
+        .comment-text {
+            font-size: 0.85rem;
+            color: var(--text-primary);
+            line-height: 1.5;
+        }
+
+        .comment-form {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 0.75rem;
+        }
+
+        .comment-form textarea {
+            flex: 1;
+            padding: 0.5rem 0.75rem;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 0.85rem;
+            resize: none;
+            min-height: 60px;
+            background: var(--bg-card);
+        }
+
+        .comment-form textarea:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+        }
+
+        .btn-comment {
+            padding: 0.5rem 1rem;
+            background: var(--accent-primary);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: 500;
+            cursor: pointer;
+            font-size: 0.8rem;
+            align-self: flex-end;
+        }
+
+        .btn-comment:hover {
+            opacity: 0.9;
+        }
+
+        .btn-comment:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .no-comments {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            font-style: italic;
+            padding: 0.5rem 0;
+        }
+
+        .comments-loading {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            padding: 0.5rem 0;
+        }
+
+        .no-candidates {
+            text-align: center;
+            padding: 5rem 2rem;
+            color: var(--text-secondary);
+        }
+
+        .no-candidates h3 {
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .loading {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+            color: var(--text-secondary);
+        }
+
+        .error-message {
+            background: rgba(255, 71, 87, 0.1);
+            border: 1px solid rgba(255, 71, 87, 0.3);
+            color: #ff4757;
+            padding: 1rem;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .no-candidates {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-secondary);
+        }
+
+        .no-candidates h3 {
+            font-size: 1rem;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .main-content {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .left-panel {
+                flex: none;
+                max-height: 300px;
+            }
+
+            .right-panel {
+                min-height: 400px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .header {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+
+            .header-left {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+
+            .header-title {
+                padding-left: 0;
+                border-left: none;
+            }
+
+            .login-card {
+                padding: 1.5rem;
+            }
+
+            .left-panel {
+                flex: none;
+                width: 100%;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+                color: black;
+                font-size: 11pt;
+            }
+
+            #login-screen, .header, .left-panel, .detail-empty {
+                display: none !important;
+            }
+
+            #app-screen {
+                display: block !important;
+                padding: 0;
+                max-width: none;
+            }
+
+            .main-content {
+                display: block !important;
+                height: auto !important;
+            }
+
+            .right-panel {
+                display: none !important;
+            }
+
+            #print-container {
+                display: block !important;
+            }
+
+            .print-header {
+                text-align: center;
+                margin-bottom: 20pt;
+                padding-bottom: 15pt;
+                border-bottom: 2pt solid #C8102E;
+            }
+
+            .print-header h1 {
+                font-size: 18pt;
+                color: #C8102E;
+                margin-bottom: 5pt;
+            }
+
+            .print-header p {
+                font-size: 11pt;
+                color: #666;
+            }
+
+            .print-candidate {
+                page-break-inside: avoid;
+                margin-bottom: 20pt;
+                padding: 15pt;
+                border: 1pt solid #ddd;
+                border-radius: 6pt;
+            }
+
+            .print-candidate-header {
+                border-bottom: 1pt solid #eee;
+                padding-bottom: 8pt;
+                margin-bottom: 10pt;
+            }
+
+            .print-candidate-header h2 {
+                font-size: 14pt;
+                color: #1a1a1a;
+                margin-bottom: 3pt;
+            }
+
+
+            .print-section {
+                margin-bottom: 12pt;
+            }
+
+            .print-section h3 {
+                font-size: 10pt;
+                color: #C8102E;
+                text-transform: uppercase;
+                letter-spacing: 0.5pt;
+                margin-bottom: 8pt;
+                padding-bottom: 4pt;
+                border-bottom: 1pt solid #eee;
+            }
+
+            .print-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8pt;
+            }
+
+            .print-item {
+                background: #f8f9fa;
+                padding: 8pt;
+                border-radius: 4pt;
+            }
+
+            .print-item.full-width {
+                grid-column: 1 / -1;
+            }
+
+            .print-item label {
+                display: block;
+                font-size: 8pt;
+                color: #888;
+                text-transform: uppercase;
+                margin-bottom: 3pt;
+            }
+
+            .print-item .value {
+                font-size: 10pt;
+                color: #1a1a1a;
+            }
+
+            .print-item .value.highlight {
+                color: #C8102E;
+                font-weight: 600;
+            }
+
+            .print-references-grid {
+                display: flex;
+                gap: 8pt;
+            }
+
+            .print-reference {
+                flex: 1;
+                background: #f8f9fa;
+                padding: 6pt 10pt;
+                border-radius: 4pt;
+                font-size: 9pt;
+            }
+
+            .print-reference .name {
+                font-weight: 600;
+            }
+
+            .print-reference .rel {
+                color: #666;
+                font-size: 8pt;
+            }
+        }
+
+        #print-container {
+            display: none;
+        }
+        /* ---- Round 3 additions ---- */
+        .tier { display:inline-block; padding:2px 10px; border-radius:12px; font-size:12px; font-weight:600; }
+        .tier-1 { background:#dcfce7; color:#166534; }
+        .tier-2 { background:#fef9c3; color:#854d0e; }
+        .r2-scores { display:flex; gap:18px; flex-wrap:wrap; margin:4px 0 10px; font-size:13px; }
+        .r2-scores b { font-size:16px; }
+        .review-card { border:1px solid #e5e7eb; border-radius:10px; padding:12px 14px; margin:10px 0; background:#fafafa; }
+        .review-card .rv-head { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px; }
+        .review-card .rv-name { font-weight:600; }
+        .review-card .rv-scores { font-size:12px; color:#555; display:flex; gap:12px; flex-wrap:wrap; margin-bottom:6px; }
+        .review-card p { margin:4px 0; font-size:13px; white-space:pre-line; }
+        .rec { font-size:12px; padding:1px 8px; border-radius:10px; background:#eef2ff; }
+        .faculty-note { background:#fffbeb; border-left:3px solid #f59e0b; padding:8px 12px; border-radius:6px; white-space:pre-line; font-size:13px; }
+        .coreviewer { font-size:12px; color:#555; margin-top:4px; }
+        .candidate-card .tier { font-size:11px; padding:1px 8px; }
+
+        /* ---- list controls ---- */
+        .list-controls { display:flex; flex-direction:column; gap:6px; margin-bottom:8px; }
+        .list-controls input, .list-controls select { font:inherit; font-size:13px; padding:6px 9px; border:1px solid #e5e7eb; border-radius:8px; background:#fff; width:100%; }
+        .list-controls .row { display:flex; gap:6px; }
+        .card-stats { display:flex; gap:10px; align-items:center; margin-top:6px; font-size:11.5px; color:#555; }
+        .dots { display:inline-flex; gap:3px; vertical-align:middle; }
+        .dot { width:9px; height:9px; border-radius:50%; background:#e5e7eb; display:inline-block; }
+        .dot.exceptional { background:#15803d; } .dot.strong { background:#4ade80; } .dot.positive { background:#fde047; }
+        .dot.lukewarm, .dot.weak { background:#f97316; } .dot.missing { background:#fff; border:1px dashed #9ca3af; }
+        /* ---- detail ---- */
+        .detail-header { position:sticky; top:0; z-index:3; background:#fff; }
+        .section-nav { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
+        .section-nav a { font-size:12px; padding:3px 10px; border-radius:14px; background:#f3f4f6; color:#374151; text-decoration:none; cursor:pointer; }
+        .section-nav a:hover { background:#e5e7eb; }
+        .glance { display:grid; grid-template-columns:repeat(auto-fill, minmax(150px,1fr)); gap:8px; margin:6px 0 4px; }
+        .glance .g { border:1px solid #e5e7eb; border-radius:10px; padding:8px 10px; background:#fff; }
+        .glance .g label { display:block; font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; color:#6b7280; margin-bottom:3px; }
+        .glance .g .v { font-size:15px; font-weight:600; }
+        .chip { display:inline-block; font-size:11.5px; padding:1px 8px; border-radius:10px; margin:2px 3px 2px 0; border:1px solid transparent; }
+        .cov-solid, .cov-strong { background:#dcfce7; color:#166534; } .cov-basic, .cov-partial { background:#fef9c3; color:#854d0e; }
+        .cov-missing, .cov-none { background:#fee2e2; color:#991b1b; } .cov-unclear { background:#f3f4f6; color:#374151; }
+        .str-exceptional { background:#15803d; color:#fff; } .str-strong { background:#dcfce7; color:#166534; }
+        .str-positive { background:#fef9c3; color:#854d0e; } .str-lukewarm, .str-weak { background:#ffedd5; color:#9a3412; }
+        .str-missing { background:#f3f4f6; color:#6b7280; border:1px dashed #9ca3af; }
+        .letter { display:grid; grid-template-columns: 1fr auto; gap:2px 10px; padding:10px 0; border-bottom:1px solid #f1f1f1; }
+        .letter:last-child { border-bottom:0; }
+        .letter .ln { font-weight:600; } .letter .la { font-size:12.5px; color:#555; grid-column:1; }
+        .letter .lr { font-size:12.5px; grid-column:1 / span 2; color:#333; }
+        .letter .ls { grid-row:1; grid-column:2; text-align:right; }
+        .letter .note { font-size:11.5px; color:#6b7280; grid-column:1 / span 2; font-style:italic; }
+        table.courses { width:100%; border-collapse:collapse; font-size:12.5px; margin:4px 0 12px; }
+        table.courses th { text-align:left; font-weight:600; color:#6b7280; font-size:11px; text-transform:uppercase; letter-spacing:.03em; padding:4px 6px; border-bottom:1px solid #e5e7eb; }
+        table.courses td { padding:4px 6px; border-bottom:1px solid #f3f4f6; vertical-align:top; }
+        table.courses td.gr { font-weight:600; white-space:nowrap; text-align:center; width:60px; }
+        td.gr span { display:inline-block; min-width:34px; padding:1px 7px; border-radius:10px; }
+        td.gr.gr-a span { background:#dcfce7; color:#166534; } td.gr.gr-b span { background:#fef3c7; color:#92400e; }
+        td.gr.gr-c span { background:#fee2e2; color:#991b1b; } td.gr.gr-p span { background:#e0f2fe; color:#075985; }
+        td.gr.gr-ip span { background:#f3f4f6; color:#6b7280; font-weight:400; font-style:italic; }
+        tr.crow td:first-child { border-left:4px solid transparent; }
+        tr.crow.gr-a td:first-child { border-left-color:#22c55e; } tr.crow.gr-b td:first-child { border-left-color:#f59e0b; }
+        tr.crow.gr-c td:first-child { border-left-color:#ef4444; } tr.crow.gr-p td:first-child { border-left-color:#38bdf8; }
+        tr.crow.gr-ip td:first-child { border-left-color:#d1d5db; }
+        .gs.gr-a { color:#15803d; } .gs.gr-b { color:#b45309; } .gs.gr-c { color:#b91c1c; } .gs.gr-p { color:#0369a1; } .gs.gr-ip { color:#6b7280; }
+        .gr-legend { display:flex; gap:12px; flex-wrap:wrap; font-size:11.5px; color:#6b7280; margin:2px 0 10px; }
+        .gr-legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:4px; vertical-align:-1px; }
+        .area-h { font-size:13px; font-weight:600; margin:10px 0 2px; display:flex; justify-content:space-between; }
+        .area-h span { font-weight:400; color:#6b7280; font-size:12px; }
+        ul.research { margin:4px 0 10px 18px; padding:0; font-size:13px; } ul.research li { margin:3px 0; }
+        .paper { font-size:13px; padding:6px 0; border-bottom:1px solid #f3f4f6; }
+        .paper .pt { font-weight:500; } .paper .pm { font-size:12px; color:#6b7280; }
+        .detail-body .info-section { scroll-margin-top: 150px; }
+        .kbd { font-size:11px; color:#6b7280; margin-top:6px; }
+
+        /* ================= Round 3 redesign ================= */
+        body { font-size: 14px; background: #f6f7f9; }
+        .container { max-width: 1440px; }
+        .r3-header { padding: 0.9rem 0; margin-bottom: 0.75rem; }
+        .r3-title { padding-left: 1.25rem; border-left: 1px solid var(--border-color); line-height: 1.25; }
+        .r3-header { flex-wrap: wrap; gap: 10px; }
+        .r3-header .header-left { gap: 1.25rem; }
+        .r3-header .reviewer-info { gap: 10px; flex-wrap: wrap; }
+        .r3-header .btn-pdf, .r3-header .btn-logout { padding: 0.45rem 0.9rem; white-space: nowrap; }
+        .r3-main, .r3-pill, .r3-kicker, .reviewer-name { white-space: nowrap; }
+        .r3-kicker { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); }
+        .r3-main { font-size: 18px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+        .r3-pill { display: inline-block; background: var(--accent-primary); color: #fff; font-weight: 700; font-size: 12px;
+                   letter-spacing: .12em; padding: 3px 10px; border-radius: 6px; }
+        .r3-pill-lg { font-size: 15px; padding: 5px 14px; margin-bottom: 10px; }
+        .r3-banner { background: #fff; border: 1px solid var(--border-color); border-left: 4px solid var(--accent-primary);
+                     border-radius: 8px; padding: 8px 14px; font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; }
+        .r3-banner b { color: var(--text-primary); }
+        .main-content { height: calc(100vh - 175px); gap: 1rem; }
+        .left-panel { flex: 0 0 290px; }
+        .right-panel { background: #fff; border-radius: 12px; }
+
+        /* candidate cards: calmer */
+        .candidate-card { padding: 10px 12px !important; border-radius: 10px; background: #fff; }
+        .candidate-card .candidate-name { font-size: 14px; font-weight: 600; }
+        .cc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+        .cc-score { font-size: 12px; color: var(--text-secondary); white-space: nowrap; }
+        .cc-score b { font-size: 15px; color: var(--text-primary); }
+        .cc-sub { font-size: 12px; color: var(--text-muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .cc-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; font-size: 12px; color: var(--text-secondary); }
+        .tdot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
+        .tdot.t1 { background: #16a34a; } .tdot.t2 { background: #eab308; }
+        .slate-mini { font-size: 12px; color: var(--accent-primary); text-decoration: none; font-weight: 500; }
+        .slate-mini:hover { text-decoration: underline; }
+
+        /* detail header + tabs */
+        .detail-header { padding: 16px 22px 0 !important; border-bottom: 1px solid var(--border-color); }
+        .dh-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+        .dh-name { font-size: 22px; font-weight: 600; margin: 0; line-height: 1.2; }
+        .dh-meta { font-size: 13px; color: var(--text-secondary); margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+        .tabs { display: flex; flex-wrap: wrap; gap: 0 2px; margin-top: 12px; }
+        .tabs button { font: inherit; font-size: 13px; border: 0; background: none; padding: 8px 10px; cursor: pointer; color: var(--text-secondary);
+                       border-bottom: 2px solid transparent; white-space: nowrap; }
+        .tabs button:hover { color: var(--text-primary); }
+        .tabs button.on { color: var(--accent-primary); border-bottom-color: var(--accent-primary); font-weight: 600; }
+        .tabs .n { font-size: 11px; background: #f1f3f4; border-radius: 9px; padding: 0 6px; margin-left: 4px; color: var(--text-secondary); font-weight: 500; }
+        .detail-body { padding: 18px 22px 40px !important; }
+        .detail-body p, .detail-body li { max-width: 78ch; }
+
+        /* overview */
+        .ov-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+        .box { border: 1px solid #eceef1; border-radius: 12px; padding: 14px 16px; background: #fff; }
+        .box h4 { margin: 0 0 10px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); font-weight: 600;
+                  display: flex; justify-content: space-between; align-items: center; }
+        .box h4 a { text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--accent-primary); cursor: pointer; font-size: 12px; }
+        .box.wide { grid-column: 1 / -1; }
+        .scores3 { display: flex; gap: 22px; }
+        .scores3 .sv { font-size: 26px; font-weight: 600; line-height: 1; }
+        .scores3 .sl { font-size: 11.5px; color: var(--text-muted); margin-top: 4px; }
+        .kv2 { display: grid; grid-template-columns: 92px 1fr; gap: 6px 12px; font-size: 13px; }
+        .kv2 .k { color: var(--text-muted); font-size: 12px; padding-top: 1px; }
+        .lrow { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid #f3f4f6; font-size: 13px; }
+        .lrow:last-child { border-bottom: 0; }
+        .lrow .who { font-weight: 500; } .lrow .aff { color: var(--text-muted); font-size: 12px; }
+        .mini-list { margin: 0; padding-left: 16px; font-size: 13px; } .mini-list li { margin: 3px 0; }
+        .faculty-note { font-size: 13px; line-height: 1.5; }
+        .muted { color: var(--text-muted); font-size: 12px; }
+
+        /* courses tab */
+        details.area { border: 1px solid #eceef1; border-radius: 10px; margin-bottom: 10px; background: #fff; }
+        details.area summary { cursor: pointer; padding: 10px 14px; font-weight: 600; font-size: 13.5px; display: flex; justify-content: space-between; list-style: none; }
+        details.area summary::-webkit-details-marker { display: none; }
+        details.area summary::before { content: "▸"; color: var(--text-muted); margin-right: 8px; transition: transform .15s; display: inline-block; }
+        details.area[open] summary::before { transform: rotate(90deg); }
+        details.area summary .s { font-weight: 400; color: var(--text-muted); font-size: 12.5px; margin-left: auto; }
+        details.area table.courses { margin: 0 0 6px; }
+        details.area table.courses td, details.area table.courses th { padding-left: 14px; }
+
+        /* letters tab */
+        .letter-card { border: 1px solid #eceef1; border-radius: 12px; padding: 12px 16px; margin-bottom: 10px; }
+        .letter-card .top { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+        .letter-card .nm { font-weight: 600; font-size: 14.5px; }
+        .letter-card .af { font-size: 12.5px; color: var(--text-secondary); margin-top: 2px; }
+        .letter-card .rl { font-size: 13px; margin-top: 8px; }
+        .letter-card .rl span { color: var(--text-muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; margin-right: 6px; }
+
+        /* round 2 */
+        .review-card { background: #fff !important; border-color: #eceef1 !important; border-radius: 12px !important; padding: 14px 16px !important; }
+        .review-card .rv-scores b { font-size: 14px; }
+        .review-card p { max-width: 78ch; }
+        .review-card .lbl { color: var(--text-muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; display: block; margin-top: 8px; }
+
+        .kbd { text-align: center; }
+
+        /* ---- compact overview ---- */
+        .ov-strip { display: flex; gap: 18px; align-items: stretch; flex-wrap: wrap; margin-bottom: 10px; }
+        .ov-scores { display: flex; gap: 16px; align-items: center; background: #f8fafc; border: 1px solid #eceef1; border-radius: 10px; padding: 8px 14px; }
+        .ov-scores div { display: flex; flex-direction: column; align-items: center; line-height: 1.1; }
+        .ov-scores b { font-size: 20px; font-weight: 600; }
+        .ov-scores span { font-size: 10.5px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .05em; }
+        .ov-link { font-size: 12px; color: var(--accent-primary); cursor: pointer; margin-left: 4px; white-space: nowrap; }
+        .ov-edu { flex: 1 1 320px; background: #f8fafc; border: 1px solid #eceef1; border-radius: 10px; padding: 8px 14px; display: flex; flex-direction: column; justify-content: center; gap: 6px; min-width: 0; max-width: 100%; }
+        .ov-edu h5 { margin: 0; font-size: 10.5px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
+        .ov-edu .ed { display: flex; align-items: baseline; gap: 8px; font-size: 12.5px; }
+        .ov-edu .ed-main { flex: 1; min-width: 0; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .ov-edu .ed-main b { color: var(--text-primary, #111827); font-weight: 600; }
+        .ov-edu .dg { flex: none; width: 58px; text-align: center; font-size: 10.5px; font-weight: 600; color: #334155; background: #e2e8f0; border-radius: 4px; padding: 1px 0; }
+        .ov-edu .ed-gpa { flex: none; font-weight: 600; white-space: nowrap; }
+        .ov-edu .ed-gpa:not(:empty)::before { content: 'GPA '; font-size: 10px; font-weight: 500; color: var(--text-muted); letter-spacing: .04em; }
+        .ov-edu .ed-other { display: flex; align-items: baseline; gap: 8px; font-size: 12px; color: var(--text-muted); }
+        .ov-edu .ed-other > span:last-child { flex: 1; min-width: 0; line-height: 1.45; }
+        .ov-edu .ed-other > span:last-child > span { white-space: nowrap; }
+        .ov-edu .sep { font-style: normal; margin: 0 4px 0 7px; color: #cbd5e1; }
+        .ov-edu .ed-other b { color: var(--text-primary, #111827); font-weight: 600; }
+        .ov-edu .ed-other .dg { background: #f1f5f9; color: #64748b; }
+        .ov-note { font-size: 12.5px; background: #fffbeb; border-left: 3px solid #f59e0b; border-radius: 6px; padding: 6px 10px; margin-bottom: 10px; line-height: 1.45; }
+        .ov-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 1100px) { .ov-grid2 { grid-template-columns: 1fr; } }
+        .ov-grid2 .box { padding: 10px 14px; }
+        .ov-grid2 .box h4 { margin-bottom: 6px; }
+        .ov-grid2 .kv2 { grid-template-columns: 100px 1fr; gap: 3px 10px; font-size: 12.5px; }
+        .ov-grid2 .lrow { padding: 4px 0; font-size: 12.5px; }
+        .ov-grid2 .mini-list { font-size: 12.5px; } .ov-grid2 .mini-list li { margin: 2px 0; }
+        details.thesis { margin-top: 6px; font-size: 12.5px; }
+        details.thesis summary { cursor: pointer; color: var(--accent-primary); font-size: 12px; }
+        details.thesis div { margin-top: 4px; color: var(--text-secondary); max-width: 78ch; }
+
+        .ov-scores .sc { min-width: 74px; }
+        .ov-scores em { font-style: normal; font-size: 11px; color: var(--text-secondary); margin-top: 2px; white-space: nowrap; }
+        .dist { display: flex; align-items: flex-end; gap: 2px; height: 18px; margin-top: 4px; }
+        .dist i { display: block; width: 6px; background: #d6dae0; border-radius: 1px; }
+        .dist i.me { background: var(--accent-primary); }
+    </style>
+</head>
+<body>
+    <!-- Password Screen -->
+    <div id="password-screen">
+        <div class="login-card">
+            <div class="login-logo"><img src="logo_netsi.png" alt="Network Science Institute" height="80"></div>
+            <h1>Faculty Access</h1>
+            <p class="subtitle">Enter the password to continue</p>
+            <div id="password-error" class="error-message" style="display: none;">Incorrect password</div>
+            <div class="form-group">
+                <label for="access-password">Password</label>
+                <input type="password" id="access-password" placeholder="Enter password" onkeypress="if(event.key === 'Enter') checkPassword()">
+            </div>
+            <button class="btn" onclick="checkPassword()">Access</button>
+        </div>
+    </div>
+
+    <!-- Login Screen -->
+    <div id="login-screen" style="display: none;">
+        <div class="login-card">
+            <div class="login-logo"><img src="logo_netsi.png" alt="Network Science Institute" height="80"></div>
+            <div><span class="r3-pill r3-pill-lg">ROUND 3</span></div>
+            <h1>Final faculty review</h1>
+            <p class="subtitle">PhD Admissions · Fall 2027 · 40 shortlisted candidates</p>
+            <div id="login-error" class="error-message" style="display: none;"></div>
+            <div class="form-group">
+                <label for="reviewer-select">Select your name</label>
+                <select id="reviewer-select"><option value="">Loading reviewers...</option></select>
+            </div>
+            <button class="btn" onclick="login()">View My Candidates</button>
+        </div>
+    </div>
+
+    <!-- Main App Screen -->
+    <div id="app-screen" class="container">
+        <header class="header r3-header">
+            <div class="header-left">
+                <div class="netsci-logo"><img src="logo_netsi.png" alt="Network Science Institute" height="44"></div>
+                <div class="r3-title">
+                    <div class="r3-kicker">PhD Admissions · Fall 2027</div>
+                    <div class="r3-main"><span class="r3-pill">ROUND 3</span> Final faculty review</div>
+                </div>
+            </div>
+            <div class="reviewer-info">
+                <span class="reviewer-name">Reviewing as <strong id="current-reviewer"></strong></span>
+                <button class="btn-pdf" onclick="generatePDF()">Print / PDF</button>
+                <button class="btn-logout" onclick="logout()">Switch reviewer</button>
+            </div>
+        </header>
+
+        <div class="r3-banner">
+            <b>Round 3</b> · the 40 shortlisted candidates, two faculty reviewers each. Read the summary here, then open
+            <b>Review in Slate</b> to read the full file and submit your Round 3 review.
+        </div>
+
+        <div class="main-content">
+            <div class="left-panel">
+                <div class="panel-header">
+                    <div class="panel-title">Candidates</div>
+                    <span class="candidate-count" id="total-candidates">0</span>
+                </div>
+                <div class="list-controls">
+                    <input id="search" placeholder="Search name, school, faculty, letter writer…" oninput="renderCandidates()">
+                    <div class="row">
+                        <select id="sort" onchange="renderCandidates()">
+                            <option value="name">Sort: name</option>
+                            <option value="tier">Sort: Shortlisted first</option>
+                            <option value="overall">Sort: Round 2 overall avg</option>
+                            <option value="letters">Sort: letter strength</option>
+                            <option value="papers">Sort: # papers</option>
+                        </select>
+                        <select id="tierf" onchange="renderCandidates()">
+                            <option value="">All candidates</option><option value="1">Shortlisted</option><option value="2">Conditional</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="candidates-list" class="candidates-list"><div class="loading">Loading...</div></div>
+                <div class="kbd">↑ / ↓ to move between candidates</div>
+            </div>
+            <div class="right-panel" id="detail-panel">
+                <div class="detail-empty">
+                    <div class="detail-empty-icon">👤</div>
+                    <h3>Select a candidate</h3>
+                    <p>Click on a candidate to view their details</p>
+                </div>
+            </div>
+        </div>
+        <div id="print-container"></div>
+    </div>
+
+    <script>
+        // ======== CONFIGURATION ========
+        const ACCESS_PASSWORD = 'netsci2027';          // password faculty type to enter
+        const COMMENTS_API_URL = '';                  // Google Apps Script URL for shared comments; '' hides comments
+        const ADMIN_VIEWERS = ['melissa', 'esteban moro'];  // these names see all 40 candidates
+        const FILES = {
+            candidates: 'round3_candidates.csv', reviews: 'round3_reviews.csv', letters: 'round3_letters.csv',
+            courses: 'round3_courses.csv', quant: 'round3_quant.csv', research: 'round3_research.csv',
+        };
+        const SLATE_QUEUE_URL = 'https://enroll.northeastern.edu/manage/reader/?r=%2fmanage%2freader&b=77ad99eb-96c3-474d-ba07-dd461491d3ec&tab=queue';
+        // ===============================
+
+        let DB = {}, allCandidates = [], allComments = [], currentReviewer = '', shown = [], cur = -1;
+        const by = {};   // per-file index: by.letters[appId] = [...]
+
+        const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+        // ---------------- auth
+        function checkAuth() {
+            if (sessionStorage.getItem('authenticated') === 'true') {
+                document.getElementById('password-screen').style.display = 'none';
+                document.getElementById('login-screen').style.display = 'flex';
+            }
+        }
+        function checkPassword() {
+            const input = document.getElementById('access-password');
+            const error = document.getElementById('password-error');
+            if (input.value === ACCESS_PASSWORD) {
+                sessionStorage.setItem('authenticated', 'true');
+                document.getElementById('password-screen').style.display = 'none';
+                document.getElementById('login-screen').style.display = 'flex';
+                error.style.display = 'none';
+            } else { error.style.display = 'block'; input.value = ''; input.focus(); }
+        }
+        checkAuth();
+
+        // ---------------- CSV
+        function parseCSV(text) {
+            text = text.replace(/^﻿/, '');
+            const rows = []; let row = [], field = '', q = false;
+            for (let i = 0; i < text.length; i++) {
+                const c = text[i];
+                if (q) {
+                    if (c === '"' && text[i+1] === '"') { field += '"'; i++; }
+                    else if (c === '"') q = false;
+                    else field += c;
+                } else if (c === '"') q = true;
+                else if (c === ',') { row.push(field); field = ''; }
+                else if (c === '\n' || c === '\r') {
+                    if (c === '\r' && text[i+1] === '\n') i++;
+                    row.push(field); field = '';
+                    if (row.some(v => v !== '')) rows.push(row);
+                    row = [];
+                } else field += c;
+            }
+            row.push(field); if (row.some(v => v !== '')) rows.push(row);
+            const h = rows[0].map(x => x.trim());
+            return rows.slice(1).map(r => Object.fromEntries(h.map((k, i) => [k, (r[i] || '').trim()])));
+        }
+
+        // ---------------- helpers
+        const reviewersOf = c => (c['Faculty Reviewers'] || '').split(';').map(n => n.trim()).filter(Boolean);
+        const isAdmin = r => ADMIN_VIEWERS.includes(r.toLowerCase());
+        const displayName = c => `${c['Last']}, ${c['Preferred Name'] || c['First']}`;
+        const tierNum = t => /shortlist|tier 1/i.test(t) ? 1 : /conditional|tier 2/i.test(t) ? 2 : 9;
+        const tierClass = t => ({1: 'tier-1', 2: 'tier-2'})[tierNum(t)] || '';
+        const rel = (k, c) => by[k][c['Applicant ID']] || [];
+        const STR = {exceptional: 4, strong: 3, positive: 2, lukewarm: 1, weak: 1, missing: 0};
+        const letterScore = c => rel('letters', c).map(l => STR[l.Strength] ?? 0).sort((a, b) => b - a).slice(0, 3).reduce((a, b) => a + b, 0);
+        const papers = c => rel('research', c).filter(r => r.Kind === 'paper');
+        const experience = c => rel('research', c).filter(r => r.Kind === 'experience');
+        // Grade → colour band: gr-a (excellent), gr-b (good), gr-c (weak), gr-p (pass/credit), gr-ip (in progress), '' (unknown)
+        const SWISS = /lausanne|epfl|eth z|z[uü]rich|gen[eè]v|bern|basel|fribourg|neuch[aâ]tel|st\.? ?gallen|lugano/i;
+        const gradeClass = (g, inst) => { const x = (g || '').trim().toUpperCase();
+            if (!x || /LEGIBLE|^\*+$|^NR$|^W$|^AU$|^R$|^00$/.test(x)) return '';
+            if (/PROGRESS|REGISTERED|^IP$/.test(x)) return 'gr-ip';
+            if (/DISTINCTION|HONOR|HONOUR|EXCEL/.test(x)) return 'gr-a';
+            if (/^(PASS|P|PA|S|T|CR)\b/.test(x)) return 'gr-p';
+            const paren = x.match(/\(([ABCDF])[+\-0]*\+*\)/); if (paren) return 'gr-' + paren[1].toLowerCase();
+            const frac = x.match(/^(\d+(?:[.,]\d+)?)[^/]*\/\s*(\d+)/);
+            if (frac) { const v = parseFloat(frac[1].replace(',', '.')), d = +frac[2];
+                if (d === 30) return v >= 28 ? 'gr-a' : v >= 24 ? 'gr-b' : 'gr-c';
+                if (d === 20) return v >= 15 ? 'gr-a' : v >= 12 ? 'gr-b' : 'gr-c';
+                const r = v / d; return r >= .9 ? 'gr-a' : r >= .8 ? 'gr-b' : 'gr-c'; }
+            const m = x.match(/^[ABCDF]/); if (m) return 'gr-' + (m[0] === 'A' ? 'a' : m[0] === 'B' ? 'b' : 'c');
+            const n = x.match(/^(\d+(?:[.,]\d+)?)/); if (!n) return '';
+            const v = parseFloat(n[1].replace(',', '.'));
+            if (SWISS.test(inst || '') && v <= 6) return v >= 5.5 ? 'gr-a' : v >= 4.75 ? 'gr-b' : 'gr-c';
+            if (v > 10) return v >= 85 ? 'gr-a' : v >= 75 ? 'gr-b' : 'gr-c';          // 0–100
+            if (v > 4.5 || /^\d+[.,]\d$/.test(n[1]) && v > 4.3 || /^\d+$/.test(n[1]) && v > 4) return v >= 8.5 ? 'gr-a' : v >= 7 ? 'gr-b' : 'gr-c';   // 0–10
+            return v >= 3.7 ? 'gr-a' : v >= 3 ? 'gr-b' : 'gr-c';                    // 4-point scale
+        };
+        const dots = c => `<span class="dots" title="Letter strength: ${esc(rel('letters', c).map(l => l.Strength).join(', '))}">${rel('letters', c).map(l => `<span class="dot ${esc(l.Strength)}"></span>`).join('')}</span>`;
+
+        // ---------------- load
+        async function init() {
+            try {
+                const entries = await Promise.all(Object.entries(FILES).map(async ([k, f]) => [k, parseCSV(await (await fetch(f)).text())]));
+                DB = Object.fromEntries(entries);
+                for (const k of Object.keys(FILES)) {
+                    if (k === 'candidates') continue;
+                    by[k] = {};
+                    DB[k].forEach(r => (by[k][r['Applicant ID']] ||= []).push(r));
+                }
+                allCandidates = DB.candidates;
+                await loadComments();
+                const names = [...new Set(allCandidates.flatMap(reviewersOf))].sort((a, b) => a.localeCompare(b));
+                document.getElementById('reviewer-select').innerHTML = '<option value="">Select your name...</option>' +
+                    names.map(n => `<option value="${esc(n)}">${esc(n)}</option>`).join('') +
+                    '<option value="Melissa">Melissa (all candidates)</option>';
+                const saved = sessionStorage.getItem('reviewer');
+                if (saved && sessionStorage.getItem('authenticated') === 'true') { document.getElementById('reviewer-select').value = saved; login(); }
+            } catch (e) {
+                console.error(e);
+                const el = document.getElementById('login-error');
+                el.textContent = 'Error loading candidate data. Please refresh the page.'; el.style.display = 'block';
+            }
+        }
+
+        function login() {
+            const r = document.getElementById('reviewer-select').value;
+            if (!r) {
+                const el = document.getElementById('login-error');
+                el.textContent = 'Please select your name from the list.'; el.style.display = 'block'; return;
+            }
+            currentReviewer = r; sessionStorage.setItem('reviewer', r);
+            document.getElementById('login-screen').style.display = 'none';
+            document.getElementById('app-screen').style.display = 'block';
+            document.getElementById('current-reviewer').textContent = r;
+            cur = -1; renderCandidates();
+            if (shown.length) showCandidate(0);   // open the first candidate right away
+        }
+        function logout() {
+            sessionStorage.removeItem('reviewer');
+            document.getElementById('login-screen').style.display = 'flex';
+            document.getElementById('app-screen').style.display = 'none';
+            document.getElementById('reviewer-select').value = '';
+            document.getElementById('login-error').style.display = 'none';
+            document.getElementById('detail-panel').innerHTML = `<div class="detail-empty"><div class="detail-empty-icon">👤</div><h3>Select a candidate</h3><p>Click on a candidate to view their details</p></div>`;
+            currentReviewer = ''; cur = -1;
+        }
+
+        // ---------------- list
+        function renderCandidates() {
+            const q = (document.getElementById('search').value || '').toLowerCase().trim();
+            const tf = document.getElementById('tierf').value, sort = document.getElementById('sort').value;
+            const mine = isAdmin(currentReviewer) ? allCandidates
+                : allCandidates.filter(c => reviewersOf(c).some(n => n.toLowerCase() === currentReviewer.toLowerCase()));
+            shown = mine.filter(c => {
+                if (tf && String(tierNum(c['Round 2 Decision'])) !== tf) return false;
+                if (!q) return true;
+                const hay = [displayName(c), c['Applicant'], c['Undergrad Institution'], c['Graduate Institution'], c['Faculty of Interest'],
+                             c['Concentration'], c['Faculty Reviewers'], ...rel('letters', c).map(l => l.Name + ' ' + l.Affiliation)].join(' ').toLowerCase();
+                return hay.includes(q);
+            });
+            const key = {
+                name: c => displayName(c).toLowerCase(),
+                tier: c => tierNum(c['Round 2 Decision']) * 100 - (parseFloat(c['Overall AVG']) || 0),
+                overall: c => -(parseFloat(c['Overall AVG']) || 0),
+                letters: c => -letterScore(c),
+                papers: c => -papers(c).length,
+            }[sort];
+            shown.sort((a, b) => { const x = key(a), y = key(b); return x < y ? -1 : x > y ? 1 : displayName(a).localeCompare(displayName(b)); });
+            document.getElementById('total-candidates').textContent = shown.length;
+            const container = document.getElementById('candidates-list');
+            if (!shown.length) {
+                container.innerHTML = `<div class="no-candidates"><h3>No candidates</h3><p>${mine.length ? 'No candidate matches the filter.' : 'There are no Round 3 candidates assigned to you.'}</p></div>`;
+                return;
+            }
+            container.innerHTML = shown.map((c, i) => `
+                <div class="candidate-card${i === cur ? ' active' : ''}" onclick="showCandidate(${i})">
+                    <div class="cc-top">
+                        <span class="candidate-name">${esc(displayName(c))}</span>
+                        <span class="cc-score" title="Round 2 overall average">R2 <b>${esc(c['Overall AVG'] || '—')}</b></span>
+                    </div>
+                    <div class="cc-sub"><span class="tdot t${tierNum(c['Round 2 Decision'])}"></span>${esc(c['Round 2 Decision'])} · ${esc(c['Concentration'] || 'No concentration')}</div>
+                    <div class="cc-bottom">
+                        <span>${dots(c)} &nbsp;📄 ${papers(c).length}</span>
+                        <a href="${esc(c['Slate URL'] || SLATE_QUEUE_URL)}" target="_blank" class="slate-mini" onclick="event.stopPropagation()">Slate ↗</a>
+                    </div>
+                </div>`).join('');
+        }
+
+        // ---------------- detail blocks
+        const item = (label, value, full) => value ? `<div class="info-item${full ? ' full-width' : ''}"><label>${label}</label><div class="value">${value}</div></div>` : '';
+        const edu = (inst, deg, major) => inst ? `${esc(inst)}<br>${esc([deg, major].filter(Boolean).join(' / '))}` : '';
+        const section = (id, title, body) => `<div class="info-section" id="sec-${id}"><h3>${title}</h3>${body}</div>`;
+
+        // ---- compare a Round 2 average with all 40 Round 3 candidates
+        function rankAmong(c, key) {
+            const v = parseFloat(c[key]); if (isNaN(v)) return null;
+            const all = allCandidates.map(x => parseFloat(x[key])).filter(x => !isNaN(x));
+            const better = all.filter(x => x > v + 1e-9).length, ties = all.filter(x => Math.abs(x - v) < 1e-9).length;
+            const lo = better + 1, hi = better + ties;
+            return { n: all.length, better, ties, label: `${lo === hi ? '#' + lo : '#' + lo + '–' + hi} of ${all.length}` };
+        }
+        function distStrip(key, val) {
+            // one tick per distinct value (1–5 scale), height = how many candidates have it; this candidate's value in red
+            const all = allCandidates.map(x => parseFloat(x[key])).filter(x => !isNaN(x));
+            const vals = [...new Set(all)].sort((a, b) => a - b), max = Math.max(...vals.map(v => all.filter(x => x === v).length));
+            const v0 = parseFloat(val);
+            return `<i class="dist">${vals.map(v => { const n = all.filter(x => x === v).length;
+                return `<i class="${Math.abs(v - v0) < 1e-9 ? 'me' : ''}" style="height:${4 + 14 * n / max}px" title="${v}: ${n} candidate${n === 1 ? '' : 's'}"></i>`; }).join('')}</i>`;
+        }
+
+        // Education: one line per institution (degrees grouped), GPA for that institution on the right
+        function eduBlock(c) {
+            const norm = x => (x || '').replace(/\s*\([^)]*\)/g, '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+            const short = d => { d = d || ''; const m = {'bachelor of science': 'BS', 'bachelor of arts': 'BA', 'bachelor of engineering': 'BEng', 'master of science': 'MS', 'master of arts': 'MA', 'master of engineering': 'MEng'}[d.toLowerCase()];
+                return m || (/bachelor|b\.?\s?ed/i.test(d) ? 'Bachelor' : /master|mba|m\.?\s?ed/i.test(d) ? 'Master' : /doctor|phd/i.test(d) ? 'PhD' : d.split(/[ ,(]/)[0]); };
+            const gp = (c['All Schools GPA'] || '').split('\n').map(l => l.match(/^(.*):\s*(.*)$/)).filter(m => m && m[2] && !/^\/?$/.test(m[2].trim()))
+                .map(m => ({ inst: m[1].trim(), v: m[2].trim() }));
+            const schools = [];
+            for (const [lvl, I, D, M] of [['u', 'Undergrad Institution', 'Undergrad Degree', 'Undergrad Major'], ['g', 'Graduate Institution', 'Graduate Degree', 'Graduate Major']]) {
+                if (!c[I]) continue;
+                let sc = schools.find(x => norm(x.name) === norm(c[I]));
+                if (!sc) schools.push(sc = { name: c[I], deg: [] });
+                sc.deg.push({ d: short(c[D]), full: c[D] || '', major: c[M] || '' });
+            }
+            const used = new Set();
+            const rows = schools.flatMap(sc => {
+                const g = gp.filter((x, i) => norm(x.inst) === norm(sc.name) && used.add(i));
+                return sc.deg.map((d, j) => `<div class="ed" title="${esc(d.full + (d.major ? ', ' + d.major : '') + ' — ' + sc.name)}">
+                    <span class="dg">${esc(d.d)}</span><span class="ed-main"><b>${esc(sc.name)}</b>${d.major ? ` · ${esc(d.major)}` : ''}</span>
+                    <span class="ed-gpa">${j === 0 && g.length ? [...new Set(g.map(x => x.v))].map(esc).join(' · ') : ''}</span></div>`);
+            });
+            const other = gp.filter((x, i) => !used.has(i));
+            const otherRows = [];
+            for (const x of other) { const r = otherRows.find(y => norm(y.inst) === norm(x.inst)); if (r) { if (!r.v.includes(x.v)) r.v.push(x.v); } else otherRows.push({ inst: x.inst.replace(/\s*\([^)]*\)/g, ''), v: [x.v] }); }
+            return `<div class="ov-edu">${rows.join('') || '<div class="muted">—</div>'}
+                ${otherRows.length ? `<div class="ed-other" title="${esc(other.map(x => x.inst + ': ' + x.v).join('\n'))}"><span class="dg">Also</span><span>${otherRows.map(x => `<span>${esc(x.inst)} <b>${x.v.map(esc).join(' · ')}</b></span>`).join('<i class="sep">·</i> ')}</span></div>` : ''}</div>`;
+        }
+        function lettersBlock(c) {
+            const L = rel('letters', c);
+            if (!L.length) return '<p class="muted">No letters listed.</p>';
+            return L.map(l => `<div class="letter-card">
+                <div class="top"><span class="nm">${esc(l.Name)}</span>
+                    <span class="chip str-${esc(l.Strength)}">${esc(l.Strength || '—')}</span></div>
+                <div class="af">${esc(l.Affiliation)}</div>
+                <div class="rl"><span>Relationship</span>${esc(l.Relationship || 'not specified')}</div>
+                ${l['Strength Note'] ? `<div class="muted" style="margin-top:4px;font-style:italic">${esc(l['Strength Note'])}</div>` : ''}
+            </div>`).join('');
+        }
+
+        const BANDS = [['gr-a', 'excellent'], ['gr-b', 'good'], ['gr-c', 'weak'], ['gr-p', 'pass'], ['gr-ip', 'in progress']];
+        function gradeSummary(rows) {
+            const k = rows.map(r => gradeClass(r.Grade, r.Institution));
+            return BANDS.map(([c, l]) => [c, l, k.filter(x => x === c).length]).filter(x => x[2]).map(([c, l, n]) => `<span class="gs ${c}">${n} ${l}</span>`).join(', ');
+        }
+        const gradeLegend = `<div class="gr-legend"><span><i style="background:#22c55e"></i>Excellent (A range · ≥85/100 · ≥28/30 · ≥8.5/10)</span><span><i style="background:#f59e0b"></i>Good (B range)</span><span><i style="background:#ef4444"></i>Weak (C or below)</span><span><i style="background:#38bdf8"></i>Pass / credit</span><span><i style="background:#d1d5db"></i>In progress</span></div>`;
+        function coursesBlock(c) {
+            const Q = rel('quant', c), C = rel('courses', c);
+            let h = '';
+            if (Q.length) h += `<div class="box" style="margin-bottom:12px"><h4>Quantitative coverage</h4>${Q.map(q => `<span class="chip cov-${esc(q.Coverage.split(/\s/)[0])}" title="Coverage: ${esc(q.Coverage)}">${esc(q.Area)}: ${esc(q.Coverage.split(/\s/)[0])}</span>`).join('')}</div>`;
+            if (C.length) h += gradeLegend;
+            for (const area of ['Math & statistics', 'Programming, CS & ML', 'Network science']) {
+                const rows = C.filter(x => x.Area === area);
+                h += `<details class="area"${area !== 'Programming, CS & ML' ? ' open' : ''}><summary>${area}<span class="s">${rows.length} course${rows.length === 1 ? '' : 's'}${rows.length ? ' · ' + gradeSummary(rows) : ''}</span></summary>
+                    ${rows.length ? `<table class="courses"><tr><th>Course</th><th>Institution</th><th>Term</th><th>Grade</th></tr>${rows.map(r =>
+                    `<tr class="crow ${gradeClass(r.Grade, r.Institution)}"><td>${esc(r.Course)}</td><td>${esc(r.Institution)}</td><td>${esc(r.Term)}</td><td class="gr ${gradeClass(r.Grade, r.Institution)}"><span>${esc(r.Grade)}</span></td></tr>`).join('')}</table>`
+                    : '<p class="muted" style="padding:0 14px 10px;margin:0">None on the transcript.</p>'}</details>`;
+            }
+            const lvl = c['Programming Level'];
+            if (lvl) h += `<div class="box"><h4>Programming level</h4><b style="text-transform:capitalize">${esc(lvl)}</b>${c['Programming Note'] ? `<div class="muted" style="margin-top:4px">${esc(c['Programming Note'])}</div>` : ''}</div>`;
+            return h;
+        }
+
+        function researchBlock(c) {
+            const E = experience(c), P = papers(c);
+            return `                <div class="box" style="margin-bottom:12px"><h4>Research experience <span class="muted">${E.length}</span></h4>
+                ${E.length ? `<ul class="mini-list">${E.map(e => `<li>${esc(e.Text)}</li>`).join('')}</ul>` : '<p class="muted">None listed.</p>'}</div>
+                <div class="box"><h4>Papers & manuscripts <span class="muted">${P.length}</span></h4>
+                ${P.length ? P.map(p => `<div class="paper"><div class="pt">${esc(p.Text)}</div><div class="pm">${esc([p.Authors, p.Venue].filter(Boolean).join(' · '))}${p.Status ? ` · <span class="chip cov-unclear">${esc(p.Status)}</span>` : ''}</div></div>`).join('')
+                           : '<p class="muted">None listed.</p>'}</div>`;
+        }
+
+        function reviewCard(r) {
+            const t = (lbl, v) => v ? `<span class="lbl">${lbl}</span><p style="margin:2px 0">${esc(v)}</p>` : '';
+            return `<div class="review-card">
+                <div class="rv-head"><span class="rv-name">${esc(r['Evaluator'])}</span>${r['Rec'] ? `<span class="rec">${esc(r['Rec'])}</span>` : ''}</div>
+                <div class="rv-scores"><span>Overall <b>${esc(r['Overall'])}</b></span><span>Quant <b>${esc(r['Quant'])}</b></span><span>Background <b>${esc(r['Background'])}</b></span>${r['Lab'] ? `<span>Admit to lab <b>${esc(r['Lab'])}</b></span>` : ''}</div>
+                ${t('Comment', r['Comments'])}${t('Strengths', r['Strengths'])}${t('Areas to strengthen', r['Areas'])}${t('Suggested reviewers', r['Suggested'])}
+            </div>`;
+        }
+
+        let tab = 'overview';
+        function showCandidate(i, keepTab) {
+            if (i < 0 || i >= shown.length) return;
+            cur = i;
+            if (!keepTab) tab = tab || 'overview';
+            if (tab === 'application') tab = 'overview';
+            document.querySelectorAll('.candidate-card').forEach((el, k) => el.classList.toggle('active', k === i));
+            document.querySelectorAll('.candidate-card')[i]?.scrollIntoView({block: 'nearest'});
+            const c = shown[i];
+            const revs = rel('reviews', c), L = rel('letters', c), C = rel('courses', c), Q = rel('quant', c);
+            const E = experience(c), P = papers(c);
+            const gpa = (c['All Schools GPA'] || '').split('\n').filter(l => !/:\s*\/?\s*$/.test(l)).map(esc).join('<br>');
+            const tabs = [['overview', 'Overview'], ['letters', 'Letters', L.length], ['courses', 'Courses', C.length],
+                          ['research', 'Research', E.length + P.length], ['round2', 'Round 2', revs.length]];
+            const inst = a => (a || '').split(',').slice(-1)[0].trim();
+            let body;
+            const mathR = C.filter(x => x.Area === 'Math & statistics'), progR = C.filter(x => x.Area === 'Programming, CS & ML'), netR = C.filter(x => x.Area === 'Network science');
+            const gl = gpa ? gpa.split('<br>') : [];
+            const row = (k, v) => v ? `<div class="k">${k}</div><div>${v}</div>` : '';
+            if (tab === 'overview') body = `
+              <div class="ov-strip">
+                <div class="ov-scores">
+                  ${[['Overall AVG', 'Overall'], ['Quant AVG', 'Quant'], ['Background AVG', 'Background']].map(([k, lbl]) => {
+                      const r = rankAmong(c, k);
+                      return `<div class="sc" title="${r ? `${lbl}: ${esc(c[k])} · ${r.better} of the ${r.n} Round 3 candidates score higher${r.ties > 1 ? `, ${r.ties - 1} more have the same score` : ''}` : ''}">
+                        <b>${esc(c[k] || '—')}</b><span>${lbl}</span>
+                        ${r ? `${distStrip(k, c[k])}<em>${r.label}</em>` : ''}</div>`; }).join('')}
+                  <a class="ov-link" onclick="setTab('round2')">${revs.length} Round 2 review${revs.length === 1 ? '' : 's'} →</a>
+                </div>
+                ${eduBlock(c)}
+              </div>
+              ${c['Other Faculty Comments'] ? `<div class="ov-note"><b>Faculty note:</b> ${esc(c['Other Faculty Comments'])}</div>` : ''}
+              <div class="ov-grid2">
+                <div class="box"><h4>Application</h4><div class="kv2">
+                    ${row('Concentration', esc(c['Concentration'] || 'No Concentration'))}
+                    ${row('Area', esc(c['Area of Interest']))}
+                    ${row('Faculty', esc(c['Faculty of Interest'] || '—'))}
+                    ${row('Contacted', esc(c['Faculty Contacted']))}
+                    ${row('Other NU apps', esc(c['Other fall 27 apps']))}
+                    ${row('Applied before', esc(c['Applied Before'] || '—') + (c['When Applied'] ? ` (${esc(c['When Applied'])})` : ''))}
+                    ${row('Roux', esc(c['Roux']))}
+                    ${row('Employer', esc(c['Most recent Employer']))}
+                  </div>
+                  ${c['Thesis'] && c['Thesis'] !== 'None' ? `<details class="thesis"><summary>Thesis</summary><div>${esc(c['Thesis'])}</div></details>` : ''}
+                </div>
+                <div class="box"><h4>Letters <a onclick="setTab('letters')">details →</a></h4>
+                    ${L.map(l => `<div class="lrow"><div><span class="who">${esc(l.Name)}</span> <span class="aff">· ${esc(inst(l.Affiliation))}</span></div><span class="chip str-${esc(l.Strength)}">${esc(l.Strength || '—')}</span></div>`).join('') || '<p class="muted">None listed.</p>'}</div>
+                <div class="box"><h4>Coursework <a onclick="setTab('courses')">all courses →</a></h4>
+                    <div class="kv2">
+                        ${row('Math & stats', `${mathR.length}${gradeSummary(mathR) ? ` <span class="muted">(${gradeSummary(mathR)})</span>` : ''}`)}
+                        ${row('Prog. / CS', `${progR.length}${gradeSummary(progR) ? ` <span class="muted">(${gradeSummary(progR)})</span>` : ''}`)}
+                        ${row('Networks', `${netR.length}${netR.length ? ` <span class="muted">${esc(netR.slice(0, 2).map(x => x.Course.replace(/\s*\(.*?\)\s*/g, ' ').trim()).join('; '))}${netR.length > 2 ? '…' : ''}</span>` : ''}`)}
+                        ${row('Programming', `<span style="text-transform:capitalize">${esc(c['Programming Level'] || '—')}</span>`)}
+                    </div>
+                    ${Q.length ? `<div style="margin-top:6px">${Q.map(q => `<span class="chip cov-${esc(q.Coverage.split(/\s/)[0])}" title="${esc(q.Area)} — ${esc(q.Coverage)}">${esc(q.Area.split(/[\s/(]/)[0])}</span>`).join('')}</div>` : ''}</div>
+                <div class="box"><h4>Research <a onclick="setTab('research')">details →</a></h4>
+                    <div class="muted" style="margin-bottom:4px">${E.length} position${E.length === 1 ? '' : 's'} · ${P.length} paper${P.length === 1 ? '' : 's'}</div>
+                    ${E.length ? `<ul class="mini-list">${E.slice(0, 3).map(e => `<li>${esc(e.Text.length > 110 ? e.Text.slice(0, 110) + '…' : e.Text)}</li>`).join('')}</ul>` : ''}</div>
+              </div>`;
+            else if (tab === 'letters') body = lettersBlock(c);
+            else if (tab === 'courses') body = coursesBlock(c);
+            else if (tab === 'research') body = researchBlock(c);
+            else body = revs.length ? revs.map(reviewCard).join('') : '<p class="muted">No Round 2 reviews.</p>';
+
+            const panel = document.getElementById('detail-panel');
+            panel.innerHTML = `
+                <div class="detail-header">
+                    <div class="dh-row">
+                        <div>
+                            <h2 class="dh-name">${esc(displayName(c))}</h2>
+                            <div class="dh-meta">
+                                <span class="r3-pill" style="font-size:10.5px;padding:2px 8px">ROUND 3</span>
+                                <span class="tier ${tierClass(c['Round 2 Decision'])}">${esc(c['Round 2 Decision'])}</span>
+                                <span>Reviewers: <b>${esc(reviewersOf(c).join(' · '))}</b></span>
+                            </div>
+                        </div>
+                        <a href="${esc(c['Slate URL'] || SLATE_QUEUE_URL)}" target="_blank" class="slate-btn">Review in Slate ↗</a>
+                    </div>
+                    <div class="tabs">${tabs.map(([id, t, n]) => `<button class="${tab === id ? 'on' : ''}" onclick="setTab('${id}')">${t}${n !== undefined ? `<span class="n">${n}</span>` : ''}</button>`).join('')}</div>
+                </div>
+                <div class="detail-body">${body}
+                    ${COMMENTS_API_URL ? `
+                    <div class="comments-section">
+                        <h3>💬 Round 3 faculty comments</h3>
+                        <div id="comments-list" class="comments-list"><div class="comments-loading">Loading comments...</div></div>
+                        <div class="comment-form"><textarea id="new-comment" placeholder="Add your comment..."></textarea><button class="btn-comment" onclick="addComment()">Add</button></div>
+                    </div>` : ''}
+                </div>`;
+            panel.scrollTop = 0;
+            panel.dataset.key = commentKey(c);
+            displayComments(commentKey(c));
+        }
+        function setTab(t) { tab = t; showCandidate(cur, true); }
+
+        document.addEventListener('keydown', e => {
+            if (document.getElementById('app-screen').style.display !== 'block') return;
+            if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+            if (e.key === 'ArrowDown' || e.key === 'j') { e.preventDefault(); showCandidate(Math.min(cur + 1, shown.length - 1)); }
+            if (e.key === 'ArrowUp' || e.key === 'k') { e.preventDefault(); showCandidate(Math.max(cur - 1, 0)); }
+        });
+
+        // ======== COMMENTS (optional; shared via Google Apps Script) ========
+        const commentKey = c => `R3-2027 | ${displayName(c)}`;
+        async function loadComments() {
+            if (!COMMENTS_API_URL) return;
+            try { const d = await (await fetch(`${COMMENTS_API_URL}?action=get`)).json(); if (d.success) allComments = d.comments; }
+            catch (e) { console.error('Failed to load comments:', e); }
+        }
+        function displayComments(key) {
+            const box = document.getElementById('comments-list'); if (!box) return;
+            const cs = allComments.filter(c => c.candidate === key);
+            box.innerHTML = cs.length ? cs.map(c => `<div class="comment-item"><div class="comment-header"><span class="comment-author">${esc(c.faculty)}</span><span class="comment-time">${esc(c.timestamp)}</span></div><div class="comment-text">${esc(c.comment)}</div></div>`).join('')
+                                      : '<div class="no-comments">No comments yet. Be the first to add one!</div>';
+        }
+        async function addComment() {
+            const ta = document.getElementById('new-comment'), comment = ta.value.trim();
+            const key = document.getElementById('detail-panel').dataset.key;
+            if (!comment || !key) return;
+            const btn = document.querySelector('.btn-comment'); btn.disabled = true; btn.textContent = 'Saving...';
+            try {
+                const params = new URLSearchParams({ action: 'add', candidate: key, faculty: currentReviewer, comment });
+                const d = await (await fetch(`${COMMENTS_API_URL}?${params}`)).json();
+                if (d.success) { allComments.push({ candidate: key, faculty: currentReviewer, comment, timestamp: new Date().toLocaleString() }); displayComments(key); ta.value = ''; }
+                else alert('Failed to save comment. Please try again.');
+            } catch (e) { console.error(e); alert('Failed to save comment. Please try again.'); }
+            btn.disabled = false; btn.textContent = 'Add';
+        }
+
+        // ======== PDF (print) ========
+        function generatePDF() {
+            if (!shown.length) { alert('No candidates to generate PDF for.'); return; }
+            const pi = (label, v, full) => v ? `<div class="print-item${full ? ' full-width' : ''}"><label>${label}</label><div class="value">${v}</div></div>` : '';
+            let html = `<div class="print-header"><h1>PhD Applications — Round 3</h1><p>Reviewer: ${esc(currentReviewer)} · ${shown.length} candidates · ${new Date().toLocaleDateString()}</p></div>`;
+            shown.forEach(c => {
+                const C = rel('courses', c);
+                const list = area => C.filter(x => x.Area === area).map(x => `${esc(x.Course)} (${esc(x.Grade)})`).join('; ') || 'none';
+                html += `<div class="print-candidate">
+                    <div class="print-candidate-header"><h2>${esc(displayName(c))}</h2><div>${esc(c['Round 2 Decision'])} · Round 2 overall ${esc(c['Overall AVG'])} · Round 3 reviewers: ${esc(reviewersOf(c).join(', '))}</div></div>
+                    <div class="print-section"><h3>Education</h3><div class="print-grid">
+                        ${pi('Undergraduate', edu(c['Undergrad Institution'], c['Undergrad Degree'], c['Undergrad Major']), true)}
+                        ${pi('Graduate', edu(c['Graduate Institution'], c['Graduate Degree'], c['Graduate Major']), true)}
+                        ${pi('Faculty of interest', esc(c['Faculty of Interest']), true)}
+                    </div></div>
+                    <div class="print-section"><h3>Letters</h3>${rel('letters', c).map(l => `<p><b>${esc(l.Name)}</b> (${esc(l.Affiliation)}) — ${esc(l.Relationship)} — <b>${esc(l.Strength)}</b></p>`).join('')}</div>
+                    <div class="print-section"><h3>Courses</h3><p><b>Math & statistics:</b> ${list('Math & statistics')}</p><p><b>Programming, CS & ML:</b> ${list('Programming, CS & ML')}</p><p><b>Network science:</b> ${list('Network science')}</p><p><b>Programming level:</b> ${esc(c['Programming Level'])}</p></div>
+                    <div class="print-section"><h3>Research</h3>${experience(c).map(e => `<p>• ${esc(e.Text)}</p>`).join('')}${papers(c).map(p => `<p>📄 ${esc(p.Text)} — ${esc(p.Venue)} (${esc(p.Status)})</p>`).join('')}</div>
+                    <div class="print-section"><h3>Round 2 reviews</h3>${rel('reviews', c).map(r => `<p><b>${esc(r['Evaluator'])}</b> — ${esc(r['Rec'])} (O ${esc(r['Overall'])}, Q ${esc(r['Quant'])}, B ${esc(r['Background'])}). ${esc(r['Comments'])}</p>`).join('')}</div>
+                </div>`;
+            });
+            document.getElementById('print-container').innerHTML = html;
+            window.print();
+        }
+
+        init();
+    </script>
+</body>
+</html>
